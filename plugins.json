@@ -25,13 +25,14 @@
       "menus": [
         {
           "id": "open_cube3d",
-          "label": "3D 艺术字生成器…"
+          "label": "3D 艺术字生成器…",
+          "menu": "text"
         }
       ],
       "package": "dist/cube-3d-text-1.0.0.msr",
       "path": "plugins/cube-3d-text",
-      "sha256": "d7565b1314fb05300208ee9b0d494a7b81de5274ccb16ee6382fbd43fe2d7c25",
-      "size": 2241419
+      "sha256": "9ac5e84ce7c55a76d9e0035d82c5f341b6b417af7487456de0c8b4ebe222ed26",
+      "size": 2241427
     },
     {
       "schema_version": 1,
@@ -60,28 +61,32 @@
         {
           "id": "open_steve",
           "label": "Steve 模型",
+          "menu": "reference",
           "submenu": "Minecraft 3D 参考模型"
         },
         {
           "id": "open_alex",
           "label": "Alex 模型",
+          "menu": "reference",
           "submenu": "Minecraft 3D 参考模型"
         },
         {
           "id": "open_cube",
           "label": "方块模型",
+          "menu": "reference",
           "submenu": "Minecraft 3D 参考模型"
         },
         {
           "id": "import_model",
           "label": "导入模型…",
+          "menu": "reference",
           "submenu": "Minecraft 3D 参考模型"
         }
       ],
       "package": "dist/minecraft-bedrock-3d-1.0.0.msr",
       "path": "plugins/minecraft-bedrock-3d",
-      "sha256": "3c2564535a939f4bf44c486bc408049ea6d7e61d238792d36b6be1cdddff7bc5",
-      "size": 17806
+      "sha256": "92b33117ac364d0db03c56461667f7e17f37b7d785f31943e82fdcf9b217e4f3",
+      "size": 17817
     }
   ]
 }

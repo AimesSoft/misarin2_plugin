@@ -25,21 +25,25 @@
     {
       "id": "open_steve",
       "label": "Steve 模型",
+      "menu": "reference",
       "submenu": "Minecraft 3D 参考模型"
     },
     {
       "id": "open_alex",
       "label": "Alex 模型",
+      "menu": "reference",
       "submenu": "Minecraft 3D 参考模型"
     },
     {
       "id": "open_cube",
       "label": "方块模型",
+      "menu": "reference",
       "submenu": "Minecraft 3D 参考模型"
     },
     {
       "id": "import_model",
       "label": "导入模型…",
+      "menu": "reference",
       "submenu": "Minecraft 3D 参考模型"
     }
   ]

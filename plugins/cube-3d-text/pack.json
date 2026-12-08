@@ -22,7 +22,8 @@
   "menus": [
     {
       "id": "open_cube3d",
-      "label": "3D 艺术字生成器…"
+      "label": "3D 艺术字生成器…",
+      "menu": "text"
     }
   ]
 }
