@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "watercolor-sketch-brushes",
+  "name": "水彩与素描扩展笔刷包",
+  "title": "水彩与素描扩展笔刷包",
+  "description": "包含 21 支公有领域（CC0）水彩晕染、飞溅水痕、基础素描铅笔与湿画刮刀笔刷（16 支水彩/基础 KPP 与 5 支 CC0 素描/湿画 MYB），含配套水彩纸纹理。",
+  "version": "1.0.0",
+  "author": "Ramon Miranda, David Revoy, Guillaume Loussarévian (CC0)",
+  "kind": "brush_pack",
+  "category": "brush",
+  "minHostVersion": "0.7.0",
+  "license": "CC-0-1.0",
+  "brush_format": "kpp",
+  "brush_count": 21,
+  "icon": "icon.png"
+}

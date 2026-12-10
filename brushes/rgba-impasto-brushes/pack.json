@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "rgba-impasto-brushes",
+  "name": "RGBA 厚涂油画笔刷包",
+  "title": "RGBA 厚涂油画笔刷包",
+  "description": "包含 6 支公有领域（CC0）多色厚涂油画与刀画肌理笔刷，支持彩色印章与立体涂抹过渡，适合快速表现厚重油彩笔触。",
+  "version": "1.0.0",
+  "author": "Ramon Miranda (CC0)",
+  "kind": "brush_pack",
+  "category": "brush",
+  "minHostVersion": "0.7.0",
+  "license": "CC-0-1.0",
+  "brush_format": "kpp",
+  "brush_count": 6,
+  "icon": "icon.png"
+}

@@ -1,87 +1,327 @@
 #!/usr/bin/env python3
-"""Packs each plugin of plugins/ into dist/<id>-<version>.msr (a zip of its
-folder with pack.json at the archive root) and writes plugins.json, the
-plugin market index including sha256 and byte size.
+"""Packs plugins/ (JS script plugins) and brushes/ (MisaRin2 .mrb & standard
+.kpp/.bundle/.myb brush packs) into deterministic ZIP archives under
+dist/<id>-<version>.msr and writes plugins.json with sha256 and byte size.
 
-usage: python3 tools/pack.py
+usage: python3 tools/pack.py [--root <repo_dir>]
 """
+import argparse
 import hashlib
 import json
 import pathlib
 import zipfile
+from typing import Any, Dict, List, Optional, Tuple
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-REQUIRED = ("id", "name", "version", "main")
+PLUGIN_REQUIRED = ("id", "name", "version", "main")
+BRUSH_PACK_REQUIRED = ("id", "name", "version")
 FIXED_ZIP_TIME = (2026, 1, 1, 0, 0, 0)
+
+MRB_EXTENSIONS = {".mrb"}
+KPP_SINGLE_EXTENSIONS = {".kpp", ".myb"}
+KPP_BUNDLE_EXTENSIONS = {".bundle"}
+SUPPORTED_BRUSH_EXTENSIONS = (
+    MRB_EXTENSIONS | KPP_SINGLE_EXTENSIONS | KPP_BUNDLE_EXTENSIONS
+)
+VALID_BRUSH_FORMATS = {"mrb", "kpp", "mixed"}
+
+# Keep in sync with client MAX_PACKAGE_BYTES (32 MiB) and icon size limit (512 KiB).
+MAX_PACKAGE_BYTES = 32 * 1024 * 1024
+MAX_ICON_BYTES = 512 * 1024
 
 
 def is_hidden(relative_path: pathlib.Path) -> bool:
     return any(part.startswith(".") for part in relative_path.parts)
 
 
-def main() -> None:
-    dist = ROOT / "dist"
+def validate_icon_size(label: str, icon_path: pathlib.Path) -> None:
+    size = icon_path.stat().st_size
+    if size > MAX_ICON_BYTES:
+        raise SystemExit(
+            f"{label}: icon {icon_path.name} is {size} bytes, "
+            f"exceeding limit of {MAX_ICON_BYTES} bytes (512 KiB)"
+        )
+
+
+def validate_package_size(package: pathlib.Path, size: int) -> None:
+    if size > MAX_PACKAGE_BYTES:
+        raise SystemExit(
+            f"{package.name}: package size {size} bytes exceeds "
+            f"client limit of {MAX_PACKAGE_BYTES} bytes (32 MiB)"
+        )
+
+
+def count_bundle_brushes(bundle_path: pathlib.Path) -> int:
+    """Count .kpp / .myb brush preset entries inside a .bundle ZIP archive."""
+    try:
+        with zipfile.ZipFile(bundle_path, "r") as zf:
+            count = 0
+            for info in zf.infolist():
+                if info.is_dir():
+                    continue
+                rel = pathlib.PurePosixPath(info.filename)
+                if any(part.startswith(".") for part in rel.parts):
+                    continue
+                if rel.suffix.lower() in KPP_SINGLE_EXTENSIONS:
+                    count += 1
+            return count
+    except zipfile.BadZipFile as exc:
+        raise SystemExit(f"{bundle_path}: invalid .bundle archive: {exc}") from exc
+
+
+def inspect_brush_folder(folder: pathlib.Path) -> Tuple[str, int, List[pathlib.Path]]:
+    """Scan a brushes/<id>/ folder for supported brush files.
+
+    Returns (detected_format, brush_count, brush_files).
+    """
+    brush_files: List[pathlib.Path] = []
+    has_mrb = False
+    has_kpp = False
+    brush_count = 0
+
+    for path in sorted(folder.rglob("*")):
+        if not path.is_file():
+            continue
+        rel = path.relative_to(folder)
+        if is_hidden(rel):
+            continue
+        ext = path.suffix.lower()
+        if ext not in SUPPORTED_BRUSH_EXTENSIONS:
+            continue
+
+        brush_files.append(path)
+        if ext in MRB_EXTENSIONS:
+            has_mrb = True
+            brush_count += 1
+        elif ext in KPP_SINGLE_EXTENSIONS:
+            has_kpp = True
+            brush_count += 1
+        elif ext in KPP_BUNDLE_EXTENSIONS:
+            has_kpp = True
+            bundle_count = count_bundle_brushes(path)
+            brush_count += bundle_count
+
+    if not brush_files:
+        raise SystemExit(
+            f"{folder.name}: no supported brush files found "
+            f"(expected one of {', '.join(sorted(SUPPORTED_BRUSH_EXTENSIONS))})"
+        )
+
+    if has_mrb and has_kpp:
+        detected_format = "mixed"
+    elif has_mrb:
+        detected_format = "mrb"
+    else:
+        detected_format = "kpp"
+
+    return detected_format, brush_count, brush_files
+
+
+def write_deterministic_msr(
+    folder: pathlib.Path,
+    package: pathlib.Path,
+    pack_json_override: Optional[Dict[str, Any]] = None,
+) -> Tuple[str, int]:
+    """Pack a folder into a deterministic ZIP archive at `package`."""
+    with zipfile.ZipFile(package, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+        for path in sorted(folder.rglob("*")):
+            if not path.is_file():
+                continue
+            rel = path.relative_to(folder)
+            if is_hidden(rel):
+                continue
+            info = zipfile.ZipInfo(rel.as_posix(), date_time=FIXED_ZIP_TIME)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            if pack_json_override is not None and rel.as_posix() == "pack.json":
+                payload = (
+                    json.dumps(pack_json_override, ensure_ascii=False, indent=2) + "\n"
+                ).encode("utf-8")
+            else:
+                payload = path.read_bytes()
+            archive.writestr(info, payload)
+
+    raw_bytes = package.read_bytes()
+    sha256 = hashlib.sha256(raw_bytes).hexdigest()
+    return sha256, len(raw_bytes)
+
+
+def pack_plugin_folder(
+    root: pathlib.Path, dist: pathlib.Path, folder: pathlib.Path
+) -> Dict[str, Any]:
+    pack_file = folder / "pack.json"
+    if not pack_file.is_file():
+        raise SystemExit(f"{folder.name}: missing pack.json")
+
+    pack = json.loads(pack_file.read_text(encoding="utf-8"))
+    missing = [key for key in PLUGIN_REQUIRED if not pack.get(key)]
+    if missing:
+        raise SystemExit(f"{folder.name}: pack.json lacks {', '.join(missing)}")
+    if pack["id"] != folder.name:
+        raise SystemExit(f"{folder.name}: folder name does not match id {pack['id']}")
+    if not (folder / pack["main"]).is_file():
+        raise SystemExit(f"{folder.name}: main script not found: {pack['main']}")
+    if pack.get("entry") and not (folder / pack["entry"]).is_file():
+        raise SystemExit(f"{folder.name}: entry script not found: {pack['entry']}")
+    if pack.get("icon"):
+        icon_path = folder / pack["icon"]
+        if not icon_path.is_file():
+            raise SystemExit(f"{folder.name}: icon not found: {pack['icon']}")
+        validate_icon_size(folder.name, icon_path)
+
+    package = dist / f"{pack['id']}-{pack['version']}.msr"
+    sha256, size = write_deterministic_msr(folder, package)
+    validate_package_size(package, size)
+
+    entry = {
+        **pack,
+        "kind": pack.get("kind") or "plugin",
+        "package": package.relative_to(root).as_posix(),
+        "path": folder.relative_to(root).as_posix(),
+        "sha256": sha256,
+        "size": size,
+    }
+    print(f"packed {package.relative_to(root)} ({size} bytes, sha256={sha256[:12]}...)")
+    return entry
+
+
+def pack_brush_folder(
+    root: pathlib.Path, dist: pathlib.Path, folder: pathlib.Path
+) -> Dict[str, Any]:
+    pack_file = folder / "pack.json"
+    if not pack_file.is_file():
+        raise SystemExit(f"brushes/{folder.name}: missing pack.json")
+
+    pack = json.loads(pack_file.read_text(encoding="utf-8"))
+    missing = [key for key in BRUSH_PACK_REQUIRED if not pack.get(key)]
+    if missing:
+        raise SystemExit(f"brushes/{folder.name}: pack.json lacks {', '.join(missing)}")
+    if pack["id"] != folder.name:
+        raise SystemExit(
+            f"brushes/{folder.name}: folder name does not match id {pack['id']}"
+        )
+
+    icon = pack.get("icon")
+    if icon:
+        icon_path = folder / icon
+        if not icon_path.is_file():
+            raise SystemExit(f"brushes/{folder.name}: icon not found: {icon}")
+        validate_icon_size(f"brushes/{folder.name}", icon_path)
+    else:
+        for candidate in ("icon.png", "icon.svg"):
+            candidate_path = folder / candidate
+            if candidate_path.is_file():
+                validate_icon_size(f"brushes/{folder.name}", candidate_path)
+                icon = candidate
+                break
+
+    detected_format, brush_count, _ = inspect_brush_folder(folder)
+
+    explicit_format = pack.get("brush_format")
+    if explicit_format:
+        if explicit_format not in VALID_BRUSH_FORMATS:
+            raise SystemExit(
+                f"brushes/{folder.name}: invalid brush_format '{explicit_format}' "
+                f"(expected one of {', '.join(sorted(VALID_BRUSH_FORMATS))})"
+            )
+        brush_format = explicit_format
+    else:
+        brush_format = detected_format
+
+    license_id = pack.get("license")
+    if license_id is not None and not isinstance(license_id, str):
+        raise SystemExit(f"brushes/{folder.name}: license must be a string")
+
+    normalized_pack: Dict[str, Any] = {
+        "schema_version": pack.get("schema_version") or 1,
+        **pack,
+        "title": pack.get("title") or pack["name"],
+        "kind": pack.get("kind") or "brush_pack",
+        "category": pack.get("category") or "brush",
+        "minHostVersion": pack.get("minHostVersion") or "0.6.2",
+        "brush_format": brush_format,
+        "brush_count": brush_count,
+    }
+    if license_id and license_id.strip():
+        normalized_pack["license"] = license_id.strip()
+    if icon:
+        normalized_pack["icon"] = icon
+
+    package = dist / f"{normalized_pack['id']}-{normalized_pack['version']}.msr"
+    sha256, size = write_deterministic_msr(
+        folder, package, pack_json_override=normalized_pack
+    )
+    validate_package_size(package, size)
+
+    entry = {
+        **normalized_pack,
+        "package": package.relative_to(root).as_posix(),
+        "path": folder.relative_to(root).as_posix(),
+        "sha256": sha256,
+        "size": size,
+    }
+    print(
+        f"packed {package.relative_to(root)} "
+        f"(brush_pack/{brush_format}, {brush_count} brushes, "
+        f"{size} bytes, sha256={sha256[:12]}...)"
+    )
+    return entry
+
+
+def pack_repo(root: pathlib.Path = ROOT) -> Dict[str, Any]:
+    root = root.resolve()
+    dist = root / "dist"
     dist.mkdir(exist_ok=True)
     for old in dist.glob("*.msr"):
         old.unlink()
 
-    plugins_dir = ROOT / "plugins"
-    listed = []
+    listed: List[Dict[str, Any]] = []
+    seen_ids: Dict[str, str] = {}
 
-    for folder in sorted(plugins_dir.iterdir()):
-        if not folder.is_dir() or folder.name.startswith("."):
-            continue
-        pack_file = folder / "pack.json"
-        if not pack_file.is_file():
-            raise SystemExit(f"{folder.name}: missing pack.json")
+    plugins_dir = root / "plugins"
+    if plugins_dir.is_dir():
+        for folder in sorted(plugins_dir.iterdir()):
+            if not folder.is_dir() or folder.name.startswith("."):
+                continue
+            entry = pack_plugin_folder(root, dist, folder)
+            seen_ids[entry["id"]] = entry["path"]
+            listed.append(entry)
 
-        pack = json.loads(pack_file.read_text(encoding="utf-8"))
-        missing = [key for key in REQUIRED if not pack.get(key)]
-        if missing:
-            raise SystemExit(f"{folder.name}: pack.json lacks {', '.join(missing)}")
-        if pack["id"] != folder.name:
-            raise SystemExit(f"{folder.name}: folder name does not match id {pack['id']}")
-        if not (folder / pack["main"]).is_file():
-            raise SystemExit(f"{folder.name}: main script not found: {pack['main']}")
-        if pack.get("entry") and not (folder / pack["entry"]).is_file():
-            raise SystemExit(f"{folder.name}: entry script not found: {pack['entry']}")
-        if pack.get("icon") and not (folder / pack["icon"]).is_file():
-            raise SystemExit(f"{folder.name}: icon not found: {pack['icon']}")
-
-        package = dist / f"{pack['id']}-{pack['version']}.msr"
-        with zipfile.ZipFile(package, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-            for path in sorted(folder.rglob("*")):
-                if not path.is_file():
-                    continue
-                rel = path.relative_to(folder)
-                if is_hidden(rel):
-                    continue
-                info = zipfile.ZipInfo(rel.as_posix(), date_time=FIXED_ZIP_TIME)
-                info.compress_type = zipfile.ZIP_DEFLATED
-                info.external_attr = 0o644 << 16
-                archive.writestr(info, path.read_bytes())
-
-        raw_bytes = package.read_bytes()
-        sha256 = hashlib.sha256(raw_bytes).hexdigest()
-        size = len(raw_bytes)
-
-        listed.append(
-            {
-                **pack,
-                "package": package.relative_to(ROOT).as_posix(),
-                "path": folder.relative_to(ROOT).as_posix(),
-                "sha256": sha256,
-                "size": size,
-            }
-        )
-        print(f"packed {package.relative_to(ROOT)} ({size} bytes, sha256={sha256[:12]}...)")
+    brushes_dir = root / "brushes"
+    if brushes_dir.is_dir():
+        for folder in sorted(brushes_dir.iterdir()):
+            if not folder.is_dir() or folder.name.startswith("."):
+                continue
+            if folder.name in seen_ids:
+                raise SystemExit(
+                    f"duplicate package id '{folder.name}': "
+                    f"conflicts with {seen_ids[folder.name]}"
+                )
+            entry = pack_brush_folder(root, dist, folder)
+            seen_ids[entry["id"]] = entry["path"]
+            listed.append(entry)
 
     index = {"version": 1, "plugins": listed}
-    (ROOT / "plugins.json").write_text(
+    (root / "plugins.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"wrote plugins.json ({len(listed)} plugins)")
+    print(f"wrote plugins.json ({len(listed)} entries)")
+    return index
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Pack plugins/ and brushes/ into dist/*.msr and plugins.json."
+    )
+    parser.add_argument(
+        "--root",
+        type=pathlib.Path,
+        default=ROOT,
+        help="Repository root directory (defaults to parent of tools/).",
+    )
+    args = parser.parse_args()
+    pack_repo(args.root)
 
 
 if __name__ == "__main__":

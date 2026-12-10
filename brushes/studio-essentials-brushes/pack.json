@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "studio-essentials-brushes",
+  "name": "现代画室综合笔刷包",
+  "title": "现代画室综合笔刷包",
+  "description": "包含 117 支公有领域（CC0）综合数字绘画笔刷，涵盖铅笔、勾线钢笔、马克笔、喷枪、油画混色、水彩与特效肌理，安装后即可在笔刷库中使用全部预设。",
+  "version": "1.0.0",
+  "author": "David Revoy, Ramon Miranda et al. (CC0)",
+  "kind": "brush_pack",
+  "category": "brush",
+  "minHostVersion": "0.7.0",
+  "license": "CC-0-1.0",
+  "brush_format": "kpp",
+  "brush_count": 117,
+  "icon": "icon.png"
+}

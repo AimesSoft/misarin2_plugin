@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "classic-collection-brushes",
+  "name": "经典传统媒介笔刷包",
+  "title": "经典传统媒介笔刷包",
+  "description": "包含 131 支公有领域（CC0）经典手绘与概念设计笔刷，涵盖炭笔、粉笔、鬃毛刷、像素点绘、排线与自然纹理，安装即可解锁全套传统质感。",
+  "version": "1.0.0",
+  "author": "Timothée Giet, Ramon Miranda, David Revoy et al. (CC0)",
+  "kind": "brush_pack",
+  "category": "brush",
+  "minHostVersion": "0.7.0",
+  "license": "CC-0-1.0",
+  "brush_format": "kpp",
+  "brush_count": 131,
+  "icon": "icon.png"
+}
