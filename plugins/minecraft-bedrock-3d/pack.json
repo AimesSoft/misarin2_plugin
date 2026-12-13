@@ -4,7 +4,7 @@
   "name": "Minecraft 3D 参考模型",
   "title": "Minecraft 3D 参考模型",
   "description": "将当前绘画画布实时映射为 Minecraft 皮肤与模型贴图，提供可拖拽悬浮 3D 视口、六视图切换、42 组姿势动画预览与宣传图级光照烘焙。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "MisaRin",
   "category": "3d",
   "minHostVersion": "0.5.0",
@@ -65,5 +65,87 @@
       "menu": "reference",
       "submenu": "Minecraft 3D 参考模型"
     }
-  ]
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "Minecraft 3D 参考模型",
+      "description": "将当前绘画画布实时映射为 Minecraft 皮肤与模型贴图，提供可拖拽悬浮 3D 视口、六视图切换、42 组姿势动画预览与宣传图级光照烘焙。",
+      "readme": "README.md",
+      "menus": {
+        "open_steve": "Steve 模型",
+        "open_alex": "Alex 模型",
+        "open_cube": "方块模型",
+        "import_model": "导入模型…"
+      },
+      "media": {
+        "media/demo.gif": "Steve 角色皮肤实时预览、多动作播放与 360° 轨道旋转",
+        "media/bake.png": "宣传图级路径追踪光照烘焙（晨曦水面反射与体积云层）",
+        "media/views.png": "Steve 与 Alex 双角色 3D 皮肤实时预览"
+      }
+    },
+    "zh-Hant": {
+      "title": "Minecraft 3D 參考模型",
+      "description": "將目前繪畫畫布即時映射為 Minecraft 皮膚與模型貼圖，提供可拖曳懸浮 3D 視埠、六視圖切換、42 組姿勢動畫預覽與宣傳圖級光照烘焙。",
+      "readme": "README.zh-Hant.md",
+      "menus": {
+        "open_steve": "Steve 模型",
+        "open_alex": "Alex 模型",
+        "open_cube": "方塊模型",
+        "import_model": "匯入模型…"
+      },
+      "media": {
+        "media/demo.gif": "Steve 角色皮膚即時預覽、多動作播放與 360° 軌道旋轉",
+        "media/bake.png": "宣傳圖級路徑追蹤光照烘焙（晨曦水面反射與體積雲層）",
+        "media/views.png": "Steve 與 Alex 雙角色 3D 皮膚即時預覽"
+      }
+    },
+    "en": {
+      "title": "Minecraft 3D Reference Model",
+      "description": "Live-maps your active canvas onto Minecraft skins and Bedrock models with a draggable floating 3D viewport, 6-view mode, 42 pose animations, and promo-grade path-traced lighting bake.",
+      "readme": "README.en.md",
+      "menus": {
+        "open_steve": "Steve Model",
+        "open_alex": "Alex Model",
+        "open_cube": "Block Model",
+        "import_model": "Import Model…"
+      },
+      "media": {
+        "media/demo.gif": "Real-time Steve skin preview, pose animations, and 360° orbit rotation",
+        "media/bake.png": "Promo-grade path-traced lighting bake (sunrise water reflections & volumetric clouds)",
+        "media/views.png": "Real-time 3D skin preview for Steve and Alex character models"
+      }
+    },
+    "ja": {
+      "title": "Minecraft 3D 参考モデル",
+      "description": "描いているキャンバスを Minecraft スキンやモデルテクスチャへリアルタイム反映。ドラッグ可能なフローティング 3D ビューポート、6面図切替、42種類のモーション、プロモ品質の照明ベイクを搭載。",
+      "readme": "README.ja.md",
+      "menus": {
+        "open_steve": "Steve モデル",
+        "open_alex": "Alex モデル",
+        "open_cube": "ブロックモデル",
+        "import_model": "モデルを読み込む…"
+      },
+      "media": {
+        "media/demo.gif": "Steve スキンのリアルタイムプレビュー、多彩なモーション再生と 360° 回転",
+        "media/bake.png": "プロモ品質パストレーシング照明ベイク（朝焼けの水面反射とボリューメトリック雲）",
+        "media/views.png": "Steve と Alex の2キャラクター 3D スキンリアルタイムプレビュー"
+      }
+    },
+    "ko": {
+      "title": "Minecraft 3D 레퍼런스 모델",
+      "description": "현재 캔버스를 Minecraft 스킨과 모델 텍스처로 실시간 매핑하며, 드래그 가능한 플로팅 3D 뷰포트, 6면도 전환, 42종 포즈 애니메이션 및 홍보 이미지급 조명 베이크를 제공합니다.",
+      "readme": "README.ko.md",
+      "menus": {
+        "open_steve": "Steve 모델",
+        "open_alex": "Alex 모델",
+        "open_cube": "블록 모델",
+        "import_model": "모델 가져오기…"
+      },
+      "media": {
+        "media/demo.gif": "Steve 스킨 실시간 미리보기, 다중 동작 재생 및 360° 오빗 회전",
+        "media/bake.png": "홍보 이미지급 패스 트레이싱 조명 베이크 (새벽 수면 반사 및 볼류메트릭 구름)",
+        "media/views.png": "Steve와 Alex 두 캐릭터의 3D 스킨 실시간 미리보기"
+      }
+    }
+  }
 }

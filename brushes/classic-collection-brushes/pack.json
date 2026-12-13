@@ -4,7 +4,7 @@
   "name": "经典传统媒介笔刷包",
   "title": "经典传统媒介笔刷包",
   "description": "包含 131 支公有领域（CC0）经典手绘与概念设计笔刷，涵盖炭笔、粉笔、鬃毛刷、像素点绘、排线与自然纹理，安装即可解锁全套传统质感。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Timothée Giet, Ramon Miranda, David Revoy et al. (CC0)",
   "kind": "brush_pack",
   "category": "brush",
@@ -12,6 +12,7 @@
   "license": "CC-0-1.0",
   "brush_format": "kpp",
   "brush_count": 131,
+  "brush_i18n": "brush_lang.json",
   "icon": "icon.png",
   "readme": "README.md",
   "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/classic-collection-brushes",
@@ -26,5 +27,52 @@
       "kind": "gif",
       "caption": "经典传统媒介笔刷动态笔触演示"
     }
-  ]
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "经典传统媒介笔刷包",
+      "description": "包含 131 支公有领域（CC0）经典手绘与概念设计笔刷，涵盖炭笔、粉笔、鬃毛刷、像素点绘、排线与自然纹理，安装即可解锁全套传统质感。",
+      "readme": "README.md",
+      "media": {
+        "media/strokes.png": "经典传统媒介笔刷包代表性笔触一览（鬃毛、油画刀、粉笔、炭笔、排线、飞溅等）",
+        "media/demo.gif": "经典传统媒介笔刷动态笔触演示"
+      }
+    },
+    "zh-Hant": {
+      "title": "經典傳統媒介筆刷包",
+      "description": "包含 131 支公眾領域（CC0）經典手繪與概念設計筆刷，涵蓋炭筆、粉筆、鬃毛刷、像素點繪、排線與自然紋理，安裝即可解鎖全套傳統質感。",
+      "readme": "README.zh-Hant.md",
+      "media": {
+        "media/strokes.png": "經典傳統媒介筆刷包代表性筆觸一覽（鬃毛、油畫刀、粉筆、炭筆、排線、飛濺等）",
+        "media/demo.gif": "經典傳統媒介筆刷動態筆觸示範"
+      }
+    },
+    "en": {
+      "title": "Classic Traditional Media Brush Pack",
+      "description": "131 public-domain (CC0) classic hand-drawn and concept-art brushes covering charcoal, chalk, bristle brushes, pixel art, hatching, and natural textures—ready to paint upon install.",
+      "readme": "README.en.md",
+      "media": {
+        "media/strokes.png": "Representative strokes from the Classic Traditional Media pack (bristles, palette knife, chalk, charcoal, hatching, splatters, and more)",
+        "media/demo.gif": "Classic Traditional Media brushes animated stroke demo"
+      }
+    },
+    "ja": {
+      "title": "クラシック伝統画材ブラシパック",
+      "description": "パブリックドメイン（CC0）の定番手描き＆コンセプトアート用ブラシ 131本を収録。木炭・チョーク・剛毛・ドット絵・ハッチング・自然テクスチャなど多彩な伝統画材感をすぐ利用できます。",
+      "readme": "README.ja.md",
+      "media": {
+        "media/strokes.png": "クラシック伝統画材ブラシの代表的なストローク一覧（剛毛・油彩ナイフ・チョーク・木炭・ハッチング・飛沫など）",
+        "media/demo.gif": "クラシック伝統画材ブラシのストロークデモ"
+      }
+    },
+    "ko": {
+      "title": "클래식 전통 화구 브러시 팩",
+      "description": "목탄, 분필, 돈모 브러시, 픽셀 아트, 해칭 및 자연 질감을 아우르는 퍼블릭 도메인(CC0) 클래식 드로잉·컨셉 아트 브러시 131종을 수록했습니다.",
+      "readme": "README.ko.md",
+      "media": {
+        "media/strokes.png": "클래식 전통 화구 브러시 팩 대표 스트로크 모음 (돈모, 팔레트 나이프, 분필, 목탄, 해칭, 튀김 등)",
+        "media/demo.gif": "클래식 전통 화구 브러시 스트로크 데모"
+      }
+    }
+  }
 }

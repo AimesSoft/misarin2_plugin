@@ -4,7 +4,7 @@
   "name": "3D 艺术字生成器",
   "title": "3D 艺术字生成器",
   "description": "多对象 3D 像素与矢量艺术字排版工具，内置 18 套风格材质与自定义贴图，支持可拖拽实时预览、一键插入画布图层与 PNG / GLB / glTF / OBJ / STL 导出。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "MisaRin",
   "category": "3d",
   "minHostVersion": "0.5.0",
@@ -39,5 +39,67 @@
       "label": "3D 艺术字生成器…",
       "menu": "text"
     }
-  ]
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "3D 艺术字生成器",
+      "description": "多对象 3D 像素与矢量艺术字排版工具，内置 18 套风格材质与自定义贴图，支持可拖拽实时预览、一键插入画布图层与 PNG / GLB / glTF / OBJ / STL 导出。",
+      "readme": "README.md",
+      "menus": {
+        "open_cube3d": "3D 艺术字生成器…"
+      },
+      "media": {
+        "media/demo.gif": "3D 艺术字实时视角旋转与内置风格材质切换演示",
+        "media/materials.png": "内置精选 3D 艺术字风格材质一览（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+      }
+    },
+    "zh-Hant": {
+      "title": "3D 藝術字產生器",
+      "description": "多物件 3D 像素與向量藝術字排版工具，內建 18 套風格材質與自訂貼圖，支援可拖曳即時預覽、一鍵插入畫布圖層與 PNG / GLB / glTF / OBJ / STL 匯出。",
+      "readme": "README.zh-Hant.md",
+      "menus": {
+        "open_cube3d": "3D 藝術字產生器…"
+      },
+      "media": {
+        "media/demo.gif": "3D 藝術字即時視角旋轉與內建風格材質切換示範",
+        "media/materials.png": "內建精選 3D 藝術字風格材質一覽（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+      }
+    },
+    "en": {
+      "title": "3D WordArt Generator",
+      "description": "Multi-object 3D pixel and vector word-art tool with 18 built-in style materials, custom textures, interactive orbit preview, one-click canvas layer insertion, and PNG / GLB / glTF / OBJ / STL export.",
+      "readme": "README.en.md",
+      "menus": {
+        "open_cube3d": "3D WordArt Generator…"
+      },
+      "media": {
+        "media/demo.gif": "Real-time 3D word-art orbit and built-in style material switching demo",
+        "media/materials.png": "Curated built-in 3D word-art style materials (Crystal / Cherry / Grass / Purple / Orange / Winter)"
+      }
+    },
+    "ja": {
+      "title": "3D テキストアートジェネレーター",
+      "description": "複数オブジェクト対応の 3D ピクセル／ベクター立体文字ツール。18種類のスタイルマテリアルとカスタムテクスチャ、ドラッグ回転プレビュー、キャンバス挿入、PNG / GLB / glTF / OBJ / STL 書き出しに対応。",
+      "readme": "README.ja.md",
+      "menus": {
+        "open_cube3d": "3D テキストアートジェネレーター…"
+      },
+      "media": {
+        "media/demo.gif": "3D テキストアートのリアルタイム視点回転と内蔵マテリアル切替デモ",
+        "media/materials.png": "内蔵厳選 3D テキストアートマテリアル一覧（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+      }
+    },
+    "ko": {
+      "title": "3D 아트 텍스트 생성기",
+      "description": "다중 오브젝트 3D 픽셀 및 벡터 아트 텍스트 도구로 18종 스타일 재질, 커스텀 텍스처, 실시간 드래그 미리보기, 원클릭 캔버스 삽입 및 PNG / GLB / glTF / OBJ / STL 내보내기를 지원합니다.",
+      "readme": "README.ko.md",
+      "menus": {
+        "open_cube3d": "3D 아트 텍스트 생성기…"
+      },
+      "media": {
+        "media/demo.gif": "3D 아트 텍스트 실시간 시점 회전 및 내장 스타일 재질 전환 데모",
+        "media/materials.png": "엄선된 내장 3D 아트 텍스트 스타일 재질 모음 (Crystal / Cherry / Grass / Purple / Orange / Winter)"
+      }
+    }
+  }
 }

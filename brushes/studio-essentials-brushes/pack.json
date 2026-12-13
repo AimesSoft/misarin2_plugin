@@ -4,7 +4,7 @@
   "name": "现代画室综合笔刷包",
   "title": "现代画室综合笔刷包",
   "description": "包含 117 支公有领域（CC0）综合数字绘画笔刷，涵盖铅笔、勾线钢笔、马克笔、喷枪、油画混色、水彩与特效肌理，安装后即可在笔刷库中使用全部预设。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "David Revoy, Ramon Miranda et al. (CC0)",
   "kind": "brush_pack",
   "category": "brush",
@@ -12,6 +12,7 @@
   "license": "CC-0-1.0",
   "brush_format": "kpp",
   "brush_count": 117,
+  "brush_i18n": "brush_lang.json",
   "icon": "icon.png",
   "readme": "README.md",
   "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/studio-essentials-brushes",
@@ -26,5 +27,52 @@
       "kind": "gif",
       "caption": "现代画室综合笔刷动态笔触演示"
     }
-  ]
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "现代画室综合笔刷包",
+      "description": "包含 117 支公有领域（CC0）综合数字绘画笔刷，涵盖铅笔、勾线钢笔、马克笔、喷枪、油画混色、水彩与特效肌理，安装后即可在笔刷库中使用全部预设。",
+      "readme": "README.md",
+      "media": {
+        "media/strokes.png": "现代画室综合笔刷包代表性笔触一览（铅笔、G 笔、水墨、马克笔、喷枪、湿画等）",
+        "media/demo.gif": "现代画室综合笔刷动态笔触演示"
+      }
+    },
+    "zh-Hant": {
+      "title": "現代畫室綜合筆刷包",
+      "description": "包含 117 支公眾領域（CC0）綜合數位繪畫筆刷，涵蓋鉛筆、勾線鋼筆、馬克筆、噴槍、油畫混色、水彩與特效肌理，安裝後即可在筆刷庫中使用全部預設。",
+      "readme": "README.zh-Hant.md",
+      "media": {
+        "media/strokes.png": "現代畫室綜合筆刷包代表性筆觸一覽（鉛筆、G 筆、水墨、馬克筆、噴槍、濕畫等）",
+        "media/demo.gif": "現代畫室綜合筆刷動態筆觸示範"
+      }
+    },
+    "en": {
+      "title": "Modern Studio Essentials Brush Pack",
+      "description": "117 public-domain (CC0) all-purpose digital painting brushes covering pencils, manga inking pens, markers, airbrushes, wet oils, watercolors, and special-effect textures.",
+      "readme": "README.en.md",
+      "media": {
+        "media/strokes.png": "Representative strokes from the Modern Studio Essentials pack (pencils, G-Pen, sumi-e, markers, airbrushes, wet oils, and more)",
+        "media/demo.gif": "Modern Studio Essentials brushes animated stroke demo"
+      }
+    },
+    "ja": {
+      "title": "モダンスタジオ総合ブラシパック",
+      "description": "パブリックドメイン（CC0）の総合デジタルペイントブラシ 117本を収録。鉛筆・ペン入れ・マーカー・エアブラシ・油彩混色・水彩・特殊テクスチャまで全工程を網羅します。",
+      "readme": "README.ja.md",
+      "media": {
+        "media/strokes.png": "モダンスタジオ総合ブラシの代表的なストローク一覧（鉛筆・Gペン・水墨・マーカー・エアブラシ・ウェットなど）",
+        "media/demo.gif": "モダンスタジオ総合ブラシのストロークデモ"
+      }
+    },
+    "ko": {
+      "title": "모던 스튜디오 종합 브러시 팩",
+      "description": "연필, 펜선, 마커, 에어브러시, 유화 혼색, 수채화 및 특수 질감을 모두 담은 퍼블릭 도메인(CC0) 종합 디지털 페인팅 브러시 117종을 수록했습니다.",
+      "readme": "README.ko.md",
+      "media": {
+        "media/strokes.png": "모던 스튜디오 종합 브러시 팩 대표 스트로크 모음 (연필, G펜, 수묵, 마커, 에어브러시, 습식 유화 등)",
+        "media/demo.gif": "모던 스튜디오 종합 브러시 스트로크 데모"
+      }
+    }
+  }
 }

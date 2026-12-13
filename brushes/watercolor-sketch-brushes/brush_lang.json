@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "brushes": {
+    "a)_Eraser_Circle": {
+      "zh-Hans": "圆形橡皮擦",
+      "zh-Hant": "圓形橡皮擦",
+      "en": "Circle Eraser",
+      "ja": "円形消しゴム",
+      "ko": "원형 지우개"
+    },
+    "b)_Basic-5_Size": {
+      "zh-Hans": "基础圆笔（压感大小）",
+      "zh-Hant": "基礎圓筆（壓感大小）",
+      "en": "Basic Round (Size)",
+      "ja": "基本丸筆（筆圧サイズ）",
+      "ko": "기본 원형 브러시 (크기 필압)"
+    },
+    "b)_Basic-5_Size_default": {
+      "zh-Hans": "基础圆笔（压感大小）",
+      "zh-Hant": "基礎圓筆（壓感大小）",
+      "en": "Basic Round (Size)",
+      "ja": "基本丸筆（筆圧サイズ）",
+      "ko": "기본 원형 브러시 (크기 필압)"
+    },
+    "c)_Pencil_1_Sketch_(mypaint)": {
+      "zh-Hans": "速写铅笔 1",
+      "zh-Hant": "速寫鉛筆 1",
+      "en": "Sketch Pencil 1",
+      "ja": "スケッチ鉛筆 1",
+      "ko": "스케치 연필 1"
+    },
+    "c)_Pencil_2b_(mypaint)": {
+      "zh-Hans": "2B 素描铅笔",
+      "zh-Hant": "2B 素描鉛筆",
+      "en": "2B Drawing Pencil",
+      "ja": "2B デッサン鉛筆",
+      "ko": "2B 소묘 연필"
+    },
+    "e)_Marker_Medium_(mypaint)": {
+      "zh-Hans": "中号马克笔",
+      "zh-Hant": "中號馬克筆",
+      "en": "Medium Marker",
+      "ja": "中字マーカー",
+      "ko": "중간 마커"
+    },
+    "i)_Wet_Knife_Plus_(mypaint)": {
+      "zh-Hans": "湿画刮刀增强",
+      "zh-Hant": "濕畫刮刀增強",
+      "en": "Wet Palette Knife Plus",
+      "ja": "ウェットナイフ プラス",
+      "ko": "습식 나이프 플러스"
+    },
+    "i)_Wet_Paint_Plus_(mypaint)": {
+      "zh-Hans": "湿画油彩增强",
+      "zh-Hant": "濕畫油彩增強",
+      "en": "Wet Paint Plus",
+      "ja": "ウェットペイント プラス",
+      "ko": "습식 페인트 플러스"
+    },
+    "j)_WaterC_Basic_Lines-Dry": {
+      "zh-Hans": "水彩干线笔",
+      "zh-Hant": "水彩乾線筆",
+      "en": "Watercolor Dry Lines",
+      "ja": "水彩ドライライン",
+      "ko": "수채 드라이 라인"
+    },
+    "j)_WaterC_Basic_Lines-Wet": {
+      "zh-Hans": "水彩湿线笔",
+      "zh-Hant": "水彩濕線筆",
+      "en": "Watercolor Wet Lines",
+      "ja": "水彩ウェットライン",
+      "ko": "수채 습식 라인"
+    },
+    "j)_WaterC_Basic_Lines-Wet-Pattern": {
+      "zh-Hans": "水彩湿线（纸纹）",
+      "zh-Hant": "水彩濕線（紙紋）",
+      "en": "Watercolor Wet Lines (Textured)",
+      "ja": "水彩ウェットライン（紙目）",
+      "ko": "수채 습식 라인 (종이 질감)"
+    },
+    "j)_WaterC_Basic_Round-Fringe_02": {
+      "zh-Hans": "水彩圆笔（水痕边 02）",
+      "zh-Hant": "水彩圓筆（水痕邊 02）",
+      "en": "Watercolor Round Fringe 02",
+      "ja": "水彩丸筆（フリンジ 02）",
+      "ko": "수채 원형 브러시 (물자국 02)"
+    },
+    "j)_WaterC_Basic_Round-Grain": {
+      "zh-Hans": "水彩颗粒圆笔",
+      "zh-Hant": "水彩顆粒圓筆",
+      "en": "Watercolor Grainy Round",
+      "ja": "水彩粒状丸筆",
+      "ko": "수채 입자 원형 브러시"
+    },
+    "j)_WaterC_Basic_Round-Grunge": {
+      "zh-Hans": "水彩粗犷圆笔",
+      "zh-Hant": "水彩粗獷圓筆",
+      "en": "Watercolor Grunge Round",
+      "ja": "水彩グランジ丸筆",
+      "ko": "수채 그런지 원형 브러시"
+    },
+    "j)_WaterC_Flat_Big-Grain_Tilt": {
+      "zh-Hans": "水彩粗颗粒平刷（倾斜）",
+      "zh-Hant": "水彩粗顆粒平刷（傾斜）",
+      "en": "Watercolor Coarse Grain Flat (Tilt)",
+      "ja": "水彩粗目平筆（傾き）",
+      "ko": "수채 굵은 입자 납작붓 (기울기)"
+    },
+    "j)_WaterC_Flat_Decay_Tilt": {
+      "zh-Hans": "水彩衰减平刷（倾斜）",
+      "zh-Hant": "水彩衰減平刷（傾斜）",
+      "en": "Watercolor Decay Flat (Tilt)",
+      "ja": "水彩かすれ平筆（傾き）",
+      "ko": "수채 감쇠 납작붓 (기울기)"
+    },
+    "j)_WaterC_Special_Blobs": {
+      "zh-Hans": "水彩晕染水滴",
+      "zh-Hant": "水彩暈染水滴",
+      "en": "Watercolor Organic Blobs",
+      "ja": "水彩にじみ水滴",
+      "ko": "수채 번짐 물방울"
+    },
+    "j)_WaterC_Special_Splats": {
+      "zh-Hans": "水彩飞溅点渍",
+      "zh-Hant": "水彩飛濺點漬",
+      "en": "Watercolor Splatters",
+      "ja": "水彩スプラッター",
+      "ko": "수채 물감 튀김"
+    },
+    "j)_WaterC_Spread": {
+      "zh-Hans": "水彩晕开刷",
+      "zh-Hant": "水彩暈開刷",
+      "en": "Watercolor Wash Spread",
+      "ja": "水彩ぼかし広がり",
+      "ko": "수채 번짐 워시"
+    },
+    "j)_WaterC_Spread-Pattern": {
+      "zh-Hans": "水彩晕开刷（纸纹）",
+      "zh-Hant": "水彩暈開刷（紙紋）",
+      "en": "Watercolor Wash Spread (Textured)",
+      "ja": "水彩ぼかし広がり（紙目）",
+      "ko": "수채 번짐 워시 (종이 질감)"
+    },
+    "j)_WaterC_Spread_WideArea": {
+      "zh-Hans": "水彩大面积晕染",
+      "zh-Hant": "水彩大面積暈染",
+      "en": "Watercolor Wide Wash",
+      "ja": "水彩広範囲ウォッシュ",
+      "ko": "수채 광역 번짐 워시"
+    },
+    "j)_WaterC_Water-Pattern": {
+      "zh-Hans": "清水纸纹湿润刷",
+      "zh-Hant": "清水紙紋濕潤刷",
+      "en": "Clear Water Paper Wash",
+      "ja": "水彩ペーパーウォーター",
+      "ko": "수채 종이 물칠 브러시"
+    }
+  }
+}

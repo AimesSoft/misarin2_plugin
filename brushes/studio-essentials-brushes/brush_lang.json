@@ -1,0 +1,831 @@
+{
+  "schema_version": 1,
+  "brushes": {
+    "a)_Eraser_Circle": {
+      "zh-Hans": "圆形橡皮擦",
+      "zh-Hant": "圓形橡皮擦",
+      "en": "Circle Eraser",
+      "ja": "円形消しゴム",
+      "ko": "원형 지우개"
+    },
+    "a)_Eraser_Small": {
+      "zh-Hans": "细节小橡皮擦",
+      "zh-Hant": "細節小橡皮擦",
+      "en": "Small Eraser",
+      "ja": "細部用消しゴム",
+      "ko": "작은 지우개"
+    },
+    "a)_Eraser_Soft": {
+      "zh-Hans": "柔边橡皮擦",
+      "zh-Hant": "柔邊橡皮擦",
+      "en": "Soft Eraser",
+      "ja": "ソフト消しゴム",
+      "ko": "부드러운 지우개"
+    },
+    "b)_Airbrush_Soft": {
+      "zh-Hans": "柔边喷枪",
+      "zh-Hant": "柔邊噴槍",
+      "en": "Soft Airbrush",
+      "ja": "ソフトエアブラシ",
+      "ko": "소프트 에어브러시"
+    },
+    "b)_Basic-1": {
+      "zh-Hans": "基础硬圆笔 1",
+      "zh-Hant": "基礎硬圓筆 1",
+      "en": "Basic Round 1",
+      "ja": "基本ハード丸筆 1",
+      "ko": "기본 원형 브러시 1"
+    },
+    "b)_Basic-2_Opacity": {
+      "zh-Hans": "基础不透明度笔 2",
+      "zh-Hant": "基礎不透明度筆 2",
+      "en": "Basic Opacity 2",
+      "ja": "基本不透明度ブラシ 2",
+      "ko": "기본 불투명도 브러시 2"
+    },
+    "b)_Basic-3_Flow": {
+      "zh-Hans": "基础流量笔 3",
+      "zh-Hant": "基礎流量筆 3",
+      "en": "Basic Flow 3",
+      "ja": "基本流量ブラシ 3",
+      "ko": "기본 유량 브러시 3"
+    },
+    "b)_Basic-4_Flow_Opacity": {
+      "zh-Hans": "基础流量与不透明度 4",
+      "zh-Hant": "基礎流量與不透明度 4",
+      "en": "Basic Flow & Opacity 4",
+      "ja": "基本流量・不透明度 4",
+      "ko": "기본 유량·불투명도 4"
+    },
+    "b)_Basic-5_Size": {
+      "zh-Hans": "基础圆笔（压感大小）",
+      "zh-Hant": "基礎圓筆（壓感大小）",
+      "en": "Basic Round (Size)",
+      "ja": "基本丸筆（筆圧サイズ）",
+      "ko": "기본 원형 브러시 (크기 필압)"
+    },
+    "b)_Basic-5_Size_default": {
+      "zh-Hans": "基础圆笔（压感大小）",
+      "zh-Hant": "基礎圓筆（壓感大小）",
+      "en": "Basic Round (Size)",
+      "ja": "基本丸筆（筆圧サイズ）",
+      "ko": "기본 원형 브러시 (크기 필압)"
+    },
+    "b)_Basic-5_Size_Opacity": {
+      "zh-Hans": "基础圆笔（大小与不透明度）",
+      "zh-Hant": "基礎圓筆（大小與不透明度）",
+      "en": "Basic Round (Size & Opacity)",
+      "ja": "基本丸筆（サイズ・不透明度）",
+      "ko": "기본 원형 브러시 (크기·불투명도)"
+    },
+    "b)_Basic-6_Details": {
+      "zh-Hans": "基础精细笔 6",
+      "zh-Hant": "基礎精細筆 6",
+      "en": "Basic Details 6",
+      "ja": "基本ディテール丸筆 6",
+      "ko": "기본 디테일 브러시 6"
+    },
+    "c)_Pencil-1_Hard": {
+      "zh-Hans": "硬芯铅笔",
+      "zh-Hant": "硬芯鉛筆",
+      "en": "Hard Pencil",
+      "ja": "硬め鉛筆",
+      "ko": "단단한 연필"
+    },
+    "c)_Pencil-2": {
+      "zh-Hans": "标准素描铅笔",
+      "zh-Hant": "標準素描鉛筆",
+      "en": "Standard Sketch Pencil",
+      "ja": "標準デッサン鉛筆",
+      "ko": "표준 스케치 연필"
+    },
+    "c)_Pencil-3_Large_4B": {
+      "zh-Hans": "粗芯 4B 铅笔",
+      "zh-Hant": "粗芯 4B 鉛筆",
+      "en": "Large 4B Pencil",
+      "ja": "太芯 4B 鉛筆",
+      "ko": "굵은 4B 연필"
+    },
+    "c)_Pencil-4_Soft": {
+      "zh-Hans": "软芯铅笔",
+      "zh-Hant": "軟芯鉛筆",
+      "en": "Soft Pencil",
+      "ja": "軟らかめ鉛筆",
+      "ko": "부드러운 연필"
+    },
+    "c)_Pencil-5_Tilted": {
+      "zh-Hans": "侧锋倾斜铅笔",
+      "zh-Hant": "側鋒傾斜鉛筆",
+      "en": "Tilted Shading Pencil",
+      "ja": "傾き対応鉛筆",
+      "ko": "기울기 연필"
+    },
+    "c)_Pencil-6_Quick_Shade": {
+      "zh-Hans": "快速铺调铅笔",
+      "zh-Hant": "快速鋪調鉛筆",
+      "en": "Quick Shade Pencil",
+      "ja": "クイック陰影鉛筆",
+      "ko": "빠른 명암 연필"
+    },
+    "d)_Ink-1_Precision": {
+      "zh-Hans": "精密针管勾线笔",
+      "zh-Hant": "精密針管勾線筆",
+      "en": "Precision Ink Pen",
+      "ja": "精密ミリペン",
+      "ko": "정밀 잉크 펜"
+    },
+    "d)_Ink-2_Fineliner": {
+      "zh-Hans": "细字勾线笔",
+      "zh-Hant": "細字勾線筆",
+      "en": "Fineliner Pen",
+      "ja": "ファインライナー",
+      "ko": "파인라이너 펜"
+    },
+    "d)_Ink-3_Gpen": {
+      "zh-Hans": "漫画 G 笔",
+      "zh-Hant": "漫畫 G 筆",
+      "en": "Manga G-Pen",
+      "ja": "漫画 Gペン",
+      "ko": "만화 G펜"
+    },
+    "d)_Ink-4_Pen_Rough": {
+      "zh-Hans": "粗粝蘸水钢笔",
+      "zh-Hant": "粗獷蘸水鋼筆",
+      "en": "Rough Ink Pen",
+      "ja": "ラフつけペン",
+      "ko": "거친 잉크 펜"
+    },
+    "d)_Ink-7_Brush_Rough": {
+      "zh-Hans": "粗粝毛笔勾线",
+      "zh-Hant": "粗獷毛筆勾線",
+      "en": "Rough Ink Brush",
+      "ja": "ラフ墨筆ブラシ",
+      "ko": "거친 먹붓 브러시"
+    },
+    "d)_Ink-8_Sumi-e": {
+      "zh-Hans": "水墨毛笔",
+      "zh-Hant": "水墨毛筆",
+      "en": "Sumi-e Ink Brush",
+      "ja": "水墨画筆",
+      "ko": "수묵 붓"
+    },
+    "e)_Marker_Chisel_Smooth": {
+      "zh-Hans": "顺滑斜头马克笔",
+      "zh-Hant": "順滑斜頭馬克筆",
+      "en": "Smooth Chisel Marker",
+      "ja": "滑らか平芯マーカー",
+      "ko": "부드러운 사선 마커"
+    },
+    "e)_Marker_Details": {
+      "zh-Hans": "细节马克笔",
+      "zh-Hant": "細節馬克筆",
+      "en": "Detail Marker",
+      "ja": "ディテールマーカー",
+      "ko": "디테일 마커"
+    },
+    "e)_Marker_Dry": {
+      "zh-Hans": "干枯马克笔",
+      "zh-Hant": "乾枯馬克筆",
+      "en": "Dry Marker",
+      "ja": "かすれマーカー",
+      "ko": "드라이 마커"
+    },
+    "f)_Bristles-1_Details": {
+      "zh-Hans": "精细鬃毛刷",
+      "zh-Hant": "精細鬃毛刷",
+      "en": "Detail Bristle Brush",
+      "ja": "ディテール剛毛ブラシ",
+      "ko": "디테일 돈모 브러시"
+    },
+    "f)_Bristles-2_Flat_Rough": {
+      "zh-Hans": "粗犷平头鬃毛刷",
+      "zh-Hant": "粗獷平頭鬃毛刷",
+      "en": "Rough Flat Bristles",
+      "ja": "ラフ平筆剛毛",
+      "ko": "거친 납작 돈모 브러시"
+    },
+    "f)_Bristles-3_Large_Smooth": {
+      "zh-Hans": "顺滑宽鬃毛刷",
+      "zh-Hant": "順滑寬鬃毛刷",
+      "en": "Large Smooth Bristles",
+      "ja": "滑らか大型剛毛ブラシ",
+      "ko": "부드러운 대형 돈모 브러시"
+    },
+    "f)_Bristles-4_Glaze": {
+      "zh-Hans": "罩染鬃毛刷",
+      "zh-Hant": "罩染鬃毛刷",
+      "en": "Glaze Bristle Brush",
+      "ja": "グレージング剛毛ブラシ",
+      "ko": "글레이징 돈모 브러시"
+    },
+    "f)_Bristles-5_Flat": {
+      "zh-Hans": "平头鬃毛刷",
+      "zh-Hant": "平頭鬃毛刷",
+      "en": "Flat Bristle Brush",
+      "ja": "平筆剛毛ブラシ",
+      "ko": "납작 돈모 브러시"
+    },
+    "f)_Charcoal_Rock_Soft": {
+      "zh-Hans": "柔质炭岩笔",
+      "zh-Hant": "柔質炭岩筆",
+      "en": "Soft Charcoal Rock",
+      "ja": "ソフト岩木炭",
+      "ko": "부드러운 목탄 스틱"
+    },
+    "f)_Dry_Roller": {
+      "zh-Hans": "干刷肌理滚筒",
+      "zh-Hant": "乾刷肌理滾筒",
+      "en": "Dry Texture Roller",
+      "ja": "ドライローラーブラシ",
+      "ko": "드라이 텍스처 롤러"
+    },
+    "g)_Dry_Bristles": {
+      "zh-Hans": "干画鬃毛刷",
+      "zh-Hant": "乾畫鬃毛刷",
+      "en": "Dry Bristles",
+      "ja": "ドライ剛毛ブラシ",
+      "ko": "드라이 돈모 브러시"
+    },
+    "g)_Dry_Bristles_Eroded": {
+      "zh-Hans": "枯笔侵蚀鬃毛刷",
+      "zh-Hant": "枯筆侵蝕鬃毛刷",
+      "en": "Eroded Dry Bristles",
+      "ja": "かすれ侵食剛毛",
+      "ko": "갈필 침식 돈모 브러시"
+    },
+    "g)_Dry_Brushing": {
+      "zh-Hans": "干刷扫擦笔",
+      "zh-Hant": "乾刷掃擦筆",
+      "en": "Dry Brushing",
+      "ja": "ドライブラッシング",
+      "ko": "드라이 브러싱"
+    },
+    "g)_Dry_Textured_Creases": {
+      "zh-Hans": "干画褶皱肌理刷",
+      "zh-Hant": "乾畫褶皺肌理刷",
+      "en": "Dry Textured Creases",
+      "ja": "ドライ皺テクスチャ",
+      "ko": "드라이 주름 질감 브러시"
+    },
+    "h)_Chalk_Details": {
+      "zh-Hans": "细节粉笔",
+      "zh-Hant": "細節粉筆",
+      "en": "Detail Chalk",
+      "ja": "ディテールチョーク",
+      "ko": "디테일 분필"
+    },
+    "h)_Chalk_Grainy": {
+      "zh-Hans": "颗粒粉笔",
+      "zh-Hant": "顆粒粉筆",
+      "en": "Grainy Chalk",
+      "ja": "粒状チョーク",
+      "ko": "입자 분필"
+    },
+    "h)_Chalk_Soft": {
+      "zh-Hans": "柔和粉笔",
+      "zh-Hant": "柔和粉筆",
+      "en": "Soft Chalk",
+      "ja": "ソフトチョーク",
+      "ko": "부드러운 분필"
+    },
+    "h)_Charcoal_Pencil_Medium": {
+      "zh-Hans": "中号炭铅笔",
+      "zh-Hant": "中號炭鉛筆",
+      "en": "Medium Charcoal Pencil",
+      "ja": "中太チャコール鉛筆",
+      "ko": "중간 목탄 연필"
+    },
+    "h)_Charcoal_Pencil_Thin": {
+      "zh-Hans": "细头炭铅笔",
+      "zh-Hant": "細頭炭鉛筆",
+      "en": "Thin Charcoal Pencil",
+      "ja": "細芯チャコール鉛筆",
+      "ko": "가는 목탄 연필"
+    },
+    "h)_Charcoal_pencil_large": {
+      "zh-Hans": "粗头炭铅笔",
+      "zh-Hant": "粗頭炭鉛筆",
+      "en": "Large Charcoal Pencil",
+      "ja": "太芯チャコール鉛筆",
+      "ko": "굵은 목탄 연필"
+    },
+    "i)_Wet_Bristles": {
+      "zh-Hans": "湿画鬃毛刷",
+      "zh-Hant": "濕畫鬃毛刷",
+      "en": "Wet Bristles",
+      "ja": "ウェット剛毛ブラシ",
+      "ko": "습식 돈모 브러시"
+    },
+    "i)_Wet_Bristles_Rough": {
+      "zh-Hans": "粗犷湿画鬃毛刷",
+      "zh-Hant": "粗獷濕畫鬃毛刷",
+      "en": "Rough Wet Bristles",
+      "ja": "ラフウェット剛毛",
+      "ko": "거친 습식 돈모 브러시"
+    },
+    "i)_Wet_Circle": {
+      "zh-Hans": "湿画圆头油画笔",
+      "zh-Hant": "濕畫圓頭油畫筆",
+      "en": "Wet Round Oil Brush",
+      "ja": "ウェット丸筆",
+      "ko": "습식 원형 유화 브러시"
+    },
+    "i)_Wet_Knife": {
+      "zh-Hans": "湿画油画刮刀",
+      "zh-Hant": "濕畫油畫刮刀",
+      "en": "Wet Palette Knife",
+      "ja": "ウェットペインティングナイフ",
+      "ko": "습식 팔레트 나이프"
+    },
+    "i)_Wet_Paint": {
+      "zh-Hans": "湿画油彩主刷",
+      "zh-Hant": "濕畫油彩主刷",
+      "en": "Wet Paint Brush",
+      "ja": "ウェットペイント",
+      "ko": "습식 페인트 브러시"
+    },
+    "i)_Wet_Paint_Details": {
+      "zh-Hans": "湿画油彩细节笔",
+      "zh-Hant": "濕畫油彩細節筆",
+      "en": "Wet Paint Details",
+      "ja": "ウェットペイント細部",
+      "ko": "습식 페인트 디테일"
+    },
+    "i)_Wet_Smear": {
+      "zh-Hans": "湿画抹色刷",
+      "zh-Hant": "濕畫抹色刷",
+      "en": "Wet Smear Brush",
+      "ja": "ウェットにじみ伸ばし",
+      "ko": "습식 문지르기 브러시"
+    },
+    "i)_Wet_Textured_Soft": {
+      "zh-Hans": "柔质肌理湿画刷",
+      "zh-Hant": "柔質肌理濕畫刷",
+      "en": "Soft Textured Wet Brush",
+      "ja": "ソフト質感ウェット",
+      "ko": "부드러운 질감 습식 브러시"
+    },
+    "j)_Watercolor_Fringe": {
+      "zh-Hans": "水彩水痕边刷",
+      "zh-Hant": "水彩水痕邊刷",
+      "en": "Watercolor Fringe",
+      "ja": "水彩フリンジブラシ",
+      "ko": "수채 물자국 브러시"
+    },
+    "j)_Watercolor_Texture": {
+      "zh-Hans": "水彩纸纹刷",
+      "zh-Hant": "水彩紙紋刷",
+      "en": "Watercolor Texture",
+      "ja": "水彩紙目ブラシ",
+      "ko": "수채 종이 질감 브러시"
+    },
+    "j)_Waterpaint_Hard_Edges": {
+      "zh-Hans": "硬边水彩刷",
+      "zh-Hant": "硬邊水彩刷",
+      "en": "Hard-Edge Waterpaint",
+      "ja": "ハードエッジ水彩",
+      "ko": "하드 엣지 수채 브러시"
+    },
+    "j)_Waterpaint_Soft_Edges": {
+      "zh-Hans": "柔边水彩刷",
+      "zh-Hant": "柔邊水彩刷",
+      "en": "Soft-Edge Waterpaint",
+      "ja": "ソフトエッジ水彩",
+      "ko": "소프트 엣지 수채 브러시"
+    },
+    "k)_Blender_Basic": {
+      "zh-Hans": "基础混色笔",
+      "zh-Hant": "基礎混色筆",
+      "en": "Basic Blender",
+      "ja": "基本ブレンダー",
+      "ko": "기본 블렌더"
+    },
+    "k)_Blender_Blur": {
+      "zh-Hans": "柔化模糊混色笔",
+      "zh-Hant": "柔化模糊混色筆",
+      "en": "Blur Blender",
+      "ja": "ぼかしブレンダー",
+      "ko": "블러 블렌더"
+    },
+    "k)_Blender_Knife_Edge": {
+      "zh-Hans": "刮刀刃口混色笔",
+      "zh-Hant": "刮刀刃口混色筆",
+      "en": "Knife-Edge Blender",
+      "ja": "ナイフエッジ混色",
+      "ko": "나이프 엣지 블렌더"
+    },
+    "k)_Blender_Pixelize": {
+      "zh-Hans": "像素化混色笔",
+      "zh-Hant": "像素化混色筆",
+      "en": "Pixelize Blender",
+      "ja": "ピクセル化ブレンダー",
+      "ko": "픽셀화 블렌더"
+    },
+    "k)_Blender_Rake": {
+      "zh-Hans": "耙形拉丝混色笔",
+      "zh-Hant": "耙形拉絲混色筆",
+      "en": "Rake Blender",
+      "ja": "レーキ混色ブラシ",
+      "ko": "갈퀴 블렌더"
+    },
+    "k)_Blender_Smear": {
+      "zh-Hans": "涂抹推色混色笔",
+      "zh-Hant": "塗抹推色混色筆",
+      "en": "Smear Blender",
+      "ja": "指先塗り伸ばし混色",
+      "ko": "문지르기 블렌더"
+    },
+    "k)_Blender_Textured_Soft": {
+      "zh-Hans": "柔质肌理混色笔",
+      "zh-Hant": "柔質肌理混色筆",
+      "en": "Soft Textured Blender",
+      "ja": "ソフト質感ブレンダー",
+      "ko": "부드러운 질감 블렌더"
+    },
+    "l)_Adjust_Color": {
+      "zh-Hans": "色彩调整刷",
+      "zh-Hant": "色彩調整刷",
+      "en": "Color Adjust Brush",
+      "ja": "カラー調整ブラシ",
+      "ko": "색상 보정 브러시"
+    },
+    "l)_Adjust_Dodge": {
+      "zh-Hans": "减淡提亮刷",
+      "zh-Hant": "減淡提亮刷",
+      "en": "Dodge Adjust Brush",
+      "ja": "覆い焼き調整ブラシ",
+      "ko": "닷지 밝기 보정 브러시"
+    },
+    "l)_Adjust_Lighten": {
+      "zh-Hans": "变亮调整刷",
+      "zh-Hant": "變亮調整刷",
+      "en": "Lighten Adjust Brush",
+      "ja": "比較（明）調整ブラシ",
+      "ko": "밝게 하기 보정 브러시"
+    },
+    "l)_Adjust_Multiply": {
+      "zh-Hans": "正片叠底压暗刷",
+      "zh-Hant": "色彩增值壓暗刷",
+      "en": "Multiply Adjust Brush",
+      "ja": "乗算調整ブラシ",
+      "ko": "곱하기 음영 보정 브러시"
+    },
+    "l)_Adjust_Overlay_Burn": {
+      "zh-Hans": "叠加加深调整刷",
+      "zh-Hant": "覆蓋加深調整刷",
+      "en": "Overlay Burn Brush",
+      "ja": "オーバーレイ焼き込み",
+      "ko": "오버레이 번 보정 브러시"
+    },
+    "t)_Shapes_Fill": {
+      "zh-Hans": "剪影块面填充刷",
+      "zh-Hant": "剪影塊面填充刷",
+      "en": "Shape Fill Brush",
+      "ja": "シェイプ塗りつぶし",
+      "ko": "도형 채우기 브러시"
+    },
+    "t)_Shapes_Mecha": {
+      "zh-Hans": "机甲硬面造型刷",
+      "zh-Hant": "機甲硬面造型刷",
+      "en": "Mecha Shapes Brush",
+      "ja": "メカ造形シェイプ",
+      "ko": "메카 도형 브러시"
+    },
+    "t)_Shapes_Rounded": {
+      "zh-Hans": "圆角几何造型刷",
+      "zh-Hant": "圓角幾何造型刷",
+      "en": "Rounded Shapes Brush",
+      "ja": "角丸シェイプブラシ",
+      "ko": "둥근 도형 브러시"
+    },
+    "t)_Shapes_Spikes": {
+      "zh-Hans": "尖刺造型刷",
+      "zh-Hant": "尖刺造型刷",
+      "en": "Spikes Shapes Brush",
+      "ja": "スパイク造形シェイプ",
+      "ko": "스파이크 도형 브러시"
+    },
+    "t)_Shapes_Square": {
+      "zh-Hans": "方形块面造型刷",
+      "zh-Hant": "方形塊面造型刷",
+      "en": "Square Shapes Brush",
+      "ja": "スクエアシェイプ",
+      "ko": "사각 도형 브러시"
+    },
+    "u)_Pixel_Art": {
+      "zh-Hans": "像素点画笔",
+      "zh-Hant": "像素點畫筆",
+      "en": "Pixel Art Pen",
+      "ja": "ドット絵ペン",
+      "ko": "픽셀 아트 펜"
+    },
+    "u)_Pixel_Art_Dithering": {
+      "zh-Hans": "像素抖动网点笔",
+      "zh-Hant": "像素抖動網點筆",
+      "en": "Pixel Art Dithering",
+      "ja": "ドット絵ディザリング",
+      "ko": "픽셀 아트 디더링"
+    },
+    "u)_Pixel_Art_Fill": {
+      "zh-Hans": "像素大块填充笔",
+      "zh-Hant": "像素大塊填充筆",
+      "en": "Pixel Art Fill",
+      "ja": "ドット絵塗りつぶし",
+      "ko": "픽셀 아트 채우기"
+    },
+    "v)_Clone_Tool": {
+      "zh-Hans": "仿制图章刷",
+      "zh-Hant": "仿製圖章刷",
+      "en": "Clone Stamp Tool",
+      "ja": "コピースタンプ",
+      "ko": "복제 도장 브러시"
+    },
+    "v)_Distort_Grow": {
+      "zh-Hans": "液化膨胀刷",
+      "zh-Hant": "液化膨脹刷",
+      "en": "Distort Grow",
+      "ja": "ゆがみ膨張ブラシ",
+      "ko": "왜곡 팽창 브러시"
+    },
+    "v)_Distort_Move": {
+      "zh-Hans": "液化推移刷",
+      "zh-Hant": "液化推移刷",
+      "en": "Distort Move",
+      "ja": "ゆがみ移動ブラシ",
+      "ko": "왜곡 이동 브러시"
+    },
+    "v)_Distort_Shrink": {
+      "zh-Hans": "液化收缩刷",
+      "zh-Hant": "液化收縮刷",
+      "en": "Distort Shrink",
+      "ja": "ゆがみ収縮ブラシ",
+      "ko": "왜곡 수축 브러시"
+    },
+    "v)_Experimental_Webs": {
+      "zh-Hans": "实验蛛网连线笔",
+      "zh-Hant": "實驗蛛網連線筆",
+      "en": "Experimental Webs",
+      "ja": "実験クモの巣ブラシ",
+      "ko": "거미줄 실험 브러시"
+    },
+    "v)_Sketching-1_Chrome_Thin": {
+      "zh-Hans": "细丝连线速写笔 1",
+      "zh-Hant": "細絲連線速寫筆 1",
+      "en": "Thin Chrome Sketch 1",
+      "ja": "細線スケッチ 1",
+      "ko": "가는 크롬 스케치 1"
+    },
+    "v)_Sketching-2_Chrome_Large": {
+      "zh-Hans": "宽幅连线速写笔 2",
+      "zh-Hant": "寬幅連線速寫筆 2",
+      "en": "Large Chrome Sketch 2",
+      "ja": "太線スケッチ 2",
+      "ko": "넓은 크롬 스케치 2"
+    },
+    "v)_Sketching-3_Leaky": {
+      "zh-Hans": "渗墨速写笔 3",
+      "zh-Hant": "滲墨速寫筆 3",
+      "en": "Leaky Ink Sketch 3",
+      "ja": "にじみインクスケッチ 3",
+      "ko": "번지는 잉크 스케치 3"
+    },
+    "v)_Texture_Impressionism": {
+      "zh-Hans": "印象派色点肌理刷",
+      "zh-Hant": "印象派色點肌理刷",
+      "en": "Impressionism Texture",
+      "ja": "印象派タッチテクスチャ",
+      "ko": "인상파 터치 텍스처"
+    },
+    "v)_Texture_Pointillism": {
+      "zh-Hans": "点彩派肌理刷",
+      "zh-Hant": "點彩派肌理刷",
+      "en": "Pointillism Texture",
+      "ja": "点描画テクスチャ",
+      "ko": "점묘화 텍스처"
+    },
+    "w)_Texture_Normal_Map": {
+      "zh-Hans": "法线贴图绘制刷",
+      "zh-Hant": "法線貼圖繪製刷",
+      "en": "Normal Map Brush",
+      "ja": "ノーマルマップブラシ",
+      "ko": "노멀 맵 브러시"
+    },
+    "x)_Filter_Blur": {
+      "zh-Hans": "滤镜模糊刷",
+      "zh-Hant": "濾鏡模糊刷",
+      "en": "Blur Filter Brush",
+      "ja": "ぼかしフィルターブラシ",
+      "ko": "블러 필터 브러시"
+    },
+    "x)_Filter_Sharpen": {
+      "zh-Hans": "滤镜锐化刷",
+      "zh-Hant": "濾鏡銳化刷",
+      "en": "Sharpen Filter Brush",
+      "ja": "シャープフィルターブラシ",
+      "ko": "샤픈 필터 브러시"
+    },
+    "y)_Screentone_Moire": {
+      "zh-Hans": "摩尔纹网点刷",
+      "zh-Hant": "摩爾紋網點刷",
+      "en": "Moiré Screentone",
+      "ja": "モアレトーンブラシ",
+      "ko": "모아레 스크린톤"
+    },
+    "y)_Screentone_Pressure": {
+      "zh-Hans": "压感渐变网点刷",
+      "zh-Hant": "壓感漸層網點刷",
+      "en": "Pressure Screentone",
+      "ja": "筆圧スクリーントーン",
+      "ko": "필압 스크린톤"
+    },
+    "y)_Screentones_Regular": {
+      "zh-Hans": "标准规则网点刷",
+      "zh-Hant": "標準規則網點刷",
+      "en": "Regular Screentones",
+      "ja": "標準スクリーントーン",
+      "ko": "표준 스크린톤"
+    },
+    "y)_Texture_Big": {
+      "zh-Hans": "大面积肌理刷",
+      "zh-Hant": "大面積肌理刷",
+      "en": "Large Texture Brush",
+      "ja": "広範囲テクスチャ",
+      "ko": "대형 질감 브러시"
+    },
+    "y)_Texture_Crackles": {
+      "zh-Hans": "龟裂纹肌理刷",
+      "zh-Hant": "龜裂紋肌理刷",
+      "en": "Crackles Texture",
+      "ja": "ひび割れテクスチャ",
+      "ko": "갈라짐 텍스처"
+    },
+    "y)_Texture_Hair": {
+      "zh-Hans": "发丝肌理刷",
+      "zh-Hant": "髮絲肌理刷",
+      "en": "Hair Strands Texture",
+      "ja": "毛並み・髪テクスチャ",
+      "ko": "머리카락 질감 브러시"
+    },
+    "y)_Texture_Large_Splat": {
+      "zh-Hans": "大颗粒飞溅肌理刷",
+      "zh-Hant": "大顆粒飛濺肌理刷",
+      "en": "Large Splat Texture",
+      "ja": "大粒飛沫テクスチャ",
+      "ko": "큰 물방울 튀김 텍스처"
+    },
+    "y)_Texture_Noise": {
+      "zh-Hans": "噪点颗粒肌理刷",
+      "zh-Hant": "雜訊顆粒肌理刷",
+      "en": "Noise Grain Texture",
+      "ja": "ノイズ粒子テクスチャ",
+      "ko": "노이즈 입자 텍스처"
+    },
+    "y)_Texture_Random_Particles": {
+      "zh-Hans": "随机粒子撒点刷",
+      "zh-Hant": "隨機粒子撒點刷",
+      "en": "Random Particles",
+      "ja": "ランダム粒子テクスチャ",
+      "ko": "랜덤 파티클 텍스처"
+    },
+    "y)_Texture_Reptile": {
+      "zh-Hans": "爬行动物鳞片肌理刷",
+      "zh-Hant": "爬行動物鱗片肌理刷",
+      "en": "Reptile Scales Texture",
+      "ja": "爬虫類ウロコテクスチャ",
+      "ko": "파충류 비늘 텍스처"
+    },
+    "y)_Texture_Snow_Pile": {
+      "zh-Hans": "积雪颗粒肌理刷",
+      "zh-Hant": "積雪顆粒肌理刷",
+      "en": "Snow Pile Texture",
+      "ja": "積雪テクスチャ",
+      "ko": "눈더미 텍스처"
+    },
+    "y)_Texture_Spines": {
+      "zh-Hans": "刺毛肌理刷",
+      "zh-Hant": "刺毛肌理刷",
+      "en": "Spines Texture",
+      "ja": "トゲ・刺毛テクスチャ",
+      "ko": "가시 질감 텍스처"
+    },
+    "y)_Texture_Splat": {
+      "zh-Hans": "飞溅点渍肌理刷",
+      "zh-Hant": "飛濺點漬肌理刷",
+      "en": "Splat Texture",
+      "ja": "飛沫テクスチャ",
+      "ko": "튀김 자국 텍스처"
+    },
+    "y)_Texture_Spray": {
+      "zh-Hans": "喷洒颗粒肌理刷",
+      "zh-Hant": "噴灑顆粒肌理刷",
+      "en": "Spray Texture",
+      "ja": "スプレー粒子テクスチャ",
+      "ko": "스프레이 입자 텍스처"
+    },
+    "y)_Texture_Starfield": {
+      "zh-Hans": "星空星尘肌理刷",
+      "zh-Hant": "星空星塵肌理刷",
+      "en": "Starfield Texture",
+      "ja": "星空スターフィールド",
+      "ko": "별빛 밤하늘 텍스처"
+    },
+    "y)_Texture_Wood_Fiber": {
+      "zh-Hans": "木纤维肌理刷",
+      "zh-Hant": "木纖維肌理刷",
+      "en": "Wood Fiber Texture",
+      "ja": "木目繊維テクスチャ",
+      "ko": "나무결 섬유 텍스처"
+    },
+    "z)_Stamp_Bokeh": {
+      "zh-Hans": "散景光斑印章",
+      "zh-Hant": "散景光斑印章",
+      "en": "Bokeh Light Stamp",
+      "ja": "玉ボケ光スタンプ",
+      "ko": "보케 빛망울 스탬프"
+    },
+    "z)_Stamp_Floor": {
+      "zh-Hans": "地面石纹印章",
+      "zh-Hant": "地面石紋印章",
+      "en": "Floor Texture Stamp",
+      "ja": "地面テクスチャスタンプ",
+      "ko": "바닥 질감 스탬프"
+    },
+    "z)_Stamp_Grass": {
+      "zh-Hans": "单簇草叶印章",
+      "zh-Hant": "單簇草葉印章",
+      "en": "Grass Stamp",
+      "ja": "草むらスタンプ",
+      "ko": "풀잎 스탬프"
+    },
+    "z)_Stamp_Grass_Patch": {
+      "zh-Hans": "成片草丛印章",
+      "zh-Hant": "成片草叢印章",
+      "en": "Grass Patch Stamp",
+      "ja": "草原パッチスタンプ",
+      "ko": "풀밭 무리 스탬프"
+    },
+    "z)_Stamp_Hearts": {
+      "zh-Hans": "爱心撒点印章",
+      "zh-Hant": "愛心撒點印章",
+      "en": "Hearts Stamp",
+      "ja": "ハートスタンプ",
+      "ko": "하트 스탬프"
+    },
+    "z)_Stamp_Herbals": {
+      "zh-Hans": "草本植物印章",
+      "zh-Hant": "草本植物印章",
+      "en": "Herbals Stamp",
+      "ja": "ハーブ植物スタンプ",
+      "ko": "허브 식물 스탬프"
+    },
+    "z)_Stamp_Leaves": {
+      "zh-Hans": "树叶散落印章",
+      "zh-Hant": "樹葉散落印章",
+      "en": "Leaves Stamp",
+      "ja": "木の葉スタンプ",
+      "ko": "나뭇잎 스탬프"
+    },
+    "z)_Stamp_Mountains_Distant": {
+      "zh-Hans": "远山剪影印章",
+      "zh-Hant": "遠山剪影印章",
+      "en": "Distant Mountains Stamp",
+      "ja": "遠景山並みスタンプ",
+      "ko": "원경 산맥 스탬프"
+    },
+    "z)_Stamp_Shoujo_Bubbles": {
+      "zh-Hans": "少女漫画泡泡印章",
+      "zh-Hant": "少女漫畫泡泡印章",
+      "en": "Shoujo Bubbles Stamp",
+      "ja": "少女漫画バブルスタンプ",
+      "ko": "순정만화 버블 스탬프"
+    },
+    "z)_Stamp_Sparkles": {
+      "zh-Hans": "星芒闪光印章",
+      "zh-Hant": "星芒閃光印章",
+      "en": "Sparkles Stamp",
+      "ja": "キラキラ星光スタンプ",
+      "ko": "반짝임 스탬프"
+    },
+    "z)_Stamp_Stylised_Tree": {
+      "zh-Hans": "风格化树木印章",
+      "zh-Hant": "風格化樹木印章",
+      "en": "Stylised Tree Stamp",
+      "ja": "スタイライズ樹木スタンプ",
+      "ko": "스타일화 나무 스탬프"
+    },
+    "z)_Stamp_Vegetal": {
+      "zh-Hans": "枝叶植被印章",
+      "zh-Hant": "枝葉植被印章",
+      "en": "Vegetal Foliage Stamp",
+      "ja": "植物フォリッジスタンプ",
+      "ko": "식물 잎사귀 스탬프"
+    },
+    "z)_Stamp_Water": {
+      "zh-Hans": "水波纹理印章",
+      "zh-Hant": "水波紋理印章",
+      "en": "Water Ripple Stamp",
+      "ja": "水面テクスチャスタンプ",
+      "ko": "물결 무늬 스탬프"
+    }
+  }
+}

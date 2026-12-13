@@ -4,7 +4,7 @@
   "name": "RGBA 厚涂油画笔刷包",
   "title": "RGBA 厚涂油画笔刷包",
   "description": "包含 6 支公有领域（CC0）多色厚涂油画与刀画肌理笔刷，支持彩色印章与立体涂抹过渡，适合快速表现厚重油彩笔触。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Ramon Miranda (CC0)",
   "kind": "brush_pack",
   "category": "brush",
@@ -12,6 +12,7 @@
   "license": "CC-0-1.0",
   "brush_format": "kpp",
   "brush_count": 6,
+  "brush_i18n": "brush_lang.json",
   "icon": "icon.png",
   "readme": "README.md",
   "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/rgba-impasto-brushes",
@@ -26,5 +27,52 @@
       "kind": "gif",
       "caption": "RGBA 厚涂油画与油画刀动态笔触演示"
     }
-  ]
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "RGBA 厚涂油画笔刷包",
+      "description": "包含 6 支公有领域（CC0）多色厚涂油画与刀画肌理笔刷，支持彩色印章与立体涂抹过渡，适合快速表现厚重油彩笔触。",
+      "readme": "README.md",
+      "media": {
+        "media/strokes.png": "全套 6 支 RGBA 厚涂油画与刀画肌理笔触一览",
+        "media/demo.gif": "RGBA 厚涂油画与油画刀动态笔触演示"
+      }
+    },
+    "zh-Hant": {
+      "title": "RGBA 厚塗油畫筆刷包",
+      "description": "包含 6 支公眾領域（CC0）多色厚塗油畫與刀畫肌理筆刷，支援彩色印章與立體塗抹過渡，適合快速表現厚重油彩筆觸。",
+      "readme": "README.zh-Hant.md",
+      "media": {
+        "media/strokes.png": "全套 6 支 RGBA 厚塗油畫與刀畫肌理筆觸一覽",
+        "media/demo.gif": "RGBA 厚塗油畫與油畫刀動態筆觸示範"
+      }
+    },
+    "en": {
+      "title": "RGBA Impasto Oil Brush Pack",
+      "description": "6 public-domain (CC0) multicolor impasto oil and palette-knife texture brushes with full-color stamps and dimensional smudging for rich, sculpted brushwork.",
+      "readme": "README.en.md",
+      "media": {
+        "media/strokes.png": "Full stroke preview of all 6 RGBA impasto oil and palette-knife brushes",
+        "media/demo.gif": "RGBA impasto oil and palette-knife animated stroke demo"
+      }
+    },
+    "ja": {
+      "title": "RGBA 厚塗り油彩ブラシパック",
+      "description": "パブリックドメイン（CC0）の多色厚塗り油彩＆ナイフ質感ブラシ 6本を収録。カラースタンプと立体的な混色ストロークで重厚な油彩表現を素早く描けます。",
+      "readme": "README.ja.md",
+      "media": {
+        "media/strokes.png": "RGBA 厚塗り油彩・ナイフ質感ブラシ全6本のストローク一覧",
+        "media/demo.gif": "RGBA 厚塗り油彩・ペインティングナイフのストロークデモ"
+      }
+    },
+    "ko": {
+      "title": "RGBA 임파스토 유화 브러시 팩",
+      "description": "컬러 스탬프와 입체적인 문지름 혼색을 지원하는 퍼블릭 도메인(CC0) 다색 임파스토 유화 및 팔레트 나이프 질감 브러시 6종을 수록했습니다.",
+      "readme": "README.ko.md",
+      "media": {
+        "media/strokes.png": "RGBA 임파스토 유화 및 팔레트 나이프 브러시 6종 전체 스트로크 모음",
+        "media/demo.gif": "RGBA 임파스토 유화 및 팔레트 나이프 스트로크 데모"
+      }
+    }
+  }
 }

@@ -4,7 +4,7 @@
   "name": "水彩与素描扩展笔刷包",
   "title": "水彩与素描扩展笔刷包",
   "description": "包含 21 支公有领域（CC0）水彩晕染、飞溅水痕、基础素描铅笔与湿画刮刀笔刷（16 支水彩/基础 KPP 与 5 支 CC0 素描/湿画 MYB），含配套水彩纸纹理。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Ramon Miranda, David Revoy, Guillaume Loussarévian (CC0)",
   "kind": "brush_pack",
   "category": "brush",
@@ -12,6 +12,7 @@
   "license": "CC-0-1.0",
   "brush_format": "kpp",
   "brush_count": 21,
+  "brush_i18n": "brush_lang.json",
   "icon": "icon.png",
   "readme": "README.md",
   "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/watercolor-sketch-brushes",
@@ -26,5 +27,52 @@
       "kind": "gif",
       "caption": "水彩与素描扩展笔刷动态笔触演示"
     }
-  ]
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "水彩与素描扩展笔刷包",
+      "description": "包含 21 支公有领域（CC0）水彩晕染、飞溅水痕、基础素描铅笔与湿画刮刀笔刷（16 支水彩/基础 KPP 与 5 支 CC0 素描/湿画 MYB），含配套水彩纸纹理。",
+      "readme": "README.md",
+      "media": {
+        "media/strokes.png": "水彩晕染、飞溅水痕与 MyPaint 素描/湿画代表性笔触一览",
+        "media/demo.gif": "水彩与素描扩展笔刷动态笔触演示"
+      }
+    },
+    "zh-Hant": {
+      "title": "水彩與素描擴充筆刷包",
+      "description": "包含 21 支公眾領域（CC0）水彩暈染、飛濺水痕、基礎素描鉛筆與濕畫刮刀筆刷（16 支水彩/基礎 KPP 與 5 支 CC0 素描/濕畫 MYB），含配套水彩紙紋理。",
+      "readme": "README.zh-Hant.md",
+      "media": {
+        "media/strokes.png": "水彩暈染、飛濺水痕與 MyPaint 素描/濕畫代表性筆觸一覽",
+        "media/demo.gif": "水彩與素描擴充筆刷動態筆觸示範"
+      }
+    },
+    "en": {
+      "title": "Watercolor & Sketch Expansion Brush Pack",
+      "description": "21 public-domain (CC0) watercolor wash, splatter, drafting pencil, and wet palette-knife brushes (16 KPP watercolor/essential brushes + 5 MYB MyPaint sketch/wet brushes) with bundled watercolor paper textures.",
+      "readme": "README.en.md",
+      "media": {
+        "media/strokes.png": "Representative watercolor wash, splatter, and MyPaint sketch/wet strokes",
+        "media/demo.gif": "Watercolor and sketch expansion brushes animated stroke demo"
+      }
+    },
+    "ja": {
+      "title": "水彩＆スケッチ拡張ブラシパック",
+      "description": "パブリックドメイン（CC0）の水彩にじみ・飛沫・素描鉛筆・ウェットナイフブラシ 21本（水彩／基本 KPP 16本＋MyPaint 素描／ウェット MYB 5本）を収録。水彩紙テクスチャ同梱。",
+      "readme": "README.ja.md",
+      "media": {
+        "media/strokes.png": "水彩にじみ・飛沫と MyPaint スケッチ／ウェットの代表的なストローク一覧",
+        "media/demo.gif": "水彩＆スケッチ拡張ブラシのストロークデモ"
+      }
+    },
+    "ko": {
+      "title": "수채화 및 스케치 확장 브러시 팩",
+      "description": "수채 번짐, 물방울 튀김, 소묘 연필, 습식 나이프 브러시 21종(수채/기본 KPP 16종 + MyPaint 소묘/습식 MYB 5종)과 전용 수채화지 텍스처를 수록했습니다.",
+      "readme": "README.ko.md",
+      "media": {
+        "media/strokes.png": "수채 번짐, 물방울 튀김 및 MyPaint 스케치·습식 대표 스트로크 모음",
+        "media/demo.gif": "수채화 및 스케치 확장 브러시 스트로크 데모"
+      }
+    }
+  }
 }

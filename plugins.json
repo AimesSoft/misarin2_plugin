@@ -7,7 +7,7 @@
       "name": "二次元人偶与打光参考",
       "title": "二次元人偶与打光参考",
       "description": "六头身二次元 3D 参考人偶：多机位摄影角、太阳时间等预设打光环境、内置固定模特姿势与一键烘焙到画布图层。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "MisaRin",
       "category": "3d",
       "minHostVersion": "0.5.0",
@@ -55,11 +55,83 @@
           "submenu": "二次元人偶参考"
         }
       ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "二次元人偶与打光参考",
+          "description": "六头身二次元 3D 参考人偶：多机位摄影角、太阳时间等预设打光环境、内置固定模特姿势与一键烘焙到画布图层。",
+          "readme": "README.md",
+          "menus": {
+            "open_studio": "打开人偶与打光工作台",
+            "open_floating_card": "悬浮人偶参考卡片"
+          },
+          "media": {
+            "media/demo.gif": "360° 实时旋转、姿势切换与日照/逆光/霓虹打光预览",
+            "media/modes.png": "赛璐珞（Cel）、起稿线稿（Sketch）与素描体积（Sculpt）渲染模式对比",
+            "media/lighting.png": "太阳自然光、棚拍柔光、动漫逆光与双色霓虹打光预设"
+          }
+        },
+        "zh-Hant": {
+          "title": "二次元人偶與打光參考",
+          "description": "六頭身二次元 3D 參考人偶：多機位攝影角、太陽時間等預設打光環境、內建固定模特姿勢與一鍵烘焙到畫布圖層。",
+          "readme": "README.zh-Hant.md",
+          "menus": {
+            "open_studio": "開啟人偶與打光工作台",
+            "open_floating_card": "懸浮人偶參考卡片"
+          },
+          "media": {
+            "media/demo.gif": "360° 即時旋轉、姿勢切換與日照/逆光/霓虹打光預覽",
+            "media/modes.png": "賽璐珞（Cel）、起稿線稿（Sketch）與素描體積（Sculpt）算繪模式對比",
+            "media/lighting.png": "太陽自然光、棚拍柔光、動漫逆光與雙色霓虹打光預設"
+          }
+        },
+        "en": {
+          "title": "Anime Pose & Lighting Reference",
+          "description": "6-head anime 3D reference mannequin featuring multi-angle camera presets, time-of-day sunlight and studio lighting environments, built-in poses, and one-click baking onto a canvas layer.",
+          "readme": "README.en.md",
+          "menus": {
+            "open_studio": "Open Pose & Lighting Studio",
+            "open_floating_card": "Floating Pose Reference Card"
+          },
+          "media": {
+            "media/demo.gif": "Real-time 360° rotation, pose switching, and sunlight/backlight/neon lighting preview",
+            "media/modes.png": "Comparison of Cel, Sketch, and Sculpt rendering modes",
+            "media/lighting.png": "Sunlight, Studio Soft, Anime Backlight, and Dual Neon lighting presets"
+          }
+        },
+        "ja": {
+          "title": "アニメデッサン人形＆ライティング参考",
+          "description": "6頭身アニメ調 3D デッサン人形：多彩なカメラアングル、太陽時間など各種ライティング環境、内蔵ポーズとワンクリックでのキャンバスレイヤーベイクに対応。",
+          "readme": "README.ja.md",
+          "menus": {
+            "open_studio": "人形＆ライティングスタジオを開く",
+            "open_floating_card": "フローティング人形参考カード"
+          },
+          "media": {
+            "media/demo.gif": "360° リアルタイム回転、ポーズ切替と太陽光／逆光／ネオンのライティングプレビュー",
+            "media/modes.png": "セル（Cel）・スケッチ線画（Sketch）・彫塑ボリューム（Sculpt）のレンダリングモード比較",
+            "media/lighting.png": "太陽光・スタジオソフト光・アニメ逆光・デュアルネオンのライティングプリセット"
+          }
+        },
+        "ko": {
+          "title": "애니메이션 인체 모델 & 조명 레퍼런스",
+          "description": "6등신 애니메이션 3D 레퍼런스 인체 모델: 다각도 카메라 프리셋, 태양 시간대별 조명 환경, 내장 포즈 및 원클릭 캔버스 레이어 베이크를 지원합니다.",
+          "readme": "README.ko.md",
+          "menus": {
+            "open_studio": "인체 모델 및 조명 스튜디오 열기",
+            "open_floating_card": "플로팅 인체 레퍼런스 카드"
+          },
+          "media": {
+            "media/demo.gif": "360° 실시간 회전, 포즈 전환 및 태양광/역광/네온 조명 미리보기",
+            "media/modes.png": "셀(Cel), 스케치 선화(Sketch), 소묘 볼륨(Sculpt) 렌더링 모드 비교",
+            "media/lighting.png": "태양 자연광, 스튜디오 소프트, 애니 역광, 듀얼 네온 조명 프리셋"
+          }
+        }
+      },
       "kind": "plugin",
-      "package": "dist/anime-pose-3d-1.0.0.msr",
+      "package": "dist/anime-pose-3d-1.1.0.msr",
       "path": "plugins/anime-pose-3d",
-      "sha256": "1a05dfb989f7136582e5d4533b1c31aa99024eee1e5ec08dacabbc5b68bcd51a",
-      "size": 8986842
+      "sha256": "0364e59a51d0985272610494b69a4207f8d4b1fa345f5672b9afb326a60407ad",
+      "size": 8993283
     },
     {
       "schema_version": 1,
@@ -67,7 +139,7 @@
       "name": "3D 艺术字生成器",
       "title": "3D 艺术字生成器",
       "description": "多对象 3D 像素与矢量艺术字排版工具，内置 18 套风格材质与自定义贴图，支持可拖拽实时预览、一键插入画布图层与 PNG / GLB / glTF / OBJ / STL 导出。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "MisaRin",
       "category": "3d",
       "minHostVersion": "0.5.0",
@@ -103,11 +175,73 @@
           "menu": "text"
         }
       ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "3D 艺术字生成器",
+          "description": "多对象 3D 像素与矢量艺术字排版工具，内置 18 套风格材质与自定义贴图，支持可拖拽实时预览、一键插入画布图层与 PNG / GLB / glTF / OBJ / STL 导出。",
+          "readme": "README.md",
+          "menus": {
+            "open_cube3d": "3D 艺术字生成器…"
+          },
+          "media": {
+            "media/demo.gif": "3D 艺术字实时视角旋转与内置风格材质切换演示",
+            "media/materials.png": "内置精选 3D 艺术字风格材质一览（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+          }
+        },
+        "zh-Hant": {
+          "title": "3D 藝術字產生器",
+          "description": "多物件 3D 像素與向量藝術字排版工具，內建 18 套風格材質與自訂貼圖，支援可拖曳即時預覽、一鍵插入畫布圖層與 PNG / GLB / glTF / OBJ / STL 匯出。",
+          "readme": "README.zh-Hant.md",
+          "menus": {
+            "open_cube3d": "3D 藝術字產生器…"
+          },
+          "media": {
+            "media/demo.gif": "3D 藝術字即時視角旋轉與內建風格材質切換示範",
+            "media/materials.png": "內建精選 3D 藝術字風格材質一覽（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+          }
+        },
+        "en": {
+          "title": "3D WordArt Generator",
+          "description": "Multi-object 3D pixel and vector word-art tool with 18 built-in style materials, custom textures, interactive orbit preview, one-click canvas layer insertion, and PNG / GLB / glTF / OBJ / STL export.",
+          "readme": "README.en.md",
+          "menus": {
+            "open_cube3d": "3D WordArt Generator…"
+          },
+          "media": {
+            "media/demo.gif": "Real-time 3D word-art orbit and built-in style material switching demo",
+            "media/materials.png": "Curated built-in 3D word-art style materials (Crystal / Cherry / Grass / Purple / Orange / Winter)"
+          }
+        },
+        "ja": {
+          "title": "3D テキストアートジェネレーター",
+          "description": "複数オブジェクト対応の 3D ピクセル／ベクター立体文字ツール。18種類のスタイルマテリアルとカスタムテクスチャ、ドラッグ回転プレビュー、キャンバス挿入、PNG / GLB / glTF / OBJ / STL 書き出しに対応。",
+          "readme": "README.ja.md",
+          "menus": {
+            "open_cube3d": "3D テキストアートジェネレーター…"
+          },
+          "media": {
+            "media/demo.gif": "3D テキストアートのリアルタイム視点回転と内蔵マテリアル切替デモ",
+            "media/materials.png": "内蔵厳選 3D テキストアートマテリアル一覧（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+          }
+        },
+        "ko": {
+          "title": "3D 아트 텍스트 생성기",
+          "description": "다중 오브젝트 3D 픽셀 및 벡터 아트 텍스트 도구로 18종 스타일 재질, 커스텀 텍스처, 실시간 드래그 미리보기, 원클릭 캔버스 삽입 및 PNG / GLB / glTF / OBJ / STL 내보내기를 지원합니다.",
+          "readme": "README.ko.md",
+          "menus": {
+            "open_cube3d": "3D 아트 텍스트 생성기…"
+          },
+          "media": {
+            "media/demo.gif": "3D 아트 텍스트 실시간 시점 회전 및 내장 스타일 재질 전환 데모",
+            "media/materials.png": "엄선된 내장 3D 아트 텍스트 스타일 재질 모음 (Crystal / Cherry / Grass / Purple / Orange / Winter)"
+          }
+        }
+      },
       "kind": "plugin",
-      "package": "dist/cube-3d-text-1.0.0.msr",
+      "package": "dist/cube-3d-text-1.1.0.msr",
       "path": "plugins/cube-3d-text",
-      "sha256": "c92e31c064541b3d0e7bc869b3717d1adc183f18e5fd6dffbbc7972cbea56988",
-      "size": 2242355
+      "sha256": "2d531efd61dfdfe3a1d85f6c27cc003e7f689f48a54220d3e1dcdb442b394647",
+      "size": 2248270
     },
     {
       "schema_version": 1,
@@ -115,7 +249,7 @@
       "name": "Minecraft 3D 参考模型",
       "title": "Minecraft 3D 参考模型",
       "description": "将当前绘画画布实时映射为 Minecraft 皮肤与模型贴图，提供可拖拽悬浮 3D 视口、六视图切换、42 组姿势动画预览与宣传图级光照烘焙。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "MisaRin",
       "category": "3d",
       "minHostVersion": "0.5.0",
@@ -177,11 +311,93 @@
           "submenu": "Minecraft 3D 参考模型"
         }
       ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "Minecraft 3D 参考模型",
+          "description": "将当前绘画画布实时映射为 Minecraft 皮肤与模型贴图，提供可拖拽悬浮 3D 视口、六视图切换、42 组姿势动画预览与宣传图级光照烘焙。",
+          "readme": "README.md",
+          "menus": {
+            "open_steve": "Steve 模型",
+            "open_alex": "Alex 模型",
+            "open_cube": "方块模型",
+            "import_model": "导入模型…"
+          },
+          "media": {
+            "media/demo.gif": "Steve 角色皮肤实时预览、多动作播放与 360° 轨道旋转",
+            "media/bake.png": "宣传图级路径追踪光照烘焙（晨曦水面反射与体积云层）",
+            "media/views.png": "Steve 与 Alex 双角色 3D 皮肤实时预览"
+          }
+        },
+        "zh-Hant": {
+          "title": "Minecraft 3D 參考模型",
+          "description": "將目前繪畫畫布即時映射為 Minecraft 皮膚與模型貼圖，提供可拖曳懸浮 3D 視埠、六視圖切換、42 組姿勢動畫預覽與宣傳圖級光照烘焙。",
+          "readme": "README.zh-Hant.md",
+          "menus": {
+            "open_steve": "Steve 模型",
+            "open_alex": "Alex 模型",
+            "open_cube": "方塊模型",
+            "import_model": "匯入模型…"
+          },
+          "media": {
+            "media/demo.gif": "Steve 角色皮膚即時預覽、多動作播放與 360° 軌道旋轉",
+            "media/bake.png": "宣傳圖級路徑追蹤光照烘焙（晨曦水面反射與體積雲層）",
+            "media/views.png": "Steve 與 Alex 雙角色 3D 皮膚即時預覽"
+          }
+        },
+        "en": {
+          "title": "Minecraft 3D Reference Model",
+          "description": "Live-maps your active canvas onto Minecraft skins and Bedrock models with a draggable floating 3D viewport, 6-view mode, 42 pose animations, and promo-grade path-traced lighting bake.",
+          "readme": "README.en.md",
+          "menus": {
+            "open_steve": "Steve Model",
+            "open_alex": "Alex Model",
+            "open_cube": "Block Model",
+            "import_model": "Import Model…"
+          },
+          "media": {
+            "media/demo.gif": "Real-time Steve skin preview, pose animations, and 360° orbit rotation",
+            "media/bake.png": "Promo-grade path-traced lighting bake (sunrise water reflections & volumetric clouds)",
+            "media/views.png": "Real-time 3D skin preview for Steve and Alex character models"
+          }
+        },
+        "ja": {
+          "title": "Minecraft 3D 参考モデル",
+          "description": "描いているキャンバスを Minecraft スキンやモデルテクスチャへリアルタイム反映。ドラッグ可能なフローティング 3D ビューポート、6面図切替、42種類のモーション、プロモ品質の照明ベイクを搭載。",
+          "readme": "README.ja.md",
+          "menus": {
+            "open_steve": "Steve モデル",
+            "open_alex": "Alex モデル",
+            "open_cube": "ブロックモデル",
+            "import_model": "モデルを読み込む…"
+          },
+          "media": {
+            "media/demo.gif": "Steve スキンのリアルタイムプレビュー、多彩なモーション再生と 360° 回転",
+            "media/bake.png": "プロモ品質パストレーシング照明ベイク（朝焼けの水面反射とボリューメトリック雲）",
+            "media/views.png": "Steve と Alex の2キャラクター 3D スキンリアルタイムプレビュー"
+          }
+        },
+        "ko": {
+          "title": "Minecraft 3D 레퍼런스 모델",
+          "description": "현재 캔버스를 Minecraft 스킨과 모델 텍스처로 실시간 매핑하며, 드래그 가능한 플로팅 3D 뷰포트, 6면도 전환, 42종 포즈 애니메이션 및 홍보 이미지급 조명 베이크를 제공합니다.",
+          "readme": "README.ko.md",
+          "menus": {
+            "open_steve": "Steve 모델",
+            "open_alex": "Alex 모델",
+            "open_cube": "블록 모델",
+            "import_model": "모델 가져오기…"
+          },
+          "media": {
+            "media/demo.gif": "Steve 스킨 실시간 미리보기, 다중 동작 재생 및 360° 오빗 회전",
+            "media/bake.png": "홍보 이미지급 패스 트레이싱 조명 베이크 (새벽 수면 반사 및 볼류메트릭 구름)",
+            "media/views.png": "Steve와 Alex 두 캐릭터의 3D 스킨 실시간 미리보기"
+          }
+        }
+      },
       "kind": "plugin",
-      "package": "dist/minecraft-bedrock-3d-1.0.0.msr",
+      "package": "dist/minecraft-bedrock-3d-1.1.0.msr",
       "path": "plugins/minecraft-bedrock-3d",
-      "sha256": "9ea21edab0a88f338abc2174b522c2ebd0fdc5ef9dcd5c6d58bcadbbf792d3ca",
-      "size": 18543
+      "sha256": "ace50c4e4b8d5da6db4eec509f8181dbd00d455ba14823b41ceaf6e4883b10f4",
+      "size": 24495
     },
     {
       "schema_version": 1,
@@ -189,7 +405,7 @@
       "name": "经典传统媒介笔刷包",
       "title": "经典传统媒介笔刷包",
       "description": "包含 131 支公有领域（CC0）经典手绘与概念设计笔刷，涵盖炭笔、粉笔、鬃毛刷、像素点绘、排线与自然纹理，安装即可解锁全套传统质感。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Timothée Giet, Ramon Miranda, David Revoy et al. (CC0)",
       "kind": "brush_pack",
       "category": "brush",
@@ -197,6 +413,7 @@
       "license": "CC-0-1.0",
       "brush_format": "kpp",
       "brush_count": 131,
+      "brush_i18n": "brush_lang.json",
       "icon": "icon.png",
       "readme": "README.md",
       "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/classic-collection-brushes",
@@ -212,10 +429,57 @@
           "caption": "经典传统媒介笔刷动态笔触演示"
         }
       ],
-      "package": "dist/classic-collection-brushes-1.0.0.msr",
+      "i18n": {
+        "zh-Hans": {
+          "title": "经典传统媒介笔刷包",
+          "description": "包含 131 支公有领域（CC0）经典手绘与概念设计笔刷，涵盖炭笔、粉笔、鬃毛刷、像素点绘、排线与自然纹理，安装即可解锁全套传统质感。",
+          "readme": "README.md",
+          "media": {
+            "media/strokes.png": "经典传统媒介笔刷包代表性笔触一览（鬃毛、油画刀、粉笔、炭笔、排线、飞溅等）",
+            "media/demo.gif": "经典传统媒介笔刷动态笔触演示"
+          }
+        },
+        "zh-Hant": {
+          "title": "經典傳統媒介筆刷包",
+          "description": "包含 131 支公眾領域（CC0）經典手繪與概念設計筆刷，涵蓋炭筆、粉筆、鬃毛刷、像素點繪、排線與自然紋理，安裝即可解鎖全套傳統質感。",
+          "readme": "README.zh-Hant.md",
+          "media": {
+            "media/strokes.png": "經典傳統媒介筆刷包代表性筆觸一覽（鬃毛、油畫刀、粉筆、炭筆、排線、飛濺等）",
+            "media/demo.gif": "經典傳統媒介筆刷動態筆觸示範"
+          }
+        },
+        "en": {
+          "title": "Classic Traditional Media Brush Pack",
+          "description": "131 public-domain (CC0) classic hand-drawn and concept-art brushes covering charcoal, chalk, bristle brushes, pixel art, hatching, and natural textures—ready to paint upon install.",
+          "readme": "README.en.md",
+          "media": {
+            "media/strokes.png": "Representative strokes from the Classic Traditional Media pack (bristles, palette knife, chalk, charcoal, hatching, splatters, and more)",
+            "media/demo.gif": "Classic Traditional Media brushes animated stroke demo"
+          }
+        },
+        "ja": {
+          "title": "クラシック伝統画材ブラシパック",
+          "description": "パブリックドメイン（CC0）の定番手描き＆コンセプトアート用ブラシ 131本を収録。木炭・チョーク・剛毛・ドット絵・ハッチング・自然テクスチャなど多彩な伝統画材感をすぐ利用できます。",
+          "readme": "README.ja.md",
+          "media": {
+            "media/strokes.png": "クラシック伝統画材ブラシの代表的なストローク一覧（剛毛・油彩ナイフ・チョーク・木炭・ハッチング・飛沫など）",
+            "media/demo.gif": "クラシック伝統画材ブラシのストロークデモ"
+          }
+        },
+        "ko": {
+          "title": "클래식 전통 화구 브러시 팩",
+          "description": "목탄, 분필, 돈모 브러시, 픽셀 아트, 해칭 및 자연 질감을 아우르는 퍼블릭 도메인(CC0) 클래식 드로잉·컨셉 아트 브러시 131종을 수록했습니다.",
+          "readme": "README.ko.md",
+          "media": {
+            "media/strokes.png": "클래식 전통 화구 브러시 팩 대표 스트로크 모음 (돈모, 팔레트 나이프, 분필, 목탄, 해칭, 튀김 등)",
+            "media/demo.gif": "클래식 전통 화구 브러시 스트로크 데모"
+          }
+        }
+      },
+      "package": "dist/classic-collection-brushes-1.1.0.msr",
       "path": "brushes/classic-collection-brushes",
-      "sha256": "06aa2dd64ed2573dd27d31fa43584dc3d4ad752825837bea40fca119b243411a",
-      "size": 16214119
+      "sha256": "04da2a5368fd463421ddeab985af9fcdafc3fa09d245f5cb9bb76402d50c0494",
+      "size": 16225599
     },
     {
       "schema_version": 1,
@@ -223,7 +487,7 @@
       "name": "RGBA 厚涂油画笔刷包",
       "title": "RGBA 厚涂油画笔刷包",
       "description": "包含 6 支公有领域（CC0）多色厚涂油画与刀画肌理笔刷，支持彩色印章与立体涂抹过渡，适合快速表现厚重油彩笔触。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Ramon Miranda (CC0)",
       "kind": "brush_pack",
       "category": "brush",
@@ -231,6 +495,7 @@
       "license": "CC-0-1.0",
       "brush_format": "kpp",
       "brush_count": 6,
+      "brush_i18n": "brush_lang.json",
       "icon": "icon.png",
       "readme": "README.md",
       "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/rgba-impasto-brushes",
@@ -246,10 +511,57 @@
           "caption": "RGBA 厚涂油画与油画刀动态笔触演示"
         }
       ],
-      "package": "dist/rgba-impasto-brushes-1.0.0.msr",
+      "i18n": {
+        "zh-Hans": {
+          "title": "RGBA 厚涂油画笔刷包",
+          "description": "包含 6 支公有领域（CC0）多色厚涂油画与刀画肌理笔刷，支持彩色印章与立体涂抹过渡，适合快速表现厚重油彩笔触。",
+          "readme": "README.md",
+          "media": {
+            "media/strokes.png": "全套 6 支 RGBA 厚涂油画与刀画肌理笔触一览",
+            "media/demo.gif": "RGBA 厚涂油画与油画刀动态笔触演示"
+          }
+        },
+        "zh-Hant": {
+          "title": "RGBA 厚塗油畫筆刷包",
+          "description": "包含 6 支公眾領域（CC0）多色厚塗油畫與刀畫肌理筆刷，支援彩色印章與立體塗抹過渡，適合快速表現厚重油彩筆觸。",
+          "readme": "README.zh-Hant.md",
+          "media": {
+            "media/strokes.png": "全套 6 支 RGBA 厚塗油畫與刀畫肌理筆觸一覽",
+            "media/demo.gif": "RGBA 厚塗油畫與油畫刀動態筆觸示範"
+          }
+        },
+        "en": {
+          "title": "RGBA Impasto Oil Brush Pack",
+          "description": "6 public-domain (CC0) multicolor impasto oil and palette-knife texture brushes with full-color stamps and dimensional smudging for rich, sculpted brushwork.",
+          "readme": "README.en.md",
+          "media": {
+            "media/strokes.png": "Full stroke preview of all 6 RGBA impasto oil and palette-knife brushes",
+            "media/demo.gif": "RGBA impasto oil and palette-knife animated stroke demo"
+          }
+        },
+        "ja": {
+          "title": "RGBA 厚塗り油彩ブラシパック",
+          "description": "パブリックドメイン（CC0）の多色厚塗り油彩＆ナイフ質感ブラシ 6本を収録。カラースタンプと立体的な混色ストロークで重厚な油彩表現を素早く描けます。",
+          "readme": "README.ja.md",
+          "media": {
+            "media/strokes.png": "RGBA 厚塗り油彩・ナイフ質感ブラシ全6本のストローク一覧",
+            "media/demo.gif": "RGBA 厚塗り油彩・ペインティングナイフのストロークデモ"
+          }
+        },
+        "ko": {
+          "title": "RGBA 임파스토 유화 브러시 팩",
+          "description": "컬러 스탬프와 입체적인 문지름 혼색을 지원하는 퍼블릭 도메인(CC0) 다색 임파스토 유화 및 팔레트 나이프 질감 브러시 6종을 수록했습니다.",
+          "readme": "README.ko.md",
+          "media": {
+            "media/strokes.png": "RGBA 임파스토 유화 및 팔레트 나이프 브러시 6종 전체 스트로크 모음",
+            "media/demo.gif": "RGBA 임파스토 유화 및 팔레트 나이프 스트로크 데모"
+          }
+        }
+      },
+      "package": "dist/rgba-impasto-brushes-1.1.0.msr",
       "path": "brushes/rgba-impasto-brushes",
-      "sha256": "5bc6f3460980de3936124247104963b3c83f62d6e1dc09947af0159d3ee0ecf8",
-      "size": 2990060
+      "sha256": "58f85c33726f30fe0f0e902acf34e7062c05b4efdb503402ef05b72a00982a3d",
+      "size": 2995149
     },
     {
       "schema_version": 1,
@@ -257,7 +569,7 @@
       "name": "现代画室综合笔刷包",
       "title": "现代画室综合笔刷包",
       "description": "包含 117 支公有领域（CC0）综合数字绘画笔刷，涵盖铅笔、勾线钢笔、马克笔、喷枪、油画混色、水彩与特效肌理，安装后即可在笔刷库中使用全部预设。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "David Revoy, Ramon Miranda et al. (CC0)",
       "kind": "brush_pack",
       "category": "brush",
@@ -265,6 +577,7 @@
       "license": "CC-0-1.0",
       "brush_format": "kpp",
       "brush_count": 117,
+      "brush_i18n": "brush_lang.json",
       "icon": "icon.png",
       "readme": "README.md",
       "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/studio-essentials-brushes",
@@ -280,10 +593,57 @@
           "caption": "现代画室综合笔刷动态笔触演示"
         }
       ],
-      "package": "dist/studio-essentials-brushes-1.0.0.msr",
+      "i18n": {
+        "zh-Hans": {
+          "title": "现代画室综合笔刷包",
+          "description": "包含 117 支公有领域（CC0）综合数字绘画笔刷，涵盖铅笔、勾线钢笔、马克笔、喷枪、油画混色、水彩与特效肌理，安装后即可在笔刷库中使用全部预设。",
+          "readme": "README.md",
+          "media": {
+            "media/strokes.png": "现代画室综合笔刷包代表性笔触一览（铅笔、G 笔、水墨、马克笔、喷枪、湿画等）",
+            "media/demo.gif": "现代画室综合笔刷动态笔触演示"
+          }
+        },
+        "zh-Hant": {
+          "title": "現代畫室綜合筆刷包",
+          "description": "包含 117 支公眾領域（CC0）綜合數位繪畫筆刷，涵蓋鉛筆、勾線鋼筆、馬克筆、噴槍、油畫混色、水彩與特效肌理，安裝後即可在筆刷庫中使用全部預設。",
+          "readme": "README.zh-Hant.md",
+          "media": {
+            "media/strokes.png": "現代畫室綜合筆刷包代表性筆觸一覽（鉛筆、G 筆、水墨、馬克筆、噴槍、濕畫等）",
+            "media/demo.gif": "現代畫室綜合筆刷動態筆觸示範"
+          }
+        },
+        "en": {
+          "title": "Modern Studio Essentials Brush Pack",
+          "description": "117 public-domain (CC0) all-purpose digital painting brushes covering pencils, manga inking pens, markers, airbrushes, wet oils, watercolors, and special-effect textures.",
+          "readme": "README.en.md",
+          "media": {
+            "media/strokes.png": "Representative strokes from the Modern Studio Essentials pack (pencils, G-Pen, sumi-e, markers, airbrushes, wet oils, and more)",
+            "media/demo.gif": "Modern Studio Essentials brushes animated stroke demo"
+          }
+        },
+        "ja": {
+          "title": "モダンスタジオ総合ブラシパック",
+          "description": "パブリックドメイン（CC0）の総合デジタルペイントブラシ 117本を収録。鉛筆・ペン入れ・マーカー・エアブラシ・油彩混色・水彩・特殊テクスチャまで全工程を網羅します。",
+          "readme": "README.ja.md",
+          "media": {
+            "media/strokes.png": "モダンスタジオ総合ブラシの代表的なストローク一覧（鉛筆・Gペン・水墨・マーカー・エアブラシ・ウェットなど）",
+            "media/demo.gif": "モダンスタジオ総合ブラシのストロークデモ"
+          }
+        },
+        "ko": {
+          "title": "모던 스튜디오 종합 브러시 팩",
+          "description": "연필, 펜선, 마커, 에어브러시, 유화 혼색, 수채화 및 특수 질감을 모두 담은 퍼블릭 도메인(CC0) 종합 디지털 페인팅 브러시 117종을 수록했습니다.",
+          "readme": "README.ko.md",
+          "media": {
+            "media/strokes.png": "모던 스튜디오 종합 브러시 팩 대표 스트로크 모음 (연필, G펜, 수묵, 마커, 에어브러시, 습식 유화 등)",
+            "media/demo.gif": "모던 스튜디오 종합 브러시 스트로크 데모"
+          }
+        }
+      },
+      "package": "dist/studio-essentials-brushes-1.1.0.msr",
       "path": "brushes/studio-essentials-brushes",
-      "sha256": "35593063fc30fe85a11ad4fdbeaafe40a260f6e8449b4643ae985291b334df38",
-      "size": 17513969
+      "sha256": "6280c54ce3fc7ce82119175a246be29da1dfab7f19b809a8af44bd24673ea1b0",
+      "size": 17525205
     },
     {
       "schema_version": 1,
@@ -291,7 +651,7 @@
       "name": "水彩与素描扩展笔刷包",
       "title": "水彩与素描扩展笔刷包",
       "description": "包含 21 支公有领域（CC0）水彩晕染、飞溅水痕、基础素描铅笔与湿画刮刀笔刷（16 支水彩/基础 KPP 与 5 支 CC0 素描/湿画 MYB），含配套水彩纸纹理。",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "Ramon Miranda, David Revoy, Guillaume Loussarévian (CC0)",
       "kind": "brush_pack",
       "category": "brush",
@@ -299,6 +659,7 @@
       "license": "CC-0-1.0",
       "brush_format": "kpp",
       "brush_count": 21,
+      "brush_i18n": "brush_lang.json",
       "icon": "icon.png",
       "readme": "README.md",
       "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/watercolor-sketch-brushes",
@@ -314,10 +675,57 @@
           "caption": "水彩与素描扩展笔刷动态笔触演示"
         }
       ],
-      "package": "dist/watercolor-sketch-brushes-1.0.0.msr",
+      "i18n": {
+        "zh-Hans": {
+          "title": "水彩与素描扩展笔刷包",
+          "description": "包含 21 支公有领域（CC0）水彩晕染、飞溅水痕、基础素描铅笔与湿画刮刀笔刷（16 支水彩/基础 KPP 与 5 支 CC0 素描/湿画 MYB），含配套水彩纸纹理。",
+          "readme": "README.md",
+          "media": {
+            "media/strokes.png": "水彩晕染、飞溅水痕与 MyPaint 素描/湿画代表性笔触一览",
+            "media/demo.gif": "水彩与素描扩展笔刷动态笔触演示"
+          }
+        },
+        "zh-Hant": {
+          "title": "水彩與素描擴充筆刷包",
+          "description": "包含 21 支公眾領域（CC0）水彩暈染、飛濺水痕、基礎素描鉛筆與濕畫刮刀筆刷（16 支水彩/基礎 KPP 與 5 支 CC0 素描/濕畫 MYB），含配套水彩紙紋理。",
+          "readme": "README.zh-Hant.md",
+          "media": {
+            "media/strokes.png": "水彩暈染、飛濺水痕與 MyPaint 素描/濕畫代表性筆觸一覽",
+            "media/demo.gif": "水彩與素描擴充筆刷動態筆觸示範"
+          }
+        },
+        "en": {
+          "title": "Watercolor & Sketch Expansion Brush Pack",
+          "description": "21 public-domain (CC0) watercolor wash, splatter, drafting pencil, and wet palette-knife brushes (16 KPP watercolor/essential brushes + 5 MYB MyPaint sketch/wet brushes) with bundled watercolor paper textures.",
+          "readme": "README.en.md",
+          "media": {
+            "media/strokes.png": "Representative watercolor wash, splatter, and MyPaint sketch/wet strokes",
+            "media/demo.gif": "Watercolor and sketch expansion brushes animated stroke demo"
+          }
+        },
+        "ja": {
+          "title": "水彩＆スケッチ拡張ブラシパック",
+          "description": "パブリックドメイン（CC0）の水彩にじみ・飛沫・素描鉛筆・ウェットナイフブラシ 21本（水彩／基本 KPP 16本＋MyPaint 素描／ウェット MYB 5本）を収録。水彩紙テクスチャ同梱。",
+          "readme": "README.ja.md",
+          "media": {
+            "media/strokes.png": "水彩にじみ・飛沫と MyPaint スケッチ／ウェットの代表的なストローク一覧",
+            "media/demo.gif": "水彩＆スケッチ拡張ブラシのストロークデモ"
+          }
+        },
+        "ko": {
+          "title": "수채화 및 스케치 확장 브러시 팩",
+          "description": "수채 번짐, 물방울 튀김, 소묘 연필, 습식 나이프 브러시 21종(수채/기본 KPP 16종 + MyPaint 소묘/습식 MYB 5종)과 전용 수채화지 텍스처를 수록했습니다.",
+          "readme": "README.ko.md",
+          "media": {
+            "media/strokes.png": "수채 번짐, 물방울 튀김 및 MyPaint 스케치·습식 대표 스트로크 모음",
+            "media/demo.gif": "수채화 및 스케치 확장 브러시 스트로크 데모"
+          }
+        }
+      },
+      "package": "dist/watercolor-sketch-brushes-1.1.0.msr",
       "path": "brushes/watercolor-sketch-brushes",
-      "sha256": "64b80590e67bd01ffd0b1b33105a6bc0c9363149792d6a1df495d0dff53a9a8e",
-      "size": 3854987
+      "sha256": "9d606f5d3f28c4cda18adef8eb46e32a0fcfa6033d353d2646c6b97c45839c82",
+      "size": 3861175
     }
   ]
 }

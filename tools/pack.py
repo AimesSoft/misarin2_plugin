@@ -43,20 +43,134 @@ def is_excluded_from_msr(relative_path: pathlib.Path) -> bool:
     return bool(relative_path.parts) and relative_path.parts[0] in EXCLUDED_MSR_TOP_DIRS
 
 
+def validate_safe_rel_path(label: str, field: str, raw: Any) -> str:
+    if not isinstance(raw, str) or not raw.strip():
+        raise SystemExit(f"{label}: {field} must be a non-empty string")
+    rel = raw.strip().lstrip("./")
+    if not rel or rel.startswith("/") or ".." in pathlib.PurePosixPath(rel).parts:
+        raise SystemExit(f"{label}: {field} has unsafe path: {raw}")
+    return rel
+
+
+def normalize_i18n_metadata(
+    label: str,
+    folder: pathlib.Path,
+    pack: Dict[str, Any],
+) -> Optional[Dict[str, Any]]:
+    """Validate and normalize optional pack.json i18n dictionary."""
+    raw_i18n = pack.get("i18n")
+    if raw_i18n is None:
+        return None
+    if not isinstance(raw_i18n, dict):
+        raise SystemExit(f"{label}: i18n must be an object")
+
+    normalized: Dict[str, Any] = {}
+    for locale, raw_entry in raw_i18n.items():
+        if not isinstance(locale, str) or not locale.strip():
+            raise SystemExit(f"{label}: i18n contains empty locale key")
+        if not isinstance(raw_entry, dict):
+            raise SystemExit(f"{label}: i18n.{locale} must be an object")
+
+        entry: Dict[str, Any] = {}
+        for text_field in ("title", "description"):
+            val = raw_entry.get(text_field)
+            if val is not None:
+                if not isinstance(val, str) or not val.strip():
+                    raise SystemExit(
+                        f"{label}: i18n.{locale}.{text_field} must be a non-empty string"
+                    )
+                entry[text_field] = val.strip()
+
+        readme = raw_entry.get("readme")
+        if readme is not None:
+            readme_rel = validate_safe_rel_path(label, f"i18n.{locale}.readme", readme)
+            if not (folder / readme_rel).is_file():
+                raise SystemExit(
+                    f"{label}: i18n.{locale}.readme file not found: {readme_rel}"
+                )
+            entry["readme"] = readme_rel
+
+        for map_field in ("menus", "media"):
+            raw_map = raw_entry.get(map_field)
+            if raw_map is not None:
+                if not isinstance(raw_map, dict):
+                    raise SystemExit(
+                        f"{label}: i18n.{locale}.{map_field} must be an object"
+                    )
+                cleaned_map: Dict[str, str] = {}
+                for k, v in raw_map.items():
+                    if not isinstance(k, str) or not k.strip():
+                        raise SystemExit(
+                            f"{label}: i18n.{locale}.{map_field} has empty key"
+                        )
+                    if not isinstance(v, str) or not v.strip():
+                        raise SystemExit(
+                            f"{label}: i18n.{locale}.{map_field}[{k!r}] must be a non-empty string"
+                        )
+                    cleaned_map[k.strip()] = v.strip()
+                entry[map_field] = cleaned_map
+
+        normalized[locale.strip()] = entry
+
+    return normalized
+
+
+def validate_brush_i18n_file(
+    label: str,
+    folder: pathlib.Path,
+    pack: Dict[str, Any],
+) -> Optional[str]:
+    """Validate optional brush_i18n JSON localization table (e.g. brush_lang.json)."""
+    raw = pack.get("brush_i18n")
+    if raw is None:
+        return None
+    rel = validate_safe_rel_path(label, "brush_i18n", raw)
+    target = folder / rel
+    if not target.is_file():
+        raise SystemExit(f"{label}: brush_i18n file not found: {rel}")
+
+    try:
+        data = json.loads(target.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise SystemExit(f"{label}: invalid JSON in brush_i18n ({rel}): {exc}") from exc
+
+    if not isinstance(data, dict):
+        raise SystemExit(f"{label}: brush_i18n ({rel}) root must be a JSON object")
+    brushes = data.get("brushes")
+    if not isinstance(brushes, dict):
+        raise SystemExit(f"{label}: brush_i18n ({rel}) must contain a 'brushes' object")
+    for brush_key, locales in brushes.items():
+        if not isinstance(brush_key, str) or not brush_key.strip():
+            raise SystemExit(f"{label}: brush_i18n ({rel}) contains an empty brush key")
+        if not isinstance(locales, dict) or not locales:
+            raise SystemExit(
+                f"{label}: brush_i18n ({rel}) entry {brush_key!r} must be a non-empty locale map"
+            )
+        for loc, name in locales.items():
+            if not isinstance(loc, str) or not loc.strip():
+                raise SystemExit(
+                    f"{label}: brush_i18n ({rel}) entry {brush_key!r} has empty locale key"
+                )
+            if not isinstance(name, str) or not name.strip():
+                raise SystemExit(
+                    f"{label}: brush_i18n ({rel}) entry {brush_key!r}.{loc} must be a non-empty string"
+                )
+
+    return rel
+
+
 def normalize_detail_metadata(
     label: str,
     folder: pathlib.Path,
     folder_rel: str,
     pack: Dict[str, Any],
 ) -> Dict[str, Any]:
-    """Validate and normalize optional detail-window fields: readme, repository, homepage, media."""
+    """Validate and normalize optional detail-window fields: readme, repository, homepage, media, i18n."""
     extra: Dict[str, Any] = {}
 
     readme = pack.get("readme")
     if readme is not None:
-        if not isinstance(readme, str) or not readme.strip():
-            raise SystemExit(f"{label}: readme must be a non-empty string")
-        readme_rel = readme.strip().lstrip("./")
+        readme_rel = validate_safe_rel_path(label, "readme", readme)
         if not (folder / readme_rel).is_file():
             raise SystemExit(f"{label}: readme file not found: {readme_rel}")
         extra["readme"] = readme_rel
@@ -113,6 +227,10 @@ def normalize_detail_metadata(
             normalized_media.append(entry)
         if normalized_media:
             extra["media"] = normalized_media
+
+    normalized_i18n = normalize_i18n_metadata(label, folder, pack)
+    if normalized_i18n is not None:
+        extra["i18n"] = normalized_i18n
 
     return extra
 
@@ -319,6 +437,8 @@ def pack_brush_folder(
     if license_id is not None and not isinstance(license_id, str):
         raise SystemExit(f"brushes/{folder.name}: license must be a string")
 
+    brush_i18n = validate_brush_i18n_file(f"brushes/{folder.name}", folder, pack)
+
     normalized_pack: Dict[str, Any] = {
         "schema_version": pack.get("schema_version") or 1,
         **pack,
@@ -331,11 +451,15 @@ def pack_brush_folder(
     }
     if license_id and license_id.strip():
         normalized_pack["license"] = license_id.strip()
+    if brush_i18n:
+        normalized_pack["brush_i18n"] = brush_i18n
     if icon:
         normalized_pack["icon"] = icon
 
     folder_rel = folder.relative_to(root).as_posix()
     detail_extra = normalize_detail_metadata(f"brushes/{folder.name}", folder, folder_rel, pack)
+    if "i18n" in detail_extra:
+        normalized_pack["i18n"] = detail_extra["i18n"]
 
     package = dist / f"{normalized_pack['id']}-{normalized_pack['version']}.msr"
     sha256, size = write_deterministic_msr(

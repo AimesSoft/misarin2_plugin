@@ -4,7 +4,7 @@
   "name": "二次元人偶与打光参考",
   "title": "二次元人偶与打光参考",
   "description": "六头身二次元 3D 参考人偶：多机位摄影角、太阳时间等预设打光环境、内置固定模特姿势与一键烘焙到画布图层。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "MisaRin",
   "category": "3d",
   "minHostVersion": "0.5.0",
@@ -51,5 +51,77 @@
       "menu": "reference",
       "submenu": "二次元人偶参考"
     }
-  ]
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "二次元人偶与打光参考",
+      "description": "六头身二次元 3D 参考人偶：多机位摄影角、太阳时间等预设打光环境、内置固定模特姿势与一键烘焙到画布图层。",
+      "readme": "README.md",
+      "menus": {
+        "open_studio": "打开人偶与打光工作台",
+        "open_floating_card": "悬浮人偶参考卡片"
+      },
+      "media": {
+        "media/demo.gif": "360° 实时旋转、姿势切换与日照/逆光/霓虹打光预览",
+        "media/modes.png": "赛璐珞（Cel）、起稿线稿（Sketch）与素描体积（Sculpt）渲染模式对比",
+        "media/lighting.png": "太阳自然光、棚拍柔光、动漫逆光与双色霓虹打光预设"
+      }
+    },
+    "zh-Hant": {
+      "title": "二次元人偶與打光參考",
+      "description": "六頭身二次元 3D 參考人偶：多機位攝影角、太陽時間等預設打光環境、內建固定模特姿勢與一鍵烘焙到畫布圖層。",
+      "readme": "README.zh-Hant.md",
+      "menus": {
+        "open_studio": "開啟人偶與打光工作台",
+        "open_floating_card": "懸浮人偶參考卡片"
+      },
+      "media": {
+        "media/demo.gif": "360° 即時旋轉、姿勢切換與日照/逆光/霓虹打光預覽",
+        "media/modes.png": "賽璐珞（Cel）、起稿線稿（Sketch）與素描體積（Sculpt）算繪模式對比",
+        "media/lighting.png": "太陽自然光、棚拍柔光、動漫逆光與雙色霓虹打光預設"
+      }
+    },
+    "en": {
+      "title": "Anime Pose & Lighting Reference",
+      "description": "6-head anime 3D reference mannequin featuring multi-angle camera presets, time-of-day sunlight and studio lighting environments, built-in poses, and one-click baking onto a canvas layer.",
+      "readme": "README.en.md",
+      "menus": {
+        "open_studio": "Open Pose & Lighting Studio",
+        "open_floating_card": "Floating Pose Reference Card"
+      },
+      "media": {
+        "media/demo.gif": "Real-time 360° rotation, pose switching, and sunlight/backlight/neon lighting preview",
+        "media/modes.png": "Comparison of Cel, Sketch, and Sculpt rendering modes",
+        "media/lighting.png": "Sunlight, Studio Soft, Anime Backlight, and Dual Neon lighting presets"
+      }
+    },
+    "ja": {
+      "title": "アニメデッサン人形＆ライティング参考",
+      "description": "6頭身アニメ調 3D デッサン人形：多彩なカメラアングル、太陽時間など各種ライティング環境、内蔵ポーズとワンクリックでのキャンバスレイヤーベイクに対応。",
+      "readme": "README.ja.md",
+      "menus": {
+        "open_studio": "人形＆ライティングスタジオを開く",
+        "open_floating_card": "フローティング人形参考カード"
+      },
+      "media": {
+        "media/demo.gif": "360° リアルタイム回転、ポーズ切替と太陽光／逆光／ネオンのライティングプレビュー",
+        "media/modes.png": "セル（Cel）・スケッチ線画（Sketch）・彫塑ボリューム（Sculpt）のレンダリングモード比較",
+        "media/lighting.png": "太陽光・スタジオソフト光・アニメ逆光・デュアルネオンのライティングプリセット"
+      }
+    },
+    "ko": {
+      "title": "애니메이션 인체 모델 & 조명 레퍼런스",
+      "description": "6등신 애니메이션 3D 레퍼런스 인체 모델: 다각도 카메라 프리셋, 태양 시간대별 조명 환경, 내장 포즈 및 원클릭 캔버스 레이어 베이크를 지원합니다.",
+      "readme": "README.ko.md",
+      "menus": {
+        "open_studio": "인체 모델 및 조명 스튜디오 열기",
+        "open_floating_card": "플로팅 인체 레퍼런스 카드"
+      },
+      "media": {
+        "media/demo.gif": "360° 실시간 회전, 포즈 전환 및 태양광/역광/네온 조명 미리보기",
+        "media/modes.png": "셀(Cel), 스케치 선화(Sketch), 소묘 볼륨(Sculpt) 렌더링 모드 비교",
+        "media/lighting.png": "태양 자연광, 스튜디오 소프트, 애니 역광, 듀얼 네온 조명 프리셋"
+      }
+    }
+  }
 }

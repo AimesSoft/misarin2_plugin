@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "brushes": {
+    "m)_RGBA_01_Thick-dry": {
+      "zh-Hans": "厚涂干笔 01",
+      "zh-Hant": "厚塗乾筆 01",
+      "en": "RGBA Impasto Thick Dry 01",
+      "ja": "RGBA 厚塗りドライ 01",
+      "ko": "RGBA 임파스토 드라이 01"
+    },
+    "m)_RGBA_02_Thickpaint": {
+      "zh-Hans": "厚涂油彩 02",
+      "zh-Hant": "厚塗油彩 02",
+      "en": "RGBA Impasto Thick Paint 02",
+      "ja": "RGBA 厚塗り油彩 02",
+      "ko": "RGBA 임파스토 두꺼운 유화 02"
+    },
+    "m)_RGBA_03_Rake": {
+      "zh-Hans": "厚涂耙形刷 03",
+      "zh-Hant": "厚塗耙形刷 03",
+      "en": "RGBA Impasto Rake 03",
+      "ja": "RGBA 厚塗りレーキ 03",
+      "ko": "RGBA 임파스토 갈퀴 03"
+    },
+    "m)_RGBA_04_Impasto": {
+      "zh-Hans": "立体厚涂主刷 04",
+      "zh-Hant": "立體厚塗主刷 04",
+      "en": "RGBA Impasto Main 04",
+      "ja": "RGBA 立体インパスト 04",
+      "ko": "RGBA 입체 임파스토 04"
+    },
+    "m)_RGBA_05_Impasto-details": {
+      "zh-Hans": "厚涂细节笔 05",
+      "zh-Hant": "厚塗細節筆 05",
+      "en": "RGBA Impasto Details 05",
+      "ja": "RGBA 厚塗りディテール 05",
+      "ko": "RGBA 임파스토 디테일 05"
+    },
+    "m)_RGBA_06_Rock": {
+      "zh-Hans": "厚涂岩石肌理 06",
+      "zh-Hant": "厚塗岩石肌理 06",
+      "en": "RGBA Impasto Rock 06",
+      "ja": "RGBA 厚塗り岩肌 06",
+      "ko": "RGBA 임파스토 암석 질감 06"
+    }
+  }
+}
