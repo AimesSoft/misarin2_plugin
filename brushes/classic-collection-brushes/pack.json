@@ -12,5 +12,19 @@
   "license": "CC-0-1.0",
   "brush_format": "kpp",
   "brush_count": 131,
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "readme": "README.md",
+  "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/classic-collection-brushes",
+  "media": [
+    {
+      "src": "media/strokes.png",
+      "kind": "image",
+      "caption": "经典传统媒介笔刷包代表性笔触一览（鬃毛、油画刀、粉笔、炭笔、排线、飞溅等）"
+    },
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "经典传统媒介笔刷动态笔触演示"
+    }
+  ]
 }

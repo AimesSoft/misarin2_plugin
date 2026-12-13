@@ -9,6 +9,25 @@
   "category": "3d",
   "minHostVersion": "0.5.0",
   "icon": "icon.svg",
+  "readme": "README.md",
+  "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/minecraft-bedrock-3d",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "Steve 角色皮肤实时预览、多动作播放与 360° 轨道旋转"
+    },
+    {
+      "src": "media/bake.png",
+      "kind": "image",
+      "caption": "宣传图级路径追踪光照烘焙（晨曦水面反射与体积云层）"
+    },
+    {
+      "src": "media/views.png",
+      "kind": "image",
+      "caption": "Steve 与 Alex 双角色 3D 皮肤实时预览"
+    }
+  ],
   "main": "main.js",
   "entry": "main.js",
   "default_enabled": true,

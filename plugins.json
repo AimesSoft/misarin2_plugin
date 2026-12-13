@@ -12,6 +12,25 @@
       "category": "3d",
       "minHostVersion": "0.5.0",
       "icon": "icon.svg",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/anime-pose-3d",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "360° 实时旋转、姿势切换与日照/逆光/霓虹打光预览"
+        },
+        {
+          "src": "media/modes.png",
+          "kind": "image",
+          "caption": "赛璐珞（Cel）、起稿线稿（Sketch）与素描体积（Sculpt）渲染模式对比"
+        },
+        {
+          "src": "media/lighting.png",
+          "kind": "image",
+          "caption": "太阳自然光、棚拍柔光、动漫逆光与双色霓虹打光预设"
+        }
+      ],
       "main": "main.js",
       "entry": "main.js",
       "default_enabled": true,
@@ -39,8 +58,8 @@
       "kind": "plugin",
       "package": "dist/anime-pose-3d-1.0.0.msr",
       "path": "plugins/anime-pose-3d",
-      "sha256": "c645a0fa68478ca1f3a441e8590c13219542b1e7eeba367cf488ae9049d36fe6",
-      "size": 8985182
+      "sha256": "1a05dfb989f7136582e5d4533b1c31aa99024eee1e5ec08dacabbc5b68bcd51a",
+      "size": 8986842
     },
     {
       "schema_version": 1,
@@ -53,6 +72,20 @@
       "category": "3d",
       "minHostVersion": "0.5.0",
       "icon": "icon.svg",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/cube-3d-text",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "3D 艺术字实时视角旋转与内置风格材质切换演示"
+        },
+        {
+          "src": "media/materials.png",
+          "kind": "image",
+          "caption": "内置精选 3D 艺术字风格材质一览（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+        }
+      ],
       "main": "main.js",
       "entry": "main.js",
       "default_enabled": true,
@@ -73,8 +106,8 @@
       "kind": "plugin",
       "package": "dist/cube-3d-text-1.0.0.msr",
       "path": "plugins/cube-3d-text",
-      "sha256": "9ac5e84ce7c55a76d9e0035d82c5f341b6b417af7487456de0c8b4ebe222ed26",
-      "size": 2241427
+      "sha256": "c92e31c064541b3d0e7bc869b3717d1adc183f18e5fd6dffbbc7972cbea56988",
+      "size": 2242355
     },
     {
       "schema_version": 1,
@@ -87,6 +120,25 @@
       "category": "3d",
       "minHostVersion": "0.5.0",
       "icon": "icon.svg",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/minecraft-bedrock-3d",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "Steve 角色皮肤实时预览、多动作播放与 360° 轨道旋转"
+        },
+        {
+          "src": "media/bake.png",
+          "kind": "image",
+          "caption": "宣传图级路径追踪光照烘焙（晨曦水面反射与体积云层）"
+        },
+        {
+          "src": "media/views.png",
+          "kind": "image",
+          "caption": "Steve 与 Alex 双角色 3D 皮肤实时预览"
+        }
+      ],
       "main": "main.js",
       "entry": "main.js",
       "default_enabled": true,
@@ -128,8 +180,8 @@
       "kind": "plugin",
       "package": "dist/minecraft-bedrock-3d-1.0.0.msr",
       "path": "plugins/minecraft-bedrock-3d",
-      "sha256": "92b33117ac364d0db03c56461667f7e17f37b7d785f31943e82fdcf9b217e4f3",
-      "size": 17817
+      "sha256": "9ea21edab0a88f338abc2174b522c2ebd0fdc5ef9dcd5c6d58bcadbbf792d3ca",
+      "size": 18543
     },
     {
       "schema_version": 1,
@@ -146,10 +198,24 @@
       "brush_format": "kpp",
       "brush_count": 131,
       "icon": "icon.png",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/classic-collection-brushes",
+      "media": [
+        {
+          "src": "media/strokes.png",
+          "kind": "image",
+          "caption": "经典传统媒介笔刷包代表性笔触一览（鬃毛、油画刀、粉笔、炭笔、排线、飞溅等）"
+        },
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "经典传统媒介笔刷动态笔触演示"
+        }
+      ],
       "package": "dist/classic-collection-brushes-1.0.0.msr",
       "path": "brushes/classic-collection-brushes",
-      "sha256": "82b4230d1a129da8060906b0123806a2fbd57270d3c620127ed3661f34dcc640",
-      "size": 16212888
+      "sha256": "06aa2dd64ed2573dd27d31fa43584dc3d4ad752825837bea40fca119b243411a",
+      "size": 16214119
     },
     {
       "schema_version": 1,
@@ -166,10 +232,24 @@
       "brush_format": "kpp",
       "brush_count": 6,
       "icon": "icon.png",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/rgba-impasto-brushes",
+      "media": [
+        {
+          "src": "media/strokes.png",
+          "kind": "image",
+          "caption": "全套 6 支 RGBA 厚涂油画与刀画肌理笔触一览"
+        },
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "RGBA 厚涂油画与油画刀动态笔触演示"
+        }
+      ],
       "package": "dist/rgba-impasto-brushes-1.0.0.msr",
       "path": "brushes/rgba-impasto-brushes",
-      "sha256": "b525133b85917d2b12ea208ad55fab08801a29a61a4f156e0f0aa234363ef9a8",
-      "size": 2988907
+      "sha256": "5bc6f3460980de3936124247104963b3c83f62d6e1dc09947af0159d3ee0ecf8",
+      "size": 2990060
     },
     {
       "schema_version": 1,
@@ -186,10 +266,24 @@
       "brush_format": "kpp",
       "brush_count": 117,
       "icon": "icon.png",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/studio-essentials-brushes",
+      "media": [
+        {
+          "src": "media/strokes.png",
+          "kind": "image",
+          "caption": "现代画室综合笔刷包代表性笔触一览（铅笔、G 笔、水墨、马克笔、喷枪、湿画等）"
+        },
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "现代画室综合笔刷动态笔触演示"
+        }
+      ],
       "package": "dist/studio-essentials-brushes-1.0.0.msr",
       "path": "brushes/studio-essentials-brushes",
-      "sha256": "f2bf79f30cde940f248c1a76e6c2cfb3b30dc511fa02adefd3008e7a17490752",
-      "size": 17512757
+      "sha256": "35593063fc30fe85a11ad4fdbeaafe40a260f6e8449b4643ae985291b334df38",
+      "size": 17513969
     },
     {
       "schema_version": 1,
@@ -206,10 +300,24 @@
       "brush_format": "kpp",
       "brush_count": 21,
       "icon": "icon.png",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/watercolor-sketch-brushes",
+      "media": [
+        {
+          "src": "media/strokes.png",
+          "kind": "image",
+          "caption": "水彩晕染、飞溅水痕与 MyPaint 素描/湿画代表性笔触一览"
+        },
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "水彩与素描扩展笔刷动态笔触演示"
+        }
+      ],
       "package": "dist/watercolor-sketch-brushes-1.0.0.msr",
       "path": "brushes/watercolor-sketch-brushes",
-      "sha256": "2cc8e676be77ece227075d5da8816c3cfe6b65b8583faedde8da5e991ae5c6f1",
-      "size": 3853831
+      "sha256": "64b80590e67bd01ffd0b1b33105a6bc0c9363149792d6a1df495d0dff53a9a8e",
+      "size": 3854987
     }
   ]
 }

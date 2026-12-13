@@ -9,6 +9,20 @@
   "category": "3d",
   "minHostVersion": "0.5.0",
   "icon": "icon.svg",
+  "readme": "README.md",
+  "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/cube-3d-text",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "3D 艺术字实时视角旋转与内置风格材质切换演示"
+    },
+    {
+      "src": "media/materials.png",
+      "kind": "image",
+      "caption": "内置精选 3D 艺术字风格材质一览（Crystal / Cherry / Grass / Purple / Orange / Winter）"
+    }
+  ],
   "main": "main.js",
   "entry": "main.js",
   "default_enabled": true,

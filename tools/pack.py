@@ -25,13 +25,96 @@ SUPPORTED_BRUSH_EXTENSIONS = (
 )
 VALID_BRUSH_FORMATS = {"mrb", "kpp", "mixed"}
 
-# Keep in sync with client MAX_PACKAGE_BYTES (32 MiB) and icon size limit (512 KiB).
+# Keep in sync with client MAX_PACKAGE_BYTES (32 MiB), icon limit (512 KiB), and detail media limit.
 MAX_PACKAGE_BYTES = 32 * 1024 * 1024
 MAX_ICON_BYTES = 512 * 1024
+MAX_MEDIA_BYTES = 12 * 1024 * 1024
+DEFAULT_GITHUB_REPO = "https://github.com/AimesSoft/misarin2_plugin"
+DEFAULT_GITHUB_BRANCH = "main"
+EXCLUDED_MSR_TOP_DIRS = {"media", "screenshots"}
+SUPPORTED_MEDIA_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 
 
 def is_hidden(relative_path: pathlib.Path) -> bool:
     return any(part.startswith(".") for part in relative_path.parts)
+
+
+def is_excluded_from_msr(relative_path: pathlib.Path) -> bool:
+    return bool(relative_path.parts) and relative_path.parts[0] in EXCLUDED_MSR_TOP_DIRS
+
+
+def normalize_detail_metadata(
+    label: str,
+    folder: pathlib.Path,
+    folder_rel: str,
+    pack: Dict[str, Any],
+) -> Dict[str, Any]:
+    """Validate and normalize optional detail-window fields: readme, repository, homepage, media."""
+    extra: Dict[str, Any] = {}
+
+    readme = pack.get("readme")
+    if readme is not None:
+        if not isinstance(readme, str) or not readme.strip():
+            raise SystemExit(f"{label}: readme must be a non-empty string")
+        readme_rel = readme.strip().lstrip("./")
+        if not (folder / readme_rel).is_file():
+            raise SystemExit(f"{label}: readme file not found: {readme_rel}")
+        extra["readme"] = readme_rel
+    elif (folder / "README.md").is_file():
+        extra["readme"] = "README.md"
+
+    repo = pack.get("repository") or pack.get("repo")
+    if repo is not None:
+        if not isinstance(repo, str) or not repo.strip().startswith("https://"):
+            raise SystemExit(f"{label}: repository must be an https:// URL")
+        extra["repository"] = repo.strip()
+    else:
+        extra["repository"] = f"{DEFAULT_GITHUB_REPO}/tree/{DEFAULT_GITHUB_BRANCH}/{folder_rel}"
+
+    homepage = pack.get("homepage")
+    if homepage is not None:
+        if not isinstance(homepage, str) or not homepage.strip().startswith("https://"):
+            raise SystemExit(f"{label}: homepage must be an https:// URL")
+        extra["homepage"] = homepage.strip()
+
+    raw_media = pack.get("media")
+    if raw_media is not None:
+        if not isinstance(raw_media, list):
+            raise SystemExit(f"{label}: media must be a list")
+        normalized_media: List[Dict[str, Any]] = []
+        for idx, item in enumerate(raw_media):
+            if isinstance(item, str):
+                item = {"src": item}
+            if not isinstance(item, dict) or not isinstance(item.get("src"), str) or not item["src"].strip():
+                raise SystemExit(f"{label}: media[{idx}] must have a non-empty string 'src'")
+            src = item["src"].strip().lstrip("./")
+            if src.startswith("https://"):
+                kind = (item.get("kind") or ("gif" if src.lower().endswith(".gif") else "image")).strip().lower()
+            else:
+                if src.startswith("/") or ".." in pathlib.PurePosixPath(src).parts:
+                    raise SystemExit(f"{label}: media[{idx}] has unsafe path: {src}")
+                media_path = folder / src
+                if not media_path.is_file():
+                    raise SystemExit(f"{label}: media[{idx}] file not found: {src}")
+                ext = media_path.suffix.lower()
+                if ext not in SUPPORTED_MEDIA_EXTENSIONS:
+                    raise SystemExit(f"{label}: media[{idx}] unsupported extension '{ext}': {src}")
+                size = media_path.stat().st_size
+                if size > MAX_MEDIA_BYTES:
+                    raise SystemExit(
+                        f"{label}: media[{idx}] {src} is {size} bytes, exceeding limit of {MAX_MEDIA_BYTES} bytes"
+                    )
+                kind = (item.get("kind") or ("gif" if ext == ".gif" else "image")).strip().lower()
+            entry: Dict[str, Any] = {"src": src, "kind": kind}
+            if isinstance(item.get("caption"), str) and item["caption"].strip():
+                entry["caption"] = item["caption"].strip()
+            if isinstance(item.get("alt"), str) and item["alt"].strip():
+                entry["alt"] = item["alt"].strip()
+            normalized_media.append(entry)
+        if normalized_media:
+            extra["media"] = normalized_media
+
+    return extra
 
 
 def validate_icon_size(label: str, icon_path: pathlib.Path) -> None:
@@ -128,7 +211,7 @@ def write_deterministic_msr(
             if not path.is_file():
                 continue
             rel = path.relative_to(folder)
-            if is_hidden(rel):
+            if is_hidden(rel) or is_excluded_from_msr(rel):
                 continue
             info = zipfile.ZipInfo(rel.as_posix(), date_time=FIXED_ZIP_TIME)
             info.compress_type = zipfile.ZIP_DEFLATED
@@ -169,15 +252,19 @@ def pack_plugin_folder(
             raise SystemExit(f"{folder.name}: icon not found: {pack['icon']}")
         validate_icon_size(folder.name, icon_path)
 
+    folder_rel = folder.relative_to(root).as_posix()
+    detail_extra = normalize_detail_metadata(folder.name, folder, folder_rel, pack)
+
     package = dist / f"{pack['id']}-{pack['version']}.msr"
     sha256, size = write_deterministic_msr(folder, package)
     validate_package_size(package, size)
 
     entry = {
         **pack,
+        **detail_extra,
         "kind": pack.get("kind") or "plugin",
         "package": package.relative_to(root).as_posix(),
-        "path": folder.relative_to(root).as_posix(),
+        "path": folder_rel,
         "sha256": sha256,
         "size": size,
     }
@@ -247,6 +334,9 @@ def pack_brush_folder(
     if icon:
         normalized_pack["icon"] = icon
 
+    folder_rel = folder.relative_to(root).as_posix()
+    detail_extra = normalize_detail_metadata(f"brushes/{folder.name}", folder, folder_rel, pack)
+
     package = dist / f"{normalized_pack['id']}-{normalized_pack['version']}.msr"
     sha256, size = write_deterministic_msr(
         folder, package, pack_json_override=normalized_pack
@@ -255,8 +345,9 @@ def pack_brush_folder(
 
     entry = {
         **normalized_pack,
+        **detail_extra,
         "package": package.relative_to(root).as_posix(),
-        "path": folder.relative_to(root).as_posix(),
+        "path": folder_rel,
         "sha256": sha256,
         "size": size,
     }

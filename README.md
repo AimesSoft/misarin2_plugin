@@ -8,6 +8,7 @@ MisaRin2 的官方插件与笔刷包仓库及分发索引。客户端插件商�
 
 | 插件 | ID | 分类 | 说明 |
 | --- | --- | --- | --- |
+| [二次元人偶与打光参考](plugins/anime-pose-3d) | `anime-pose-3d` | `3d` | 六头身二次元 3D 参考人偶，支持多机位预设、三种渲染模式、六套打光环境与一键烘焙到画布图层 |
 | [3D 艺术字生成器](plugins/cube-3d-text) | `cube-3d-text` | `3d` | 多对象 3D 像素与矢量艺术字排版工具，内置 18 套材质与 3 套字体，支持实时预览、插入图层与多格式导出 |
 | [Minecraft 3D 参考模型](plugins/minecraft-bedrock-3d) | `minecraft-bedrock-3d` | `3d` | 将绘画画布实时映射为 Minecraft 皮肤与基岩版模型贴图，支持悬浮 3D 视口、六视图、42 组姿势动画与光照烘焙 |
 
@@ -32,11 +33,14 @@ misarin2_plugin/
 │       ├── main.js              # 脚本入口
 │       ├── icon.svg             # 插件图标
 │       ├── assets/              # 附带资源（可选）
-│       └── README.md            # 插件说明
+│       ├── media/               # 详情页展示截图与 GIF 动图（可选，不打入 .msr）
+│       └── README.md            # 插件详细说明（客户端详情窗口直接拉取并渲染）
 ├── brushes/                     # 笔刷包（kind: "brush_pack"，按需创建）
 │   └── <id>/
 │       ├── pack.json            # 笔刷包清单（必填 id / name / version，无需 main.js）
 │       ├── icon.png             # 预览图标（可选；.kpp 可直接作为 PNG 预览图）
+│       ├── media/               # 详情页笔触展示图与 GIF（可选，不打入 .msr）
+│       ├── README.md            # 笔刷包详细说明（客户端详情窗口直接拉取并渲染）
 │       ├── brushes/             # 笔刷文件（.mrb / .kpp / .bundle / .myb，也可置于根目录）
 │       ├── tips/                # 配套笔尖资源（可选：.gbr / .gih / .vbr / .png / .svg）
 │       └── patterns/            # 配套纸纹底纹（可选：.pat / .png）
@@ -124,7 +128,7 @@ python3 tools/pack.py
 脚本会：
 1. 校验每个 `plugins/<id>/pack.json`（必填 `id` / `name` / `version` / `main`，默认 `"kind": "plugin"`）；
 2. 若存在 `brushes/` 目录，校验每个 `brushes/<id>/pack.json`（必填 `id` / `name` / `version`，至少包含一个 `.mrb` / `.kpp` / `.bundle` / `.myb` 笔刷文件，自动补齐默认 `"kind": "brush_pack"`、`"category": "brush"`、保留 `"license"`、自动识别 `brush_format` 与 `brush_count`）；
-3. 严格校验每个图标文件不超过 `512 KiB` 且每个打包产出的 `.msr` 文件不超过 `32 MiB`（与客户端 `MAX_PACKAGE_BYTES` 保持一致）；
-4. 将所有插件与笔刷包分别打包为确定性 ZIP 归档 `dist/<id>-<version>.msr`（`pack.json` 位于归档根目录，自动排除隐藏文件），并重新计算 `sha256` 与 `size` 写入 `plugins.json`。
+3. 严格校验每个图标文件不超过 `512 KiB`、单个详情展示媒体（`media/` 下的截图与 GIF）不超过 `12 MiB` 且每个打包产出的 `.msr` 文件不超过 `32 MiB`（与客户端 `MAX_PACKAGE_BYTES` 保持一致）；
+4. 将所有插件与笔刷包分别打包为确定性 ZIP 归档 `dist/<id>-<version>.msr`（`pack.json` 位于归档根目录，自动排除隐藏文件与 `media/` / `screenshots/` 展示目录以保持下载轻量），自动补充 `readme`、`repository` 与 `media` 元数据，并重新计算 `sha256` 与 `size` 写入 `plugins.json`。
 
 提交变更（或发起 PR）时，请一并提交 `brushes/<id>/`（或 `plugins/<id>/`）、`dist/*.msr` 与 `plugins.json`。

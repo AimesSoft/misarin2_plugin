@@ -12,5 +12,19 @@
   "license": "CC-0-1.0",
   "brush_format": "kpp",
   "brush_count": 117,
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "readme": "README.md",
+  "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/studio-essentials-brushes",
+  "media": [
+    {
+      "src": "media/strokes.png",
+      "kind": "image",
+      "caption": "现代画室综合笔刷包代表性笔触一览（铅笔、G 笔、水墨、马克笔、喷枪、湿画等）"
+    },
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "现代画室综合笔刷动态笔触演示"
+    }
+  ]
 }

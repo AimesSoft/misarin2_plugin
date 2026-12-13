@@ -1,30 +1,28 @@
-# Minecraft 3D 参考模型 (`minecraft-bedrock-3d`)
+# Minecraft 3D 参考模型（`minecraft-bedrock-3d`）
 
-MisaRin2 官方 Minecraft 3D 皮肤与基岩版模型实时参考插件。
+专为 Minecraft 皮肤绘制与基岩版（Bedrock）模型贴图创作设计的实时 3D 参考插件。可将当前绘画画布实时映射为角色皮肤与模型贴图，提供可拖拽悬浮 3D 视口、六视图切换、42 组姿势动画预览与宣传图级路径追踪光照烘焙。
 
-## 主要功能
+![Minecraft 3D 角色皮肤实时预览与姿势动画演示](media/demo.gif)
 
-- 将当前绘画画布实时映射为 Minecraft 皮肤与基岩版模型贴图
-- 内置 Steve、Alex、方块模型（`assets/models/`）及自定义基岩版 JSON 模型导入
-- 提供可拖拽悬浮 3D 视口、六视图切换与相机重置
-- 内置 42 组姿势动画预览（`assets/animations/dfsteve_armor.animation.json`）与云层环境贴图（`assets/clouds.png`）
-- 支持宣传图级光照烘焙，可一键插入画布图层或导出 PNG
+## 核心功能
 
-## 菜单入口
+- **画布实时同步贴图**：在 MisaRin2 画布上绘制皮肤或模型贴图时，悬浮 3D 视口会自动同步更新模型表面效果，无需反复导出导入。
+- **内置标准模型与自定义导入**：内置 **Steve**、**Alex** 角色模型与 **方块模型**，并支持导入自定义基岩版 `.json` 几何模型。
+- **六视图与 42 组内置动作**：一键切换单视角/六视图对照模式，内置 42 组角色站姿与动态动作（如挥手、英雄站姿、行走、敬礼、奔跑等）用于检查关节拉伸与贴图接缝。
+- **宣传图级光照烘焙**：内置离线路径追踪烘焙器，支持晨曦水面反射、天空大气、体积云层、太阳时间与景深调节，可直接插入画布或导出高清宣传图 PNG。
 
-位于子菜单 **Minecraft 3D 参考模型**：
+## 光照烘焙与多视图展示
 
-- **Steve 模型** (`open_steve`)
-- **Alex 模型** (`open_alex`)
-- **方块模型** (`open_cube`)
-- **导入模型…** (`import_model`)
+![宣传图级路径追踪光照烘焙效果](media/bake.png)
 
-## 声明权限
+![Steve 与 Alex 双角色 3D 皮肤实时预览](media/views.png)
 
-- `host3d`
-- `canvas.read_texture`
-- `canvas.insert_layer`
-- `ui.floating_card`
-- `ui.modal`
-- `file.pick`
-- `file.save`
+## 使用方式
+
+1. 打开或新建一张 64×64 Minecraft 皮肤画布。
+2. 在菜单栏 **参考 → Minecraft 3D 参考模型** 中选择 **Steve 模型**、**Alex 模型**、**方块模型** 或 **导入模型…**。
+3. 在悬浮 3D 卡片上直接拖拽旋转视角、切换动作或点击光照烘焙按钮生成宣传渲染图。
+
+## 相关链接
+
+[在 GitHub 查看源码与素材](https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/minecraft-bedrock-3d)

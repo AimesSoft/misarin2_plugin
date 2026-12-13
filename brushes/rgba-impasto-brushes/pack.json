@@ -12,5 +12,19 @@
   "license": "CC-0-1.0",
   "brush_format": "kpp",
   "brush_count": 6,
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "readme": "README.md",
+  "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/rgba-impasto-brushes",
+  "media": [
+    {
+      "src": "media/strokes.png",
+      "kind": "image",
+      "caption": "全套 6 支 RGBA 厚涂油画与刀画肌理笔触一览"
+    },
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "RGBA 厚涂油画与油画刀动态笔触演示"
+    }
+  ]
 }
