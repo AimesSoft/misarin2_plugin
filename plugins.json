@@ -7,7 +7,7 @@
       "name": "二次元人偶与打光参考",
       "title": "二次元人偶与打光参考",
       "description": "六头身二次元 3D 参考人偶：多机位摄影角、太阳时间等预设打光环境、内置固定模特姿势与一键烘焙到画布图层。",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "MisaRin",
       "category": "3d",
       "minHostVersion": "0.5.0",
@@ -128,10 +128,10 @@
         }
       },
       "kind": "plugin",
-      "package": "dist/anime-pose-3d-1.1.0.msr",
+      "package": "dist/anime-pose-3d-1.2.0.msr",
       "path": "plugins/anime-pose-3d",
-      "sha256": "0364e59a51d0985272610494b69a4207f8d4b1fa345f5672b9afb326a60407ad",
-      "size": 8993283
+      "sha256": "054f7dafc9d29a7df99f78dc5f914ca5da924fa383e16b147955960543ea4f54",
+      "size": 11366929
     },
     {
       "schema_version": 1,
