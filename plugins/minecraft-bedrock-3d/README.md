@@ -22,7 +22,3 @@
 1. 打开或新建一张 64×64 Minecraft 皮肤画布。
 2. 在菜单栏 **参考 → Minecraft 3D 参考模型** 中选择 **Steve 模型**、**Alex 模型**、**方块模型** 或 **导入模型…**。
 3. 在悬浮 3D 卡片上直接拖拽旋转视角、切换动作或点击光照烘焙按钮生成宣传渲染图。
-
-## 相关链接
-
-[在 GitHub 查看源码与素材](https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/minecraft-bedrock-3d)

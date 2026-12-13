@@ -19,5 +19,3 @@
 
 - 协议：`CC-0-1.0`（公有领域，个人与商业作品均可自由使用）
 - 作者：David Revoy, Ramon Miranda et al. (CC0)
-
-[在 GitHub 查看笔刷包目录](https://github.com/AimesSoft/misarin2_plugin/tree/main/brushes/studio-essentials-brushes)
