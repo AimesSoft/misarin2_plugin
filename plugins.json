@@ -3,15 +3,143 @@
   "plugins": [
     {
       "schema_version": 1,
+      "id": "anime-head-3d",
+      "name": "二次元 3D 人头绘制参考",
+      "title": "二次元 3D 人头绘制参考",
+      "description": "保留完整 6×7 视角形变的二次元 3D 头部模型：一键插入可绘制 3D 图层，支持全笔刷表面直绘、3D 左右对称、多自绘子层与双风格面部作画参考线。",
+      "version": "1.0.0",
+      "author": "MisaRin",
+      "category": "3d",
+      "minHostVersion": "0.7.2",
+      "icon": "icon.png",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/anime-head-3d",
+      "media": [
+        {
+          "src": "media/default_head.png",
+          "kind": "image",
+          "caption": "一键插入二次元 3D 人头可绘制图层与画布悬浮控制条"
+        },
+        {
+          "src": "media/symmetry_paint.png",
+          "kind": "image",
+          "caption": "3/4 侧脸下使用任意画笔开启 3D 模型空间 X 轴对称直绘"
+        },
+        {
+          "src": "media/sculpt_sublayers.png",
+          "kind": "image",
+          "caption": "素描分面色块参考线、多自绘 UV 子图层管理与相机机位面板"
+        }
+      ],
+      "main": "main.js",
+      "entry": "main.js",
+      "default_enabled": true,
+      "permissions": [
+        "canvas.scene3d"
+      ],
+      "menus": [
+        {
+          "id": "insert_head_layer",
+          "label": "新建 3D 人头图层",
+          "menu": "layer",
+          "submenu": "3D 人头参考"
+        },
+        {
+          "id": "insert_head_reference",
+          "label": "插入 3D 人头到画布",
+          "menu": "reference",
+          "submenu": "3D 人头参考"
+        }
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "二次元 3D 人头绘制参考",
+          "description": "保留完整 6×7 视角形变的二次元 3D 头部模型：一键插入可绘制 3D 图层，支持全笔刷表面直绘、3D 左右对称、多自绘子层与双风格面部作画参考线。",
+          "readme": "README.md",
+          "menus": {
+            "insert_head_layer": "新建 3D 人头图层",
+            "insert_head_reference": "插入 3D 人头到画布"
+          },
+          "media": {
+            "media/default_head.png": "一键插入二次元 3D 人头可绘制图层与画布悬浮控制条",
+            "media/symmetry_paint.png": "3/4 侧脸下使用任意画笔开启 3D 模型空间 X 轴对称直绘",
+            "media/sculpt_sublayers.png": "素描分面色块参考线、多自绘 UV 子图层管理与相机机位面板"
+          }
+        },
+        "zh-Hant": {
+          "title": "二次元 3D 人頭繪製參考",
+          "description": "保留完整 6×7 視角形變的二次元 3D 頭部模型：一鍵插入可繪製 3D 圖層，支援全筆刷表面直繪、3D 左右對稱、多自繪子層與雙風格面部作畫參考線。",
+          "readme": "README.zh-Hant.md",
+          "menus": {
+            "insert_head_layer": "新建 3D 人頭圖層",
+            "insert_head_reference": "插入 3D 人頭到畫布"
+          },
+          "media": {
+            "media/default_head.png": "一鍵插入二次元 3D 人頭可繪製圖層與畫布懸浮控制列",
+            "media/symmetry_paint.png": "3/4 側臉下使用任意筆刷開啟 3D 模型空間 X 軸對稱直繪",
+            "media/sculpt_sublayers.png": "素描分面色塊參考線、多自繪 UV 子圖層管理與相機機位面板"
+          }
+        },
+        "en": {
+          "title": "Anime 3D Head Drawing Reference",
+          "description": "Anime 3D head model with full lossless 6×7 view-dependent morphs: insert directly as a paintable 3D canvas layer with all-brush surface painting, 3D X-axis symmetry, multi-sublayer UV painting, and dual-style facial guides.",
+          "readme": "README.en.md",
+          "menus": {
+            "insert_head_layer": "New 3D Head Layer",
+            "insert_head_reference": "Insert 3D Head to Canvas"
+          },
+          "media": {
+            "media/default_head.png": "One-click anime 3D head paintable layer with floating canvas HUD",
+            "media/symmetry_paint.png": "Direct 3D model-space X-axis symmetry painting at a 3/4 angle",
+            "media/sculpt_sublayers.png": "Sculpt shading with color plane guides, multi-sublayer UV painter, and camera presets"
+          }
+        },
+        "ja": {
+          "title": "アニメ 3D 頭部ドローイング参考",
+          "description": "6×7 視点補正モーフを完全保持したアニメ調 3D 頭部モデル：全ブラシ直接描画、3D 左右対称、複数 UV ペイントサブレイヤー、2 種類の顔アタリガイドを備えた 3D レイヤーをワンクリックで挿入できます。",
+          "readme": "README.ja.md",
+          "menus": {
+            "insert_head_layer": "新規 3D 頭部レイヤー",
+            "insert_head_reference": "キャンバスに 3D 頭部を挿入"
+          },
+          "media": {
+            "media/default_head.png": "ワンクリック挿入されたアニメ 3D 頭部レイヤーとキャンバス HUD",
+            "media/symmetry_paint.png": "斜め 3/4 アングルでも機能する 3D モデル空間 X 軸対称ペイント",
+            "media/sculpt_sublayers.png": "スカルプト表示・面分けガイド・複数 UV サブレイヤーとカメラプリセット"
+          }
+        },
+        "ko": {
+          "title": "애니메이션 3D 두상 드로잉 레퍼런스",
+          "description": "6×7 시점 보정 모프를 무손실로 유지한 애니메이션 3D 두상 모델: 모든 브러시 직접 페인팅, 3D X축 대칭, 다중 UV 서브레이어, 2종 얼굴 가이드가 포함된 3D 레이어를 원클릭으로 삽입합니다.",
+          "readme": "README.ko.md",
+          "menus": {
+            "insert_head_layer": "새 3D 두상 레이어",
+            "insert_head_reference": "캔버스에 3D 두상 삽입"
+          },
+          "media": {
+            "media/default_head.png": "원클릭으로 삽입된 3D 두상 레이어 및 플로팅 캔버스 컨트롤 바",
+            "media/symmetry_paint.png": "3/4 측면 각도에서도 작동하는 3D 모델 공간 X축 대칭 페인팅",
+            "media/sculpt_sublayers.png": "스컬프트 셰이딩, 면 분할 가이드, 다중 UV 서브레이어 및 카메라 프리셋"
+          }
+        }
+      },
+      "kind": "plugin",
+      "package": "dist/anime-head-3d-1.0.0.msr",
+      "path": "plugins/anime-head-3d",
+      "sha256": "db798f794bc27ab2730f5b6ea8caa705270103f2b7fe8063c82618293c354471",
+      "size": 8109146
+    },
+    {
+      "schema_version": 1,
       "id": "anime-pose-3d",
       "name": "二次元人偶与打光参考",
       "title": "二次元人偶与打光参考",
       "description": "六头身二次元 3D 参考人偶：多机位摄影角、太阳时间等预设打光环境、内置固定模特姿势与一键烘焙到画布图层。",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "author": "MisaRin",
       "category": "3d",
       "minHostVersion": "0.5.0",
-      "icon": "icon.svg",
+      "icon": "icon.png",
       "readme": "README.md",
       "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/anime-pose-3d",
       "media": [
@@ -128,10 +256,10 @@
         }
       },
       "kind": "plugin",
-      "package": "dist/anime-pose-3d-1.3.0.msr",
+      "package": "dist/anime-pose-3d-1.3.1.msr",
       "path": "plugins/anime-pose-3d",
-      "sha256": "9af88d9c42423b15620d77bfc10002b591156f777daf52fd1667b13cecb33b17",
-      "size": 12039449
+      "sha256": "204ee9683a26f0134967072b1c8e9d2dd0fc303ebf71fdc1931ef7a67c68c8cf",
+      "size": 12096586
     },
     {
       "schema_version": 1,
