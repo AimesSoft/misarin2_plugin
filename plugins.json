@@ -4,10 +4,10 @@
     {
       "schema_version": 1,
       "id": "anime-head-3d",
-      "name": "二次元 3D 人头绘制参考",
-      "title": "二次元 3D 人头绘制参考",
-      "description": "保留完整 6×7 视角形变的二次元 3D 头部模型：一键插入可绘制 3D 图层，支持全笔刷表面直绘、3D 左右对称、多自绘子层与双风格面部作画参考线。",
-      "version": "1.0.0",
+      "name": "3D 人头绘制参考",
+      "title": "3D 人头绘制参考",
+      "description": "净室原创九风格混合 3D 人头（内置 18 组画风与五官形态键、零重叠左右独立 UV）与经典 6×7 视角形变人头：支持 Face Mixer 混血、七大部位五官调节、独立头颈转向、双光源阴影、同步四视图、全笔刷直绘与一键 LT 线稿网点提取。",
+      "version": "2.0.0",
       "author": "MisaRin",
       "category": "3d",
       "minHostVersion": "0.7.2",
@@ -16,14 +16,24 @@
       "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/anime-head-3d",
       "media": [
         {
+          "src": "media/cleanroom_9styles.png",
+          "kind": "image",
+          "caption": "九风格净室原创 3D 人头矩阵（写实 / 基础 / 硬派 / 柔漫 / 硬漫 / 柔动 / 硬动 / 卡通 / Q 版），支持 Face Mixer 自由混血"
+        },
+        {
+          "src": "media/cleanroom_3view.png",
+          "kind": "image",
+          "caption": "净室原创 3D 人头四视角（正面 / 3/4 侧脸 / 正侧 / 背面）与原生零重叠左右独立 UV"
+        },
+        {
           "src": "media/default_head.png",
           "kind": "image",
-          "caption": "一键插入二次元 3D 人头可绘制图层与画布悬浮控制条"
+          "caption": "一键插入 3D 人头可绘制图层与画布悬浮控制条"
         },
         {
           "src": "media/symmetry_paint.png",
           "kind": "image",
-          "caption": "3/4 侧脸下使用任意画笔开启 3D 模型空间 X 轴对称直绘"
+          "caption": "3/4 侧脸下使用任意画笔开启 3D 模型空间 X 轴对称直绘（关闭对称时左右眼完全独立不串色）"
         },
         {
           "src": "media/sculpt_sublayers.png",
@@ -40,7 +50,7 @@
       "menus": [
         {
           "id": "insert_head_layer",
-          "label": "新建 3D 人头图层",
+          "label": "新建 3D 人头图层（九风格净室人头）",
           "menu": "layer",
           "submenu": "3D 人头参考"
         },
@@ -49,85 +59,106 @@
           "label": "插入 3D 人头到画布",
           "menu": "reference",
           "submenu": "3D 人头参考"
+        },
+        {
+          "id": "insert_classic_head_layer",
+          "label": "新建经典 6×7 视角形变人头",
+          "menu": "layer",
+          "submenu": "3D 人头参考"
         }
       ],
       "i18n": {
         "zh-Hans": {
-          "title": "二次元 3D 人头绘制参考",
-          "description": "保留完整 6×7 视角形变的二次元 3D 头部模型：一键插入可绘制 3D 图层，支持全笔刷表面直绘、3D 左右对称、多自绘子层与双风格面部作画参考线。",
+          "title": "3D 人头绘制参考",
+          "description": "净室原创九风格混合 3D 人头（内置 18 组画风与五官形态键、零重叠左右独立 UV）与经典 6×7 视角形变人头：支持 Face Mixer 混血、七大部位五官调节、独立头颈转向、双光源阴影、同步四视图、全笔刷直绘与一键 LT 线稿网点提取。",
           "readme": "README.md",
           "menus": {
-            "insert_head_layer": "新建 3D 人头图层",
-            "insert_head_reference": "插入 3D 人头到画布"
+            "insert_head_layer": "新建 3D 人头图层（九风格净室人头）",
+            "insert_head_reference": "插入 3D 人头到画布",
+            "insert_classic_head_layer": "新建经典 6×7 视角形变人头"
           },
           "media": {
-            "media/default_head.png": "一键插入二次元 3D 人头可绘制图层与画布悬浮控制条",
-            "media/symmetry_paint.png": "3/4 侧脸下使用任意画笔开启 3D 模型空间 X 轴对称直绘",
+            "media/cleanroom_9styles.png": "九风格净室原创 3D 人头矩阵（写实 / 基础 / 硬派 / 柔漫 / 硬漫 / 柔动 / 硬动 / 卡通 / Q 版），支持 Face Mixer 自由混血",
+            "media/cleanroom_3view.png": "净室原创 3D 人头四视角（正面 / 3/4 侧脸 / 正侧 / 背面）与原生零重叠左右独立 UV",
+            "media/default_head.png": "一键插入 3D 人头可绘制图层与画布悬浮控制条",
+            "media/symmetry_paint.png": "3/4 侧脸下使用任意画笔开启 3D 模型空间 X 轴对称直绘（关闭对称时左右眼完全独立不串色）",
             "media/sculpt_sublayers.png": "素描分面色块参考线、多自绘 UV 子图层管理与相机机位面板"
           }
         },
         "zh-Hant": {
-          "title": "二次元 3D 人頭繪製參考",
-          "description": "保留完整 6×7 視角形變的二次元 3D 頭部模型：一鍵插入可繪製 3D 圖層，支援全筆刷表面直繪、3D 左右對稱、多自繪子層與雙風格面部作畫參考線。",
+          "title": "3D 人頭繪製參考",
+          "description": "淨室原創九風格混合 3D 人頭（內建 18 組畫風與五官形態鍵、零重疊左右獨立 UV）與經典 6×7 視角形變人頭：支援 Face Mixer 混血、七大部位五官調節、獨立頭頸轉向、雙光源陰影、同步四視圖、全筆刷直繪與一鍵 LT 線稿網點提取。",
           "readme": "README.zh-Hant.md",
           "menus": {
-            "insert_head_layer": "新建 3D 人頭圖層",
-            "insert_head_reference": "插入 3D 人頭到畫布"
+            "insert_head_layer": "新建 3D 人頭圖層（九風格淨室人頭）",
+            "insert_head_reference": "插入 3D 人頭到畫布",
+            "insert_classic_head_layer": "新建經典 6×7 視角形變人頭"
           },
           "media": {
-            "media/default_head.png": "一鍵插入二次元 3D 人頭可繪製圖層與畫布懸浮控制列",
-            "media/symmetry_paint.png": "3/4 側臉下使用任意筆刷開啟 3D 模型空間 X 軸對稱直繪",
+            "media/cleanroom_9styles.png": "九風格淨室原創 3D 人頭矩陣（寫實 / 基礎 / 硬派 / 柔漫 / 硬漫 / 柔動 / 硬動 / 卡通 / Q 版），支援 Face Mixer 自由混血",
+            "media/cleanroom_3view.png": "淨室原創 3D 人頭四視角（正面 / 3/4 側臉 / 正側 / 背面）與原生零重疊左右獨立 UV",
+            "media/default_head.png": "一鍵插入 3D 人頭可繪製圖層與畫布懸浮控制列",
+            "media/symmetry_paint.png": "3/4 側臉下使用任意筆刷開啟 3D 模型空間 X 軸對稱直繪（關閉對稱時左右眼完全獨立不串色）",
             "media/sculpt_sublayers.png": "素描分面色塊參考線、多自繪 UV 子圖層管理與相機機位面板"
           }
         },
         "en": {
-          "title": "Anime 3D Head Drawing Reference",
-          "description": "Anime 3D head model with full lossless 6×7 view-dependent morphs: insert directly as a paintable 3D canvas layer with all-brush surface painting, 3D X-axis symmetry, multi-sublayer UV painting, and dual-style facial guides.",
+          "title": "3D Head Drawing Reference",
+          "description": "Cleanroom original 9-style blendable 3D head (18 built-in style & facial feature morph targets, zero-overlap independent left/right UVs) plus classic 6×7 view-morph head: supports Face Mixer blending, 7-part facial sculpting, independent head/neck direction, dual lights with shadows, quad view, all-brush painting, and one-click LT line/tone extraction.",
           "readme": "README.en.md",
           "menus": {
-            "insert_head_layer": "New 3D Head Layer",
-            "insert_head_reference": "Insert 3D Head to Canvas"
+            "insert_head_layer": "New 3D Head Layer (9-Style Cleanroom Head)",
+            "insert_head_reference": "Insert 3D Head to Canvas",
+            "insert_classic_head_layer": "New Classic 6×7 View-Morph Head"
           },
           "media": {
-            "media/default_head.png": "One-click anime 3D head paintable layer with floating canvas HUD",
-            "media/symmetry_paint.png": "Direct 3D model-space X-axis symmetry painting at a 3/4 angle",
+            "media/cleanroom_9styles.png": "9-style cleanroom 3D head grid (Realistic, Basic, Tough, Manga Soft/Hard, Anime Soft/Hard, Toon, Chibi) with Face Mixer blending",
+            "media/cleanroom_3view.png": "Cleanroom 3D head 4-view turnaround (Front, 3/4, Profile, Back) with zero-overlap independent left/right UVs",
+            "media/default_head.png": "One-click 3D head paintable layer with floating canvas HUD",
+            "media/symmetry_paint.png": "Direct 3D model-space X-axis symmetry painting at a 3/4 angle (left/right eyes stay independent when symmetry is off)",
             "media/sculpt_sublayers.png": "Sculpt shading with color plane guides, multi-sublayer UV painter, and camera presets"
           }
         },
         "ja": {
-          "title": "アニメ 3D 頭部ドローイング参考",
-          "description": "6×7 視点補正モーフを完全保持したアニメ調 3D 頭部モデル：全ブラシ直接描画、3D 左右対称、複数 UV ペイントサブレイヤー、2 種類の顔アタリガイドを備えた 3D レイヤーをワンクリックで挿入できます。",
+          "title": "3D 頭部ドローイング参考",
+          "description": "クリーンルーム完全オリジナルの 9 スタイル混合 3D 頭部（18 種のスタイル＆パーツモーフ、重複ゼロの左右独立 UV）とクラシック 6×7 視点モーフ頭部を収録。フェイスミキサー、7 部位パーツ調整、独立首向き、2 光源シャドウ、4 画面、全ブラシ直描き、ワンクリック LT 変換に対応します。",
           "readme": "README.ja.md",
           "menus": {
-            "insert_head_layer": "新規 3D 頭部レイヤー",
-            "insert_head_reference": "キャンバスに 3D 頭部を挿入"
+            "insert_head_layer": "新規 3D 頭部レイヤー（9 スタイル）",
+            "insert_head_reference": "キャンバスに 3D 頭部を挿入",
+            "insert_classic_head_layer": "新規クラシック 6×7 視点モーフ頭部"
           },
           "media": {
-            "media/default_head.png": "ワンクリック挿入されたアニメ 3D 頭部レイヤーとキャンバス HUD",
-            "media/symmetry_paint.png": "斜め 3/4 アングルでも機能する 3D モデル空間 X 軸対称ペイント",
+            "media/cleanroom_9styles.png": "9 スタイル 3D 頭部一覧（リアル / ベーシック / タフ / マンガ柔硬 / アニメ柔硬 / トゥーン / ちび）とフェイスミキサー混合",
+            "media/cleanroom_3view.png": "クリーンルーム 3D 頭部 4 方向ターンアラウンドと重複ゼロ左右独立 UV",
+            "media/default_head.png": "ワンクリック挿入された 3D 頭部レイヤーとキャンバス HUD",
+            "media/symmetry_paint.png": "斜め 3/4 アングルでも機能する 3D モデル空間 X 軸対称ペイント（対称オフ時は左右の目が独立）",
             "media/sculpt_sublayers.png": "スカルプト表示・面分けガイド・複数 UV サブレイヤーとカメラプリセット"
           }
         },
         "ko": {
-          "title": "애니메이션 3D 두상 드로잉 레퍼런스",
-          "description": "6×7 시점 보정 모프를 무손실로 유지한 애니메이션 3D 두상 모델: 모든 브러시 직접 페인팅, 3D X축 대칭, 다중 UV 서브레이어, 2종 얼굴 가이드가 포함된 3D 레이어를 원클릭으로 삽입합니다.",
+          "title": "3D 두상 드로잉 레퍼런스",
+          "description": "클린룸 오리지널 9 스타일 블렌딩 3D 두상(18종 스타일·이목구비 모프, 겹침 없는 좌우 독립 UV)과 클래식 6×7 시점 보정 두상을 함께 제공합니다. 페이스 믹서 혼합, 7개 부위 세부 조절, 독립 머리 방향, 듀얼 라이트 그림자, 4분할 뷰, 모든 브러시 직화 및 원클릭 LT 선화/톤 추출을 지원합니다.",
           "readme": "README.ko.md",
           "menus": {
-            "insert_head_layer": "새 3D 두상 레이어",
-            "insert_head_reference": "캔버스에 3D 두상 삽입"
+            "insert_head_layer": "새 3D 두상 레이어 (9 스타일 클린룸 두상)",
+            "insert_head_reference": "캔버스에 3D 두상 삽입",
+            "insert_classic_head_layer": "새 클래식 6×7 시점 모프 두상"
           },
           "media": {
+            "media/cleanroom_9styles.png": "9 스타일 클린룸 3D 두상 그리드(리얼/베이직/터프/망가 소프트·하드/애니 소프트·하드/툰/치비) 및 페이스 믹서 블렌딩",
+            "media/cleanroom_3view.png": "클린룸 3D 두상 4방향 턴어라운드 및 겹침 없는 좌우 독립 UV",
             "media/default_head.png": "원클릭으로 삽입된 3D 두상 레이어 및 플로팅 캔버스 컨트롤 바",
-            "media/symmetry_paint.png": "3/4 측면 각도에서도 작동하는 3D 모델 공간 X축 대칭 페인팅",
+            "media/symmetry_paint.png": "3/4 측면 각도에서도 작동하는 3D 모델 공간 X축 대칭 페인팅(대칭 해제 시 좌우 눈 완전 독립)",
             "media/sculpt_sublayers.png": "스컬프트 셰이딩, 면 분할 가이드, 다중 UV 서브레이어 및 카메라 프리셋"
           }
         }
       },
       "kind": "plugin",
-      "package": "dist/anime-head-3d-1.0.0.msr",
+      "package": "dist/anime-head-3d-2.0.0.msr",
       "path": "plugins/anime-head-3d",
-      "sha256": "db798f794bc27ab2730f5b6ea8caa705270103f2b7fe8063c82618293c354471",
-      "size": 8109146
+      "sha256": "4aca10229ccc843b65e48194d8739f57e90b7cf3e3f51c512e3497c4ff2f967d",
+      "size": 10418254
     },
     {
       "schema_version": 1,
