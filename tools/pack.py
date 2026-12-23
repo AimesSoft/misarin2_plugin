@@ -90,7 +90,7 @@ def normalize_i18n_metadata(
                 )
             entry["readme"] = readme_rel
 
-        for map_field in ("menus", "media"):
+        for map_field in ("menus", "media", "models"):
             raw_map = raw_entry.get(map_field)
             if raw_map is not None:
                 if not isinstance(raw_map, dict):
