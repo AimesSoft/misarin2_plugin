@@ -1,0 +1,190 @@
+{
+  "palettes": {
+    "default": {
+      "title": {
+        "zh-Hans": "韩系清透风（轻赛璐璐）",
+        "zh-Hant": "韓系清透風（輕賽璐璐）",
+        "en": "Korean Sheer Cel",
+        "ja": "韓国風クリアセル",
+        "ko": "한국풍 청투명 셀"
+      },
+      "swatches": {
+        "#5E5758": {
+          "zh-Hans": "线稿专用 · 万能暖灰线稿（推荐主用）",
+          "zh-Hant": "線稿專用 · 萬能暖灰線稿（推薦主用）",
+          "en": "Line Art · Universal Warm Gray Line (Primary)",
+          "ja": "線画専用 · 万能ウォームグレー線画（主線推奨）",
+          "ko": "선화 전용 · 만능 웜그레이 선화 (메인 추천)"
+        },
+        "#8A6D68": {
+          "zh-Hans": "线稿专用 · 皮肤/五官局部线稿（更柔和）",
+          "zh-Hant": "線稿專用 · 皮膚/五官局部線稿（更柔和）",
+          "en": "Line Art · Soft Skin & Facial Line",
+          "ja": "線画専用 · 肌・目鼻パーツ用ソフト線画",
+          "ko": "선화 전용 · 피부/이목구비 소프트 선화"
+        },
+        "#413D42": {
+          "zh-Hans": "线稿专用 · 深色衣服/眼睫毛压重线稿",
+          "zh-Hant": "線稿專用 · 深色衣服/眼睫毛壓重線稿",
+          "en": "Line Art · Deep Accent Line (Dark Outfit / Lashes)",
+          "ja": "線画専用 · 濃色服・まつ毛アクセント線画",
+          "ko": "선화 전용 · 어두운 의상/속눈썹 강조 선화"
+        },
+        "#FDF2EB": {
+          "zh-Hans": "皮肤与腮红 · 皮肤底色（白皙偏暖）",
+          "zh-Hant": "皮膚與腮紅 · 皮膚底色（白皙偏暖）",
+          "en": "Skin & Blush · Fair Warm Skin Base",
+          "ja": "肌とチーク · 肌ベース（色白ウォーム）",
+          "ko": "피부 & 블러셔 · 피부 베이스 (화사한 웜톤)"
+        },
+        "#EAC7BC": {
+          "zh-Hans": "皮肤与腮红 · 皮肤一分阴影（浅蜜桃灰）",
+          "zh-Hant": "皮膚與腮紅 · 皮膚一分陰影（淺蜜桃灰）",
+          "en": "Skin & Blush · 1st Skin Shadow (Soft Peach Gray)",
+          "ja": "肌とチーク · 肌1影（ライトピーチグレー）",
+          "ko": "피부 & 블러셔 · 피부 1차 그림자 (피치 그레이)"
+        },
+        "#D9A59B": {
+          "zh-Hans": "皮肤与腮红 · 皮肤闭塞/脖子重影",
+          "zh-Hant": "皮膚與腮紅 · 皮膚閉塞/脖子重影",
+          "en": "Skin & Blush · Skin Occlusion / Neck Deep Shadow",
+          "ja": "肌とチーク · 肌2影・首元オクルージョン",
+          "ko": "피부 & 블러셔 · 피부 폐색/목 깊은 그림자"
+        },
+        "#F7B2B0": {
+          "zh-Hans": "皮肤与腮红 · 软喷枪腮红（脸颊/耳尖/指节）",
+          "zh-Hant": "皮膚與腮紅 · 軟噴槍腮紅（臉頰/耳尖/指節）",
+          "en": "Skin & Blush · Soft Airbrush Blush (Cheeks / Ears / Knuckles)",
+          "ja": "肌とチーク · ソフトエアブラシチーク（頬・耳先・指先）",
+          "ko": "피부 & 블러셔 · 소프트 에어브러시 블러셔 (볼/귀끝/관절)"
+        },
+        "#E58A8E": {
+          "zh-Hans": "皮肤与腮红 · 腮红斜线/嘴唇内侧点缀",
+          "zh-Hant": "皮膚與腮紅 · 腮紅斜線/嘴唇內側點綴",
+          "en": "Skin & Blush · Blush Hatching / Inner Lip Accent",
+          "ja": "肌とチーク · チーク斜線・唇内側アクセント",
+          "ko": "피부 & 블러셔 · 블러셔 사선/입술 안쪽 포인트"
+        },
+        "#C7E4FA": {
+          "zh-Hans": "冰蓝/水蓝发色 · 底色",
+          "zh-Hant": "冰藍/水藍髮色 · 底色",
+          "en": "Ice Blue Hair · Base",
+          "ja": "アイスブルー髪 · ベース",
+          "ko": "아이스 블루 헤어 · 베이스"
+        },
+        "#9ABCE0": {
+          "zh-Hans": "冰蓝/水蓝发色 · 阴影",
+          "zh-Hant": "冰藍/水藍髮色 · 陰影",
+          "en": "Ice Blue Hair · Shadow",
+          "ja": "アイスブルー髪 · 影色",
+          "ko": "아이스 블루 헤어 · 그림자"
+        },
+        "#EBF5FF": {
+          "zh-Hans": "冰蓝/水蓝发色 · 发梢透色/反光",
+          "zh-Hant": "冰藍/水藍髮色 · 髮梢透色/反光",
+          "en": "Ice Blue Hair · Translucent Tip / Highlight",
+          "ja": "アイスブルー髪 · 毛先透け色・ハイライト",
+          "ko": "아이스 블루 헤어 · 머리끝 투과/반사광"
+        },
+        "#F2F4F8": {
+          "zh-Hans": "银白/浅灰发色 · 底色",
+          "zh-Hant": "銀白/淺灰髮色 · 底色",
+          "en": "Silver White Hair · Base",
+          "ja": "シルバーホワイト髪 · ベース",
+          "ko": "실버 화이트 헤어 · 베이스"
+        },
+        "#CCD3E0": {
+          "zh-Hans": "银白/浅灰发色 · 阴影",
+          "zh-Hant": "銀白/淺灰髮色 · 陰影",
+          "en": "Silver White Hair · Shadow",
+          "ja": "シルバーホワイト髪 · 影色",
+          "ko": "실버 화이트 헤어 · 그림자"
+        },
+        "#A7B2C6": {
+          "zh-Hans": "银白/浅灰发色 · 深部暗面",
+          "zh-Hant": "銀白/淺灰髮色 · 深部暗面",
+          "en": "Silver White Hair · Deep Core Shadow",
+          "ja": "シルバーホワイト髪 · 深部暗面",
+          "ko": "실버 화이트 헤어 · 깊은 암부"
+        },
+        "#FAF0D7": {
+          "zh-Hans": "奶油金发色 · 底色",
+          "zh-Hant": "奶油金髮色 · 底色",
+          "en": "Cream Blonde Hair · Base",
+          "ja": "クリームブロンド髪 · ベース",
+          "ko": "크림 블론드 헤어 · 베이스"
+        },
+        "#DFC6A2": {
+          "zh-Hans": "奶油金发色 · 阴影",
+          "zh-Hant": "奶油金髮色 · 陰影",
+          "en": "Cream Blonde Hair · Shadow",
+          "ja": "クリームブロンド髪 · 影色",
+          "ko": "크림 블론드 헤어 · 그림자"
+        },
+        "#FFF9EB": {
+          "zh-Hans": "奶油金发色 · 发梢透色",
+          "zh-Hant": "奶油金髮色 · 髮梢透色",
+          "en": "Cream Blonde Hair · Translucent Tip",
+          "ja": "クリームブロンド髪 · 毛先透け色",
+          "ko": "크림 블론드 헤어 · 머리끝 투과색"
+        },
+        "#5D5F66": {
+          "zh-Hans": "服装与配饰 · “黑色”衣服替代色（中深灰）",
+          "zh-Hant": "服裝與配飾 · 「黑色」衣服替代色（中深灰）",
+          "en": "Outfit & Accents · De-blackened Dark Outfit Base (Charcoal Gray)",
+          "ja": "衣装と装飾 · 「黒服」代替ベース（チャコールグレー）",
+          "ko": "의상 & 액세서리 · '블랙' 의상 대체색 (미디엄 다크 그레이)"
+        },
+        "#46474F": {
+          "zh-Hans": "服装与配饰 · “黑色”衣服阴影",
+          "zh-Hant": "服裝與配飾 · 「黑色」衣服陰影",
+          "en": "Outfit & Accents · Dark Outfit Shadow",
+          "ja": "衣装と装飾 · 「黒服」シャドウ",
+          "ko": "의상 & 액세서리 · '블랙' 의상 그림자"
+        },
+        "#F7F5F2": {
+          "zh-Hans": "服装与配饰 · 白色衬衫底色（偏暖米白）",
+          "zh-Hant": "服裝與配飾 · 白色襯衫底色（偏暖米白）",
+          "en": "Outfit & Accents · White Shirt Base (Warm Off-White)",
+          "ja": "衣装と装飾 · 白シャツベース（ウォームオフホワイト）",
+          "ko": "의상 & 액세서리 · 화이트 셔츠 베이스 (웜 아이보리)"
+        },
+        "#D5D8E0": {
+          "zh-Hans": "服装与配饰 · 白色衬衫阴影（冷灰）",
+          "zh-Hant": "服裝與配飾 · 白色襯衫陰影（冷灰）",
+          "en": "Outfit & Accents · White Shirt Shadow (Cool Gray)",
+          "ja": "衣装と装飾 · 白シャツ影（クールグレー）",
+          "ko": "의상 & 액세서리 · 화이트 셔츠 그림자 (쿨 그레이)"
+        },
+        "#9887AD": {
+          "zh-Hans": "服装与配饰 · 点缀色（灰紫）",
+          "zh-Hant": "服裝與配飾 · 點綴色（灰紫）",
+          "en": "Outfit & Accents · Dusty Violet Accent",
+          "ja": "衣装と装飾 · アクセントカラー（グレイッシュパープル）",
+          "ko": "의상 & 액세서리 · 포인트 컬러 (뮤트 바이올렛)"
+        },
+        "#D6BE8A": {
+          "zh-Hans": "服装与配饰 · 金属/配饰（哑光浅金）",
+          "zh-Hant": "服裝與配飾 · 金屬/配飾（啞光淺金）",
+          "en": "Outfit & Accents · Matte Light Gold Trim",
+          "ja": "衣装と装飾 · 金属・アクセサリー（マットライトゴールド）",
+          "ko": "의상 & 액세서리 · 금속/장식 (매트 라이트 골드)"
+        },
+        "#D8D2DF": {
+          "zh-Hans": "氛围与统一层 · 万能正片叠底阴影色（透明度 35%–50%）",
+          "zh-Hant": "氛圍與統一層 · 萬能色彩增值陰影色（透明度 35%–50%）",
+          "en": "Atmosphere · Universal Multiply Shadow (35%–50% Opacity)",
+          "ja": "空気感・統合レイヤー · 万能乗算シャドウ（不透明度 35%–50%）",
+          "ko": "분위기 & 통합 레이어 · 만능 곱하기(Multiply) 그림자 (불투명도 35%–50%)"
+        },
+        "#FAF8F5": {
+          "zh-Hans": "氛围与统一层 · 背景柔光/纸张底色",
+          "zh-Hant": "氛圍與統一層 · 背景柔光/紙張底色",
+          "en": "Atmosphere · Soft Ambient Glow / Warm Paper Base",
+          "ja": "空気感・統合レイヤー · 背景ソフトグロウ・紙地ベース",
+          "ko": "분위기 & 통합 레이어 · 배경 소프트 글로우 / 종이 바탕색"
+        }
+      }
+    }
+  }
+}

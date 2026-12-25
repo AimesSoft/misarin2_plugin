@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Packs plugins/ (JS script plugins) and brushes/ (MisaRin2 .mrb & standard
-.kpp/.bundle/.myb brush packs) into deterministic ZIP archives under
-dist/<id>-<version>.msr and writes plugins.json with sha256 and byte size.
+"""Packs plugins/ (JS script plugins), brushes/ (MisaRin2 .mrb & standard
+.kpp/.bundle/.myb brush packs), and palettes/ (.json/.gpl/.ase/.aseprite color
+palettes) into deterministic ZIP archives under dist/<id>-<version>.msr and
+writes plugins.json with sha256 and byte size.
 
 usage: python3 tools/pack.py [--root <repo_dir>]
 """
@@ -9,12 +10,14 @@ import argparse
 import hashlib
 import json
 import pathlib
+import struct
 import zipfile
 from typing import Any, Dict, List, Optional, Tuple
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PLUGIN_REQUIRED = ("id", "name", "version", "main")
 BRUSH_PACK_REQUIRED = ("id", "name", "version")
+PALETTE_PACK_REQUIRED = ("id", "name", "version")
 FIXED_ZIP_TIME = (2026, 1, 1, 0, 0, 0)
 
 MRB_EXTENSIONS = {".mrb"}
@@ -24,6 +27,22 @@ SUPPORTED_BRUSH_EXTENSIONS = (
     MRB_EXTENSIONS | KPP_SINGLE_EXTENSIONS | KPP_BUNDLE_EXTENSIONS
 )
 VALID_BRUSH_FORMATS = {"mrb", "kpp", "mixed"}
+
+JSON_PALETTE_EXTENSIONS = {".json"}
+GPL_PALETTE_EXTENSIONS = {".gpl"}
+ASE_PALETTE_EXTENSIONS = {".ase", ".aseprite"}
+SUPPORTED_PALETTE_EXTENSIONS = (
+    JSON_PALETTE_EXTENSIONS | GPL_PALETTE_EXTENSIONS | ASE_PALETTE_EXTENSIONS
+)
+VALID_PALETTE_FORMATS = {"json", "gpl", "ase", "mixed"}
+RESERVED_NON_PALETTE_JSON_NAMES = {
+    "pack.json",
+    "plugin.json",
+    "plugins.json",
+    "plugins_entry.json",
+    "brush_lang.json",
+    "palette_lang.json",
+}
 
 # Keep in sync with client MAX_PACKAGE_BYTES (32 MiB), icon limit (512 KiB), and detail media limit.
 MAX_PACKAGE_BYTES = 32 * 1024 * 1024
@@ -49,6 +68,56 @@ def validate_safe_rel_path(label: str, field: str, raw: Any) -> str:
     rel = raw.strip().lstrip("./")
     if not rel or rel.startswith("/") or ".." in pathlib.PurePosixPath(rel).parts:
         raise SystemExit(f"{label}: {field} has unsafe path: {raw}")
+    return rel
+
+
+def validate_palette_i18n_file(
+    label: str,
+    folder: pathlib.Path,
+    pack: Dict[str, Any],
+) -> Optional[str]:
+    """Validate optional palette_i18n JSON localization table (e.g. palette_lang.json)."""
+    raw = pack.get("palette_i18n")
+    if raw is None:
+        return None
+    rel = validate_safe_rel_path(label, "palette_i18n", raw)
+    target = folder / rel
+    if not target.is_file():
+        raise SystemExit(f"{label}: palette_i18n file not found: {rel}")
+
+    try:
+        data = json.loads(target.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise SystemExit(f"{label}: invalid JSON in palette_i18n ({rel}): {exc}") from exc
+
+    if not isinstance(data, dict) or not isinstance(data.get("palettes"), dict):
+        raise SystemExit(
+            f"{label}: palette_i18n ({rel}) must contain a 'palettes' object"
+        )
+    for pal_key, entry in data["palettes"].items():
+        if not isinstance(pal_key, str) or not pal_key.strip():
+            raise SystemExit(f"{label}: palette_i18n ({rel}) contains empty palette key")
+        if not isinstance(entry, dict):
+            raise SystemExit(
+                f"{label}: palette_i18n ({rel}) entry {pal_key!r} must be an object"
+            )
+        title_map = entry.get("title")
+        if title_map is not None:
+            if not isinstance(title_map, dict):
+                raise SystemExit(
+                    f"{label}: palette_i18n ({rel}) {pal_key!r}.title must be an object"
+                )
+            for loc, val in title_map.items():
+                if not isinstance(loc, str) or not loc.strip() or not isinstance(val, str) or not val.strip():
+                    raise SystemExit(
+                        f"{label}: palette_i18n ({rel}) {pal_key!r}.title[{loc!r}] invalid"
+                    )
+        swatches = entry.get("swatches")
+        if swatches is not None and not isinstance(swatches, (dict, list)):
+            raise SystemExit(
+                f"{label}: palette_i18n ({rel}) {pal_key!r}.swatches must be an object or list"
+            )
+
     return rel
 
 
@@ -155,6 +224,56 @@ def validate_brush_i18n_file(
                 raise SystemExit(
                     f"{label}: brush_i18n ({rel}) entry {brush_key!r}.{loc} must be a non-empty string"
                 )
+
+    return rel
+
+
+def validate_palette_i18n_file(
+    label: str,
+    folder: pathlib.Path,
+    pack: Dict[str, Any],
+) -> Optional[str]:
+    """Validate optional palette_i18n JSON localization table (e.g. palette_lang.json)."""
+    raw = pack.get("palette_i18n")
+    if raw is None:
+        return None
+    rel = validate_safe_rel_path(label, "palette_i18n", raw)
+    target = folder / rel
+    if not target.is_file():
+        raise SystemExit(f"{label}: palette_i18n file not found: {rel}")
+
+    try:
+        data = json.loads(target.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise SystemExit(f"{label}: invalid JSON in palette_i18n ({rel}): {exc}") from exc
+
+    if not isinstance(data, dict) or not isinstance(data.get("palettes"), dict):
+        raise SystemExit(
+            f"{label}: palette_i18n ({rel}) must contain a 'palettes' object"
+        )
+    for pal_key, entry in data["palettes"].items():
+        if not isinstance(pal_key, str) or not pal_key.strip():
+            raise SystemExit(f"{label}: palette_i18n ({rel}) contains empty palette key")
+        if not isinstance(entry, dict):
+            raise SystemExit(
+                f"{label}: palette_i18n ({rel}) entry {pal_key!r} must be an object"
+            )
+        title_map = entry.get("title")
+        if title_map is not None:
+            if not isinstance(title_map, dict):
+                raise SystemExit(
+                    f"{label}: palette_i18n ({rel}) {pal_key!r}.title must be an object"
+                )
+            for loc, val in title_map.items():
+                if not isinstance(loc, str) or not loc.strip() or not isinstance(val, str) or not val.strip():
+                    raise SystemExit(
+                        f"{label}: palette_i18n ({rel}) {pal_key!r}.title[{loc!r}] invalid"
+                    )
+        swatches = entry.get("swatches")
+        if swatches is not None and not isinstance(swatches, (dict, list)):
+            raise SystemExit(
+                f"{label}: palette_i18n ({rel}) {pal_key!r}.swatches must be an object or list"
+            )
 
     return rel
 
@@ -316,6 +435,150 @@ def inspect_brush_folder(folder: pathlib.Path) -> Tuple[str, int, List[pathlib.P
         detected_format = "kpp"
 
     return detected_format, brush_count, brush_files
+
+
+def is_reserved_non_palette_json(path: pathlib.Path) -> bool:
+    name_lower = path.name.lower()
+    return (
+        name_lower in RESERVED_NON_PALETTE_JSON_NAMES
+        or name_lower.endswith("_meta.json")
+        or name_lower.endswith("_lang.json")
+    )
+
+
+def count_gpl_colors(path: pathlib.Path) -> int:
+    lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+    if not lines or not lines[0].strip().lower().startswith("gimp palette"):
+        raise SystemExit(f"{path}: invalid GIMP Palette header")
+    count = 0
+    for raw in lines[1:]:
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        low = line.lower()
+        if low.startswith("name:") or low.startswith("columns:"):
+            continue
+        parts = line.split()
+        if len(parts) >= 3:
+            try:
+                int(parts[0])
+                int(parts[1])
+                int(parts[2])
+                count += 1
+            except ValueError:
+                continue
+    if count == 0:
+        raise SystemExit(f"{path}: GIMP Palette has 0 colors")
+    return count
+
+
+def count_ase_colors(path: pathlib.Path) -> int:
+    data = path.read_bytes()
+    if len(data) < 128:
+        raise SystemExit(f"{path}: Aseprite file too short (<128 bytes)")
+    _, magic, frames = struct.unpack_from("<IH H", data, 0)
+    if magic != 0xA5E0:
+        raise SystemExit(f"{path}: invalid Aseprite magic 0x{magic:04X}")
+    offset = 128
+    for _ in range(frames):
+        if offset + 16 > len(data):
+            break
+        _, frame_magic, old_chunks, _, _, new_chunks = struct.unpack_from(
+            "<IHHH2sI", data, offset
+        )
+        if frame_magic != 0xF1FA:
+            raise SystemExit(f"{path}: invalid Aseprite frame magic")
+        offset += 16
+        chunk_count = new_chunks if new_chunks != 0 else old_chunks
+        for _ in range(chunk_count):
+            if offset + 6 > len(data):
+                break
+            chunk_size, chunk_type = struct.unpack_from("<IH", data, offset)
+            if chunk_type == 0x2019 and offset + 26 <= len(data):
+                (palette_size,) = struct.unpack_from("<I", data, offset + 6)
+                if palette_size > 0:
+                    return int(palette_size)
+            elif chunk_type in (0x0004, 0x0011) and offset + 8 <= len(data):
+                (packets,) = struct.unpack_from("<H", data, offset + 6)
+                pos = offset + 8
+                total = 0
+                for _ in range(packets):
+                    if pos + 2 > len(data):
+                        break
+                    _, raw_cnt = data[pos], data[pos + 1]
+                    cnt = 256 if raw_cnt == 0 else raw_cnt
+                    total += cnt
+                    pos += 2 + cnt * 3
+                if total > 0:
+                    return total
+            offset += max(chunk_size, 6)
+    raise SystemExit(f"{path}: Aseprite file contains no palette chunk")
+
+
+def count_json_palette_colors(path: pathlib.Path) -> int:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise SystemExit(f"{path}: invalid JSON palette: {exc}") from exc
+    if not isinstance(data, dict):
+        raise SystemExit(f"{path}: JSON palette root must be an object")
+    colors = data.get("colors") if "colors" in data else data.get("swatches")
+    if not isinstance(colors, list) or not colors:
+        raise SystemExit(f"{path}: JSON palette must contain a non-empty 'colors' list")
+    return len(colors)
+
+
+def inspect_palette_folder(folder: pathlib.Path) -> Tuple[str, int, List[pathlib.Path]]:
+    """Scan a palettes/<id>/ folder for supported palette files.
+
+    Returns (detected_format, total_color_count, palette_files).
+    """
+    palette_files: List[pathlib.Path] = []
+    has_json = False
+    has_gpl = False
+    has_ase = False
+    color_count = 0
+
+    for path in sorted(folder.rglob("*")):
+        if not path.is_file():
+            continue
+        rel = path.relative_to(folder)
+        if is_hidden(rel) or is_excluded_from_msr(rel):
+            continue
+        ext = path.suffix.lower()
+        if ext not in SUPPORTED_PALETTE_EXTENSIONS:
+            continue
+        if ext in JSON_PALETTE_EXTENSIONS and is_reserved_non_palette_json(path):
+            continue
+
+        palette_files.append(path)
+        if ext in JSON_PALETTE_EXTENSIONS:
+            has_json = True
+            color_count += count_json_palette_colors(path)
+        elif ext in GPL_PALETTE_EXTENSIONS:
+            has_gpl = True
+            color_count += count_gpl_colors(path)
+        elif ext in ASE_PALETTE_EXTENSIONS:
+            has_ase = True
+            color_count += count_ase_colors(path)
+
+    if not palette_files:
+        raise SystemExit(
+            f"palettes/{folder.name}: no supported palette files found "
+            f"(expected one of {', '.join(sorted(SUPPORTED_PALETTE_EXTENSIONS))})"
+        )
+
+    fmt_kinds = int(has_json) + int(has_gpl) + int(has_ase)
+    if fmt_kinds > 1:
+        detected_format = "mixed"
+    elif has_gpl:
+        detected_format = "gpl"
+    elif has_ase:
+        detected_format = "ase"
+    else:
+        detected_format = "json"
+
+    return detected_format, color_count, palette_files
 
 
 def write_deterministic_msr(
@@ -483,6 +746,101 @@ def pack_brush_folder(
     return entry
 
 
+def pack_palette_folder(
+    root: pathlib.Path, dist: pathlib.Path, folder: pathlib.Path
+) -> Dict[str, Any]:
+    pack_file = folder / "pack.json"
+    if not pack_file.is_file():
+        raise SystemExit(f"palettes/{folder.name}: missing pack.json")
+
+    pack = json.loads(pack_file.read_text(encoding="utf-8"))
+    missing = [key for key in PALETTE_PACK_REQUIRED if not pack.get(key)]
+    if missing:
+        raise SystemExit(f"palettes/{folder.name}: pack.json lacks {', '.join(missing)}")
+    if pack["id"] != folder.name:
+        raise SystemExit(
+            f"palettes/{folder.name}: folder name does not match id {pack['id']}"
+        )
+
+    icon = pack.get("icon")
+    if icon:
+        icon_path = folder / icon
+        if not icon_path.is_file():
+            raise SystemExit(f"palettes/{folder.name}: icon not found: {icon}")
+        validate_icon_size(f"palettes/{folder.name}", icon_path)
+    else:
+        for candidate in ("icon.png", "icon.svg"):
+            candidate_path = folder / candidate
+            if candidate_path.is_file():
+                validate_icon_size(f"palettes/{folder.name}", candidate_path)
+                icon = candidate
+                break
+
+    detected_format, color_count, _ = inspect_palette_folder(folder)
+
+    explicit_format = pack.get("palette_format")
+    if explicit_format:
+        if explicit_format not in VALID_PALETTE_FORMATS:
+            raise SystemExit(
+                f"palettes/{folder.name}: invalid palette_format '{explicit_format}' "
+                f"(expected one of {', '.join(sorted(VALID_PALETTE_FORMATS))})"
+            )
+        palette_format = explicit_format
+    else:
+        palette_format = detected_format
+
+    license_id = pack.get("license")
+    if license_id is not None and not isinstance(license_id, str):
+        raise SystemExit(f"palettes/{folder.name}: license must be a string")
+
+    palette_i18n = validate_palette_i18n_file(f"palettes/{folder.name}", folder, pack)
+
+    normalized_pack: Dict[str, Any] = {
+        "schema_version": pack.get("schema_version") or 1,
+        **pack,
+        "title": pack.get("title") or pack["name"],
+        "kind": pack.get("kind") or "palette_pack",
+        "category": pack.get("category") or "palette",
+        "minHostVersion": pack.get("minHostVersion") or "0.7.6",
+        "palette_format": palette_format,
+        "color_count": color_count,
+    }
+    if license_id and license_id.strip():
+        normalized_pack["license"] = license_id.strip()
+    if palette_i18n:
+        normalized_pack["palette_i18n"] = palette_i18n
+    if icon:
+        normalized_pack["icon"] = icon
+
+    folder_rel = folder.relative_to(root).as_posix()
+    detail_extra = normalize_detail_metadata(
+        f"palettes/{folder.name}", folder, folder_rel, pack
+    )
+    if "i18n" in detail_extra:
+        normalized_pack["i18n"] = detail_extra["i18n"]
+
+    package = dist / f"{normalized_pack['id']}-{normalized_pack['version']}.msr"
+    sha256, size = write_deterministic_msr(
+        folder, package, pack_json_override=normalized_pack
+    )
+    validate_package_size(package, size)
+
+    entry = {
+        **normalized_pack,
+        **detail_extra,
+        "package": package.relative_to(root).as_posix(),
+        "path": folder_rel,
+        "sha256": sha256,
+        "size": size,
+    }
+    print(
+        f"packed {package.relative_to(root)} "
+        f"(palette_pack/{palette_format}, {color_count} colors, "
+        f"{size} bytes, sha256={sha256[:12]}...)"
+    )
+    return entry
+
+
 def pack_repo(root: pathlib.Path = ROOT) -> Dict[str, Any]:
     root = root.resolve()
     dist = root / "dist"
@@ -513,6 +871,20 @@ def pack_repo(root: pathlib.Path = ROOT) -> Dict[str, Any]:
                     f"conflicts with {seen_ids[folder.name]}"
                 )
             entry = pack_brush_folder(root, dist, folder)
+            seen_ids[entry["id"]] = entry["path"]
+            listed.append(entry)
+
+    palettes_dir = root / "palettes"
+    if palettes_dir.is_dir():
+        for folder in sorted(palettes_dir.iterdir()):
+            if not folder.is_dir() or folder.name.startswith("."):
+                continue
+            if folder.name in seen_ids:
+                raise SystemExit(
+                    f"duplicate package id '{folder.name}': "
+                    f"conflicts with {seen_ids[folder.name]}"
+                )
+            entry = pack_palette_folder(root, dist, folder)
             seen_ids[entry["id"]] = entry["path"]
             listed.append(entry)
 

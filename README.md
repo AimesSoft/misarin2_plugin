@@ -1,6 +1,6 @@
 # MisaRin2 官方插件仓库
 
-MisaRin2 的官方插件与笔刷包仓库及分发索引。客户端插件商店读取根目录的 [`plugins.json`](plugins.json)，并直接下载 [`dist/`](dist/) 下的 `.msr` 归档包（支持 JS 脚本插件与 `.mrb` / `.kpp` / `.bundle` / `.myb` 笔刷包）。
+MisaRin2 的官方插件、笔刷包与调色板仓库及分发索引。客户端插件商店读取根目录的 [`plugins.json`](plugins.json)，并直接下载 [`dist/`](dist/) 下的 `.msr` 归档包（支持 JS 脚本插件、`.mrb` / `.kpp` / `.bundle` / `.myb` 笔刷包与 `.json` / `.gpl` / `.ase` 调色板包）。
 
 ## 现有插件与笔刷包
 
@@ -24,6 +24,12 @@ MisaRin2 的官方插件与笔刷包仓库及分发索引。客户端插件商�
 | [RGBA 厚涂油画笔刷包](brushes/rgba-impasto-brushes) | `rgba-impasto-brushes` | `kpp` | 6 | `CC-0-1.0` | 多色厚涂油画与刀画肌理笔刷，支持彩色印章与立体涂抹过渡 |
 | [水彩与素描扩展笔刷包](brushes/watercolor-sketch-brushes) | `watercolor-sketch-brushes` | `kpp` | 21 | `CC-0-1.0` | 16 支水彩晕染/飞溅/基础 KPP 与 5 支 CC0 素描铅笔/湿画刮刀 MYB，含配套水彩纸纹理 |
 
+### 官方调色板（CC-0 公有领域）
+
+| 调色板 | ID | 格式 | 颜色数 | 许可 | 说明 |
+| --- | --- | --- | --- | --- | --- |
+| [韩系清透风（轻赛璐璐）通用色板](palettes/korean-sheer-cel-palette) | `korean-sheer-cel-palette` | `json` | 25 | `CC-0-1.0` | 去纯黑化 25 色韩系清透轻赛璐璐通用色板，含暖灰线稿、通透肤色与喷枪腮红、冰蓝/银白/奶油金三套经典发色、黑白服装替代色与正片叠底氛围统一色 |
+
 ## 目录结构
 
 ```text
@@ -45,12 +51,21 @@ misarin2_plugin/
 │       ├── brushes/             # 笔刷文件（.mrb / .kpp / .bundle / .myb，也可置于根目录）
 │       ├── tips/                # 配套笔尖资源（可选：.gbr / .gih / .vbr / .png / .svg）
 │       └── patterns/            # 配套纸纹底纹（可选：.pat / .png）
+├── palettes/                    # 调色板包（kind: "palette_pack"，按需创建）
+│   └── <id>/
+│       ├── pack.json            # 调色板清单（必填 id / name / version，无需 main.js）
+│       ├── icon.png             # 色板图标（可选；submit_palette.py 可自动程序化生成）
+│       ├── palette_lang.json    # 五语色名本地化映射表（可选）
+│       ├── media/               # 详情页色卡预览图（可选，不打入 .msr）
+│       ├── README.md            # 调色板详细说明（客户端详情窗口直接拉取并渲染）
+│       └── palettes/            # 调色板文件（.json / .gpl / .ase / .aseprite）
 ├── dist/
 │   └── <id>-<version>.msr       # 确定性 ZIP 归档（根目录包含 pack.json）
 ├── tools/
 │   ├── pack.py                  # 全仓打包与 plugins.json 索引生成脚本
-│   └── submit_brush.py          # 本地笔刷一键打包提交脚本
-└── plugins.json                 # 插件与笔刷包市场索引（含 kind / package / path / sha256 / size）
+│   ├── submit_brush.py          # 本地笔刷一键打包提交脚本
+│   └── submit_palette.py        # 本地调色板一键打包提交脚本
+└── plugins.json                 # 插件、笔刷包与调色板市场索引（含 kind / package / path / sha256 / size）
 ```
 
 ## 笔刷包（`.mrb` & `.kpp` / `.bundle` / `.myb`）上传与打包指南

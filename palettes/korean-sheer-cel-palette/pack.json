@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "korean-sheer-cel-palette",
+  "name": "韩系清透风（轻赛璐璐）通用色板",
+  "title": "韩系清透风（轻赛璐璐）通用色板",
+  "description": "严格遵循「去纯黑化」与高明度低火气原则的 25 色韩系清透轻赛璐璐通用调色板，完整涵盖暖灰线稿、通透肤色与喷枪腮红、冰蓝/银白/奶油金三套经典发色、黑白服装替代色与正片叠底氛围统一色。",
+  "version": "1.0.0",
+  "author": "MisaRin",
+  "kind": "palette_pack",
+  "category": "palette",
+  "minHostVersion": "0.7.6",
+  "license": "CC-0-1.0",
+  "palette_format": "json",
+  "color_count": 25,
+  "palette_i18n": "palette_lang.json",
+  "icon": "icon.png",
+  "readme": "README.md",
+  "media": [
+    {
+      "src": "media/all_colors.png",
+      "kind": "image",
+      "caption": "韩系清透风（轻赛璐璐）全部 25 色分组色卡一览（线稿 / 皮肤腮红 / 三组经典发色 / 服装配饰 / 氛围统一层）"
+    },
+    {
+      "src": "media/cel_layering_guide.png",
+      "kind": "image",
+      "caption": "全部 25 色实战叠色阶梯与 #D8D2DF 万能正片叠底（35%–50%）统一光影演示"
+    }
+  ],
+  "i18n": {
+    "zh-Hans": {
+      "title": "韩系清透风（轻赛璐璐）通用色板",
+      "description": "严格遵循「去纯黑化」与高明度低火气原则的 25 色韩系清透轻赛璐璐通用调色板，完整涵盖暖灰线稿、通透肤色与喷枪腮红、冰蓝/银白/奶油金三套经典发色、黑白服装替代色与正片叠底氛围统一色。",
+      "readme": "README.md",
+      "media": {
+        "media/all_colors.png": "韩系清透风（轻赛璐璐）全部 25 色分组色卡一览（线稿 / 皮肤腮红 / 三组经典发色 / 服装配饰 / 氛围统一层）",
+        "media/cel_layering_guide.png": "全部 25 色实战叠色阶梯与 #D8D2DF 万能正片叠底（35%–50%）统一光影演示"
+      }
+    },
+    "zh-Hant": {
+      "title": "韓系清透風（輕賽璐璐）通用色板",
+      "description": "嚴格遵循「去純黑化」與高明度清透原則的 25 色韓系輕賽璐璐通用調色板，完整涵蓋暖灰線稿、通透膚色與噴槍腮紅、冰藍/銀白/奶油金三套經典髮色、黑白服裝替代色與色彩增值氛圍統一色。",
+      "readme": "README.zh-Hant.md",
+      "media": {
+        "media/all_colors.png": "韓系清透風（輕賽璐璐）全部 25 色分組色卡一覽（線稿 / 皮膚腮紅 / 三組經典髮色 / 服裝配飾 / 氛圍統一層）",
+        "media/cel_layering_guide.png": "全部 25 色實戰疊色階梯與 #D8D2DF 萬能色彩增值（35%–50%）統一光影示範"
+      }
+    },
+    "en": {
+      "title": "Korean Sheer Cel Universal Palette",
+      "description": "A 25-color de-blackened Korean sheer light-cel illustration palette featuring warm gray line-art tones, porcelain skin & airbrush blush, Ice Blue / Silver White / Cream Blonde hair triads, soft charcoal & ivory outfit colors, and a universal Multiply shadow tint.",
+      "readme": "README.en.md",
+      "media": {
+        "media/all_colors.png": "Complete 25-color swatch chart grouped across Line Art, Skin & Blush, 3 Classic Hair Triads, Outfit & Accents, and Atmosphere",
+        "media/cel_layering_guide.png": "All 25 colors arranged in cel-shading layer stacks with #D8D2DF Multiply (35%–50%) unified lighting preview"
+      }
+    },
+    "ja": {
+      "title": "韓国風クリア（ライトセル）汎用カラーパレット",
+      "description": "「純黒を使わない」透明感設計に基づく全 25 色の韓国風ライトセル汎用パレット。ウォームグレー線画、色白肌＆チーク、アイスブルー／シルバー／クリームブロンドの定番髪色 3 組、黒服・白シャツ代替色、万能乗算シャドウを収録。",
+      "readme": "README.ja.md",
+      "media": {
+        "media/all_colors.png": "韓国風クリア（ライトセル）全 25 色グループ別カラーチャート（線画／肌・チーク／定番髪色 3 組／衣装・装飾／空気感統合）",
+        "media/cel_layering_guide.png": "全 25 色の塗り重ねグラデーションと #D8D2DF 万能乗算レイヤー（35%–50%）光影統合プレビュー"
+      }
+    },
+    "ko": {
+      "title": "한국풍 청투명 (라이트 셀) 범용 컬러 팔레트",
+      "description": "'순수 검정 배제' 원칙으로 설계된 25색 한국풍 청투명 라이트 셀 일러스트 범용 팔레트. 웜그레이 선화, 투명한 피부 & 에어브러시 블러셔, 아이스블루/실버화이트/크림블론드 헤어 3종, 의상·금속 포인트 및 만능 곱하기 분위기 색상을 수록했습니다.",
+      "readme": "README.ko.md",
+      "media": {
+        "media/all_colors.png": "한국풍 청투명 (라이트 셀) 전체 25색 그룹별 컬러 차트 (선화 / 피부·블러셔 / 클래식 헤어 3종 / 의상·장식 / 분위기 레이어)",
+        "media/cel_layering_guide.png": "전체 25색 실전 배색 단계 및 #D8D2DF 만능 곱하기(35%–50%) 광원 통합 미리보기"
+      }
+    }
+  }
+}
