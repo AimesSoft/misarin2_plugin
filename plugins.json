@@ -439,6 +439,152 @@
     },
     {
       "schema_version": 1,
+      "id": "handref-3d",
+      "name": "HandRef 3D 手部与服装参考",
+      "title": "HandRef 3D 手部与服装参考",
+      "description": "3D 手部姿势与服装褶皱绘画参考工作台：支持写实/球关节/分面 3 种手型与 16 套常用手势预设、照片/剪贴板一键识手、上下装 6 款布料物理模拟与风场交互、线稿/二分/透明底烘焙及实时悬浮参考小窗。",
+      "version": "1.0.0",
+      "author": "MisaRin (HandRef by moayuisuda)",
+      "license": "Apache-2.0",
+      "category": "3d",
+      "minHostVersion": "0.7.6",
+      "icon": "icon.png",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/handref-3d",
+      "homepage": "https://handref.top/",
+      "media": [
+        {
+          "src": "media/hand.png",
+          "kind": "image",
+          "caption": "单/双手 3D 手部模型：写实 / 球关节（BJD）/ 分面（Planar）三种风格与 16 套手势预设"
+        },
+        {
+          "src": "media/shirt.png",
+          "kind": "image",
+          "caption": "上装布料物理模拟：衬衫版型/袖长/逐颗解扣、大衣与羽绒服褶皱实时结算"
+        },
+        {
+          "src": "media/pleated-skirt.png",
+          "kind": "image",
+          "caption": "下装布料与姿态模拟：百褶裙、长裙与长裤搭配站/坐/蹲/跪姿势及风力方向调节"
+        }
+      ],
+      "main": "main.js",
+      "entry": "main.js",
+      "default_enabled": true,
+      "permissions": [
+        "host3d.handref",
+        "canvas.insert_layer",
+        "ui.floating_card",
+        "ui.modal",
+        "file.pick",
+        "file.save"
+      ],
+      "menus": [
+        {
+          "id": "open_studio",
+          "label": "打开 3D 手部与服装工作台",
+          "menu": "reference",
+          "submenu": "HandRef 3D 参考"
+        },
+        {
+          "id": "open_hand_card",
+          "label": "手部参考悬浮小窗",
+          "menu": "reference",
+          "submenu": "HandRef 3D 参考"
+        },
+        {
+          "id": "open_garment_card",
+          "label": "服装参考悬浮小窗",
+          "menu": "reference",
+          "submenu": "HandRef 3D 参考"
+        }
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "HandRef 3D 手部与服装参考",
+          "description": "3D 手部姿势与服装褶皱绘画参考工作台：支持写实/球关节/分面 3 种手型与 16 套常用手势预设、照片/剪贴板一键识手、上下装 6 款布料物理模拟与风场交互、线稿/二分/透明底烘焙及实时悬浮参考小窗。",
+          "readme": "README.md",
+          "menus": {
+            "open_studio": "打开 3D 手部与服装工作台",
+            "open_hand_card": "手部参考悬浮小窗",
+            "open_garment_card": "服装参考悬浮小窗"
+          },
+          "media": {
+            "media/hand.png": "单/双手 3D 手部模型：写实 / 球关节（BJD）/ 分面（Planar）三种风格与 16 套手势预设",
+            "media/shirt.png": "上装布料物理模拟：衬衫版型/袖长/逐颗解扣、大衣与羽绒服褶皱实时结算",
+            "media/pleated-skirt.png": "下装布料与姿态模拟：百褶裙、长裙与长裤搭配站/坐/蹲/跪姿势及风力方向调节"
+          }
+        },
+        "zh-Hant": {
+          "title": "HandRef 3D 手部與服裝參考",
+          "description": "3D 手部姿勢與服裝褶皺繪畫參考工作台：支援寫實／球關節／分面 3 種手型與 16 套常用手勢預設、照片／剪貼簿一鍵識手、上下裝 6 款布料物理模擬與風場互動、線稿／二分／透明底烘焙及即時懸浮參考小窗。",
+          "readme": "README.zh-Hant.md",
+          "menus": {
+            "open_studio": "開啟 3D 手部與服裝工作台",
+            "open_hand_card": "手部參考懸浮小窗",
+            "open_garment_card": "服裝參考懸浮小窗"
+          },
+          "media": {
+            "media/hand.png": "單／雙手 3D 手部模型：寫實／球關節（BJD）／分面（Planar）三種風格與 16 套手勢預設",
+            "media/shirt.png": "上裝布料物理模擬：襯衫版型／袖長／逐顆解扣、大衣與羽絨服褶皺即時結算",
+            "media/pleated-skirt.png": "下裝布料與姿態模擬：百褶裙、長裙與長褲搭配站／坐／蹲／跪姿勢及風力方向調節"
+          }
+        },
+        "en": {
+          "title": "HandRef 3D Hand & Garment Reference",
+          "description": "3D hand pose and garment drapery reference studio: 3 hand styles (Realistic, BJD, Planar) with 16 pose presets, photo/clipboard hand pose recognition, 6 upper & lower cloth-simulated garments with wind controls, shaded/two-tone/line-art transparent baking, and live floating reference cards.",
+          "readme": "README.en.md",
+          "menus": {
+            "open_studio": "Open 3D Hand & Garment Studio",
+            "open_hand_card": "Hand Reference Floating Card",
+            "open_garment_card": "Garment Reference Floating Card"
+          },
+          "media": {
+            "media/hand.png": "Single/dual 3D hand models in Realistic, BJD, and Planar styles with 16 hand pose presets",
+            "media/shirt.png": "Upper-body cloth simulation: shirt fit, sleeve length, individual unbuttoning, coat, and down jacket",
+            "media/pleated-skirt.png": "Lower-body garment simulation: pleated skirt, long skirt, and trousers across standing, sitting, squatting, and kneeling poses with wind"
+          }
+        },
+        "ja": {
+          "title": "HandRef 3D ハンド＆衣装リファレンス",
+          "description": "3D ハンドポーズと衣装シワ作画リファレンススタジオ：リアル／球体関節（BJD）／ポリゴン面分けの 3 種モデルと 16 種のポーズプリセット、写真・クリップボードからの手姿勢推定、トップス・ボトムス全 6 種の布物理シミュレーション、線画・二階調・透過ベイク、ライブフローティングカードに対応。",
+          "readme": "README.ja.md",
+          "menus": {
+            "open_studio": "3D ハンド＆衣装スタジオを開く",
+            "open_hand_card": "ハンド参考フローティングカード",
+            "open_garment_card": "衣装参考フローティングカード"
+          },
+          "media": {
+            "media/hand.png": "片手／両手 3D ハンドモデル：リアル・BJD・面分けの 3 スタイルと 16 種のポーズプリセット",
+            "media/shirt.png": "トップス布シミュレーション：シャツのフィット感・袖丈・ボタン開閉、コート、ダウンジャケット",
+            "media/pleated-skirt.png": "ボトムス布シミュレーション：プリーツスカート・ロングスカート・パンツと立ち／座り／しゃがみ／正座・風向調整"
+          }
+        },
+        "ko": {
+          "title": "HandRef 3D 손 & 의상 레퍼런스",
+          "description": "3D 손 포즈 및 의상 주름 드로잉 레퍼런스 스튜디오: 리얼/구체관절(BJD)/면 분할 3가지 손 스타일과 16종 손동작 프리셋, 사진/클립보드 손 포즈 인식, 상·하의 6종 천 물리 시뮬레이션 및 바람 조절, 선화/이분/투명 배경 베이크와 실시간 플로팅 카드를 지원합니다.",
+          "readme": "README.ko.md",
+          "menus": {
+            "open_studio": "3D 손 및 의상 스튜디오 열기",
+            "open_hand_card": "손 레퍼런스 플로팅 카드",
+            "open_garment_card": "의상 레퍼런스 플로팅 카드"
+          },
+          "media": {
+            "media/hand.png": "한 손/양손 3D 손 모델: 리얼 · BJD · 면 분할(Planar) 3가지 스타일 및 16종 포즈 프리셋",
+            "media/shirt.png": "상의 천 물리 시뮬레이션: 셔츠 핏/소매 길이/단추 개별 해제, 코트, 패딩 주름 실시간 정착",
+            "media/pleated-skirt.png": "하의 천 및 자세 시뮬레이션: 주름치마, 롱스커트, 바지와 서기/앉기/쪼그리기/무릎꿇기 및 바람 방향 조절"
+          }
+        }
+      },
+      "kind": "plugin",
+      "package": "dist/handref-3d-1.0.0.msr",
+      "path": "plugins/handref-3d",
+      "sha256": "3dcf2a85a4711b6234c77ea6f059863d524ab9453f7e97f74305a36379e1a1be",
+      "size": 154829
+    },
+    {
+      "schema_version": 1,
       "id": "minecraft-bedrock-3d",
       "name": "Minecraft 3D 参考模型",
       "title": "Minecraft 3D 参考模型",

@@ -1,0 +1,61 @@
+HandRef 3D Plugin for MisaRin2 (`handref-3d`)
+Copyright 2026 MisaRin / AimesSoft
+
+This plugin packages compliant static 3D reference assets and host integrations
+adapted from HandRef.
+
+--------------------------------------------------------------------------------
+1. HandRef (Original Project)
+--------------------------------------------------------------------------------
+HandRef
+Copyright 2026 moayuisuda
+Website: https://handref.top/
+License: Apache License, Version 2.0
+
+HandRef's original code is licensed under the Apache License, Version 2.0.
+Third-party libraries, models, and datasets retain their respective terms.
+
+--------------------------------------------------------------------------------
+2. WebXR Input Profiles — `assets/hand-right.glb`
+--------------------------------------------------------------------------------
+Generic 25-joint right-hand glTF/GLB model (mirrored at runtime for the left hand)
+Source: https://github.com/immersive-web/webxr-input-profiles
+Copyright (c) 2019 Amazon
+License: MIT License
+
+--------------------------------------------------------------------------------
+3. MakeHuman — `assets/legs.glb` & `assets/legs.json`
+--------------------------------------------------------------------------------
+Lower-body mesh (`assets/legs.glb`) and fitted collision contour data
+(`assets/legs.json`) generated from MakeHuman community assets.
+Source: https://github.com/makehumancommunity/makehuman
+License: CC0 1.0 Universal (Public Domain Dedication)
+
+Trouser pattern proportions in HandRef were also informed by MakeHuman Suits 01
+(CC0, Margaret Toigo), FreeSewing Titan / Charlie, and Wuyi University's
+womenswear pattern design material; no original third-party OBJ files or
+textures are bundled.
+
+--------------------------------------------------------------------------------
+4. CMU Motion Capture Database (Lower-Body Pose References)
+--------------------------------------------------------------------------------
+Lower-body pose presets in HandRef draw on the CMU Graphics Lab Motion Capture
+Database (https://mocap.cs.cmu.edu/).
+CMU permits inclusion in commercial products and prohibits selling the motion
+data itself, even after format conversion.
+
+Required acknowledgment:
+"The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217."
+
+--------------------------------------------------------------------------------
+5. Excluded Third-Party ML Models (Not Bundled)
+--------------------------------------------------------------------------------
+To keep this package 100% permissively licensed and commercially clean:
+- `hand_landmarker.task` (MediaPipe Hand Landmarker, Apache-2.0) is NOT bundled
+  in this `.msr` package and can be downloaded on demand by the user in the
+  MisaRin2 HandRef studio.
+- `posePrior.json` and `orderModel.json` (trained on InterHand2.6M CC BY-NC 4.0
+  and FreiHAND research-only datasets) are strictly EXCLUDED from this package.
+  Users who need them for personal/non-commercial research may place them
+  manually into the external model directory configured in MisaRin2.
