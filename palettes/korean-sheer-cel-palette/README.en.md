@@ -1,52 +1,28 @@
 # Korean Sheer Cel Universal Palette
 
-A curated **25-color** universal palette designed for **Korean sheer illustration, light cel-shading, and airy semi-painterly character art**. Built around **strict de-blackening** and **warm-cool atmospheric harmony**, every dark tone replaces pure black with nuanced warm charcoal or cool slate grays, paired with peach-gray skin shadows and a `#D8D2DF` universal Multiply unifying wash.
+240 colors in 80 sets across 8 categories, including skin, hair and eyes. Each row runs from light to midtone to shadow. All 25 original colors are included.
 
-Once installed, the palette automatically mounts and activates in MisaRin2's Swatches panel with localized role & HEX tooltips on hover.
+## Pick a category and a set
 
-![Complete 25-color Korean Sheer Cel swatch chart](media/all_colors.png)
+Find **Hair → Ice Blue**. Block in the midtone `#C7E4FA`, shade the underside of locks with `#9ABCE0`, then skim the tips with `#EBF5FF` for a soft sheen. Hover over a swatch for its suggested use and HEX value.
 
-![All 25 colors cel-shading layer guide & Multiply wash demo](media/cel_layering_guide.png)
+![Three character palettes built around Ice Blue, Honey Gold and Ink Gray hair](media/cel_layering_guide.png)
 
-## 1. Line Art (Core Rule: Never Pure Black)
-- **Universal Warm Gray Line (Primary)**: `#5E5758`
-- **Soft Skin & Facial Line**: `#8A6D68`
-- **Deep Accent Line (Dark Outfits / Lashes)**: `#413D42`
+## Palette index
 
-## 2. Skin & Blush
-- **Fair Warm Skin Base**: `#FDF2EB`
-- **1st Skin Shadow (Soft Peach Gray)**: `#EAC7BC`
-- **Skin Occlusion / Neck Deep Shadow**: `#D9A59B`
-- **Soft Airbrush Blush (Cheeks / Ears / Knuckles)**: `#F7B2B0`
-- **Blush Hatching / Inner Lip Accent**: `#E58A8E`
+| Category | Sets | How to use them |
+| --- | ---: | --- |
+| Skin | 10 | Match undertone and depth, from Warm Porcelain and Cool Sakura to Cocoa and Espresso |
+| Hair | 20 | Try Black Tea, Chestnut and Cream Blonde for natural hair, or Petal Pink, Wisteria and Lagoon for fantasy shades |
+| Eyes | 16 | Shade the upper rim and light up the lower iris in Amber, Jade or Amethyst |
+| Blush & Lips | 6 | Feather the light edge and deepen the inner lip in Peach Pink or Terracotta |
+| Clothing | 14 | Start with Ivory and Charcoal, then add Navy, Peacock or Wine |
+| Accessories | 4 | Place small highlights on Pale Gold, Cool Silver, Rose Gold or Pearl |
+| Line Art | 4 | Use Warm Gray, Rooibos, Dusty Plum or Indigo for firm contours and lighter facial lines |
+| Atmosphere | 6 | Tie the lighting together with Dawn, Dusk or Moonlight |
 
-## 3. Classic Hair Color Triads
-### A. Ice Blue / Aqua Hair
-- **Base**: `#C7E4FA`
-- **Shadow**: `#9ABCE0`
-- **Translucent Tip / Highlight**: `#EBF5FF`
+![All 80 color sets across the eight categories](media/all_colors.png)
 
-### B. Silver White / Light Gray Hair
-- **Base**: `#F2F4F8`
-- **Shadow**: `#CCD3E0`
-- **Deep Core Shadow**: `#A7B2C6`
+Try the **Atmosphere → Soft Haze** midtone `#D8D2DF` on a Multiply layer at 35–50% opacity to give cast shadows across different materials the same cool violet tint.
 
-### C. Cream Blonde Hair
-- **Base**: `#FAF0D7`
-- **Shadow**: `#DFC6A2`
-- **Translucent Tip**: `#FFF9EB`
-
-## 4. Outfit & Accents (De-Blackened Principle)
-- **"Black" Outfit Alternative (Medium-Dark Charcoal)**: `#5D5F66`
-- **"Black" Outfit Shadow**: `#46474F`
-- **White Shirt Base (Warm Off-White)**: `#F7F5F2`
-- **White Shirt Shadow (Cool Gray)**: `#D5D8E0`
-- **Dusty Violet Accent**: `#9887AD`
-- **Matte Light Gold Trim**: `#D6BE8A`
-
-## 5. Atmosphere & Unifying Wash
-- **Universal Multiply Shadow (35%–50% Opacity)**: `#D8D2DF`
-- **Soft Ambient Glow / Warm Paper Base**: `#FAF8F5`
-
-## License
-- `CC-0-1.0` (Public Domain — free for personal and commercial artwork)
+CC0 1.0 · Free for personal and commercial use.

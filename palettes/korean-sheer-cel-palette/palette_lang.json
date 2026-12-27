@@ -8,181 +8,2306 @@
         "ja": "韓国風クリアセル",
         "ko": "한국풍 청투명 셀"
       },
+      "categories": {
+        "肤色": {
+          "zh-Hans": "肤色",
+          "zh-Hant": "膚色",
+          "en": "Skin",
+          "ja": "肌",
+          "ko": "피부"
+        },
+        "头发": {
+          "zh-Hans": "头发",
+          "zh-Hant": "頭髮",
+          "en": "Hair",
+          "ja": "髪",
+          "ko": "머리카락"
+        },
+        "眼珠": {
+          "zh-Hans": "眼珠",
+          "zh-Hant": "眼珠",
+          "en": "Eyes",
+          "ja": "瞳",
+          "ko": "눈동자"
+        },
+        "腮红与唇色": {
+          "zh-Hans": "腮红与唇色",
+          "zh-Hant": "腮紅與唇色",
+          "en": "Blush & Lips",
+          "ja": "チークとリップ",
+          "ko": "치크와 립"
+        },
+        "服装": {
+          "zh-Hans": "服装",
+          "zh-Hant": "服裝",
+          "en": "Clothing",
+          "ja": "衣装",
+          "ko": "의상"
+        },
+        "配饰": {
+          "zh-Hans": "配饰",
+          "zh-Hant": "配飾",
+          "en": "Accessories",
+          "ja": "小物",
+          "ko": "장신구"
+        },
+        "线稿": {
+          "zh-Hans": "线稿",
+          "zh-Hant": "線稿",
+          "en": "Line Art",
+          "ja": "線画",
+          "ko": "선화"
+        },
+        "氛围": {
+          "zh-Hans": "氛围",
+          "zh-Hant": "氛圍",
+          "en": "Atmosphere",
+          "ja": "雰囲気",
+          "ko": "분위기"
+        }
+      },
+      "groups": {
+        "暖瓷": {
+          "zh-Hans": "暖瓷",
+          "zh-Hant": "暖瓷",
+          "en": "Warm Porcelain",
+          "ja": "暖かな陶肌",
+          "ko": "웜 포슬린"
+        },
+        "冷樱": {
+          "zh-Hans": "冷樱",
+          "zh-Hant": "冷櫻",
+          "en": "Cool Sakura",
+          "ja": "薄桜",
+          "ko": "쿨 사쿠라"
+        },
+        "杏仁": {
+          "zh-Hans": "杏仁",
+          "zh-Hant": "杏仁",
+          "en": "Almond",
+          "ja": "アーモンド",
+          "ko": "아몬드"
+        },
+        "蜜桃": {
+          "zh-Hans": "蜜桃",
+          "zh-Hant": "蜜桃",
+          "en": "Peach",
+          "ja": "白桃",
+          "ko": "피치"
+        },
+        "橄榄": {
+          "zh-Hans": "橄榄",
+          "zh-Hant": "橄欖",
+          "en": "Olive",
+          "ja": "オリーブ",
+          "ko": "올리브"
+        },
+        "小麦": {
+          "zh-Hans": "小麦",
+          "zh-Hant": "小麥",
+          "en": "Wheat",
+          "ja": "小麦",
+          "ko": "밀빛"
+        },
+        "玫瑰棕": {
+          "zh-Hans": "玫瑰棕",
+          "zh-Hant": "玫瑰棕",
+          "en": "Rose Tan",
+          "ja": "ローズタン",
+          "ko": "로즈 탠"
+        },
+        "蜂蜜": {
+          "zh-Hans": "蜂蜜",
+          "zh-Hant": "蜂蜜",
+          "en": "Honey",
+          "ja": "蜂蜜",
+          "ko": "허니"
+        },
+        "可可": {
+          "zh-Hans": "可可",
+          "zh-Hant": "可可",
+          "en": "Cocoa",
+          "ja": "ココア",
+          "ko": "코코아"
+        },
+        "黑咖": {
+          "zh-Hans": "黑咖",
+          "zh-Hant": "黑咖",
+          "en": "Espresso",
+          "ja": "エスプレッソ",
+          "ko": "에스프레소"
+        },
+        "银白": {
+          "zh-Hans": "银白",
+          "zh-Hant": "銀白",
+          "en": "Silver White",
+          "ja": "シルバーホワイト",
+          "ko": "실버 화이트"
+        },
+        "亚麻灰": {
+          "zh-Hans": "亚麻灰",
+          "zh-Hant": "亞麻灰",
+          "en": "Ash Linen",
+          "ja": "亜麻グレー",
+          "ko": "애쉬 린넨"
+        },
+        "墨灰": {
+          "zh-Hans": "墨灰",
+          "zh-Hant": "墨灰",
+          "en": "Ink Gray",
+          "ja": "墨灰",
+          "ko": "잉크 그레이"
+        },
+        "蓝黑": {
+          "zh-Hans": "蓝黑",
+          "zh-Hant": "藍黑",
+          "en": "Blue Black",
+          "ja": "ブルーブラック",
+          "ko": "블루 블랙"
+        },
+        "黑茶": {
+          "zh-Hans": "黑茶",
+          "zh-Hant": "黑茶",
+          "en": "Black Tea",
+          "ja": "紅茶ブラウン",
+          "ko": "블랙 티"
+        },
+        "栗棕": {
+          "zh-Hans": "栗棕",
+          "zh-Hant": "栗棕",
+          "en": "Chestnut",
+          "ja": "栗色",
+          "ko": "체스트넛"
+        },
+        "奶茶": {
+          "zh-Hans": "奶茶",
+          "zh-Hant": "奶茶",
+          "en": "Milk Tea",
+          "ja": "ミルクティー",
+          "ko": "밀크티"
+        },
+        "奶油金": {
+          "zh-Hans": "奶油金",
+          "zh-Hant": "奶油金",
+          "en": "Cream Blonde",
+          "ja": "クリームブロンド",
+          "ko": "크림 블론드"
+        },
+        "蜜金": {
+          "zh-Hans": "蜜金",
+          "zh-Hant": "蜜金",
+          "en": "Honey Gold",
+          "ja": "ハニーゴールド",
+          "ko": "허니 골드"
+        },
+        "赤铜": {
+          "zh-Hans": "赤铜",
+          "zh-Hant": "赤銅",
+          "en": "Copper",
+          "ja": "赤銅",
+          "ko": "코퍼"
+        },
+        "莓红": {
+          "zh-Hans": "莓红",
+          "zh-Hant": "莓紅",
+          "en": "Berry Red",
+          "ja": "ベリーレッド",
+          "ko": "베리 레드"
+        },
+        "樱粉": {
+          "zh-Hans": "樱粉",
+          "zh-Hant": "櫻粉",
+          "en": "Petal Pink",
+          "ja": "桜ピンク",
+          "ko": "벚꽃 핑크"
+        },
+        "干玫瑰": {
+          "zh-Hans": "干玫瑰",
+          "zh-Hant": "乾玫瑰",
+          "en": "Dusty Rose",
+          "ja": "くすみローズ",
+          "ko": "말린 장미"
+        },
+        "藤紫": {
+          "zh-Hans": "藤紫",
+          "zh-Hant": "藤紫",
+          "en": "Wisteria",
+          "ja": "藤色",
+          "ko": "등나무 보라"
+        },
+        "暮紫": {
+          "zh-Hans": "暮紫",
+          "zh-Hant": "暮紫",
+          "en": "Twilight",
+          "ja": "夕暮れ紫",
+          "ko": "황혼 보라"
+        },
+        "冰蓝": {
+          "zh-Hans": "冰蓝",
+          "zh-Hant": "冰藍",
+          "en": "Ice Blue",
+          "ja": "アイスブルー",
+          "ko": "아이스 블루"
+        },
+        "海蓝": {
+          "zh-Hans": "海蓝",
+          "zh-Hant": "海藍",
+          "en": "Ocean Blue",
+          "ja": "オーシャンブルー",
+          "ko": "오션 블루"
+        },
+        "湖青": {
+          "zh-Hans": "湖青",
+          "zh-Hant": "湖青",
+          "en": "Lagoon",
+          "ja": "ラグーン",
+          "ko": "라군"
+        },
+        "薄荷": {
+          "zh-Hans": "薄荷",
+          "zh-Hant": "薄荷",
+          "en": "Mint",
+          "ja": "ミント",
+          "ko": "민트"
+        },
+        "鼠尾草": {
+          "zh-Hans": "鼠尾草",
+          "zh-Hant": "鼠尾草",
+          "en": "Sage",
+          "ja": "セージ",
+          "ko": "세이지"
+        },
+        "榛果": {
+          "zh-Hans": "榛果",
+          "zh-Hant": "榛果",
+          "en": "Hazel",
+          "ja": "ヘーゼル",
+          "ko": "헤이즐"
+        },
+        "琥珀": {
+          "zh-Hans": "琥珀",
+          "zh-Hant": "琥珀",
+          "en": "Amber",
+          "ja": "琥珀",
+          "ko": "호박색"
+        },
+        "黄晶": {
+          "zh-Hans": "黄晶",
+          "zh-Hant": "黃晶",
+          "en": "Citrine",
+          "ja": "シトリン",
+          "ko": "시트린"
+        },
+        "青柠": {
+          "zh-Hans": "青柠",
+          "zh-Hant": "青檸",
+          "en": "Lime",
+          "ja": "ライム",
+          "ko": "라임"
+        },
+        "翡翠": {
+          "zh-Hans": "翡翠",
+          "zh-Hant": "翡翠",
+          "en": "Jade",
+          "ja": "翡翠",
+          "ko": "비취"
+        },
+        "碧玺": {
+          "zh-Hans": "碧玺",
+          "zh-Hant": "碧璽",
+          "en": "Tourmaline",
+          "ja": "トルマリン",
+          "ko": "투르말린"
+        },
+        "天青": {
+          "zh-Hans": "天青",
+          "zh-Hant": "天青",
+          "en": "Sky Blue",
+          "ja": "空色",
+          "ko": "스카이 블루"
+        },
+        "蓝宝石": {
+          "zh-Hans": "蓝宝石",
+          "zh-Hant": "藍寶石",
+          "en": "Sapphire",
+          "ja": "サファイア",
+          "ko": "사파이어"
+        },
+        "鸢尾": {
+          "zh-Hans": "鸢尾",
+          "zh-Hant": "鳶尾",
+          "en": "Iris",
+          "ja": "アイリス",
+          "ko": "아이리스"
+        },
+        "紫晶": {
+          "zh-Hans": "紫晶",
+          "zh-Hant": "紫晶",
+          "en": "Amethyst",
+          "ja": "アメジスト",
+          "ko": "자수정"
+        },
+        "兰粉": {
+          "zh-Hans": "兰粉",
+          "zh-Hant": "蘭粉",
+          "en": "Orchid",
+          "ja": "オーキッド",
+          "ko": "오키드"
+        },
+        "粉晶": {
+          "zh-Hans": "粉晶",
+          "zh-Hant": "粉晶",
+          "en": "Rose Quartz",
+          "ja": "ローズクォーツ",
+          "ko": "로즈 쿼츠"
+        },
+        "红宝石": {
+          "zh-Hans": "红宝石",
+          "zh-Hant": "紅寶石",
+          "en": "Ruby",
+          "ja": "ルビー",
+          "ko": "루비"
+        },
+        "橘珊瑚": {
+          "zh-Hans": "橘珊瑚",
+          "zh-Hant": "橘珊瑚",
+          "en": "Tangerine",
+          "ja": "みかん",
+          "ko": "귤빛"
+        },
+        "月光石": {
+          "zh-Hans": "月光石",
+          "zh-Hant": "月光石",
+          "en": "Moonstone",
+          "ja": "月長石",
+          "ko": "문스톤"
+        },
+        "黑曜石": {
+          "zh-Hans": "黑曜石",
+          "zh-Hant": "黑曜石",
+          "en": "Obsidian",
+          "ja": "黒曜石",
+          "ko": "흑요석"
+        },
+        "蜜桃粉": {
+          "zh-Hans": "蜜桃粉",
+          "zh-Hant": "蜜桃粉",
+          "en": "Peach Pink",
+          "ja": "桃色",
+          "ko": "피치 핑크"
+        },
+        "杏橘": {
+          "zh-Hans": "杏橘",
+          "zh-Hant": "杏橘",
+          "en": "Apricot",
+          "ja": "アプリコット",
+          "ko": "애프리콧"
+        },
+        "西柚": {
+          "zh-Hans": "西柚",
+          "zh-Hant": "西柚",
+          "en": "Grapefruit",
+          "ja": "グレープフルーツ",
+          "ko": "자몽"
+        },
+        "蔷薇": {
+          "zh-Hans": "蔷薇",
+          "zh-Hant": "薔薇",
+          "en": "Wild Rose",
+          "ja": "野ばら",
+          "ko": "들장미"
+        },
+        "覆盆子": {
+          "zh-Hans": "覆盆子",
+          "zh-Hant": "覆盆子",
+          "en": "Raspberry",
+          "ja": "ラズベリー",
+          "ko": "라즈베리"
+        },
+        "陶土": {
+          "zh-Hans": "陶土",
+          "zh-Hant": "陶土",
+          "en": "Terracotta",
+          "ja": "テラコッタ",
+          "ko": "테라코타"
+        },
+        "象牙白": {
+          "zh-Hans": "象牙白",
+          "zh-Hant": "象牙白",
+          "en": "Ivory",
+          "ja": "アイボリー",
+          "ko": "아이보리"
+        },
+        "炭灰": {
+          "zh-Hans": "炭灰",
+          "zh-Hant": "炭灰",
+          "en": "Charcoal",
+          "ja": "チャコール",
+          "ko": "차콜"
+        },
+        "藏青": {
+          "zh-Hans": "藏青",
+          "zh-Hant": "藏青",
+          "en": "Navy",
+          "ja": "紺色",
+          "ko": "네이비"
+        },
+        "丹宁": {
+          "zh-Hans": "丹宁",
+          "zh-Hant": "丹寧",
+          "en": "Denim",
+          "ja": "デニム",
+          "ko": "데님"
+        },
+        "水蓝": {
+          "zh-Hans": "水蓝",
+          "zh-Hant": "水藍",
+          "en": "Aqua",
+          "ja": "水色",
+          "ko": "아쿠아"
+        },
+        "孔雀绿": {
+          "zh-Hans": "孔雀绿",
+          "zh-Hant": "孔雀綠",
+          "en": "Peacock",
+          "ja": "ピーコック",
+          "ko": "피콕 그린"
+        },
+        "青瓷": {
+          "zh-Hans": "青瓷",
+          "zh-Hant": "青瓷",
+          "en": "Celadon",
+          "ja": "青磁",
+          "ko": "청자색"
+        },
+        "嫩芽": {
+          "zh-Hans": "嫩芽",
+          "zh-Hant": "嫩芽",
+          "en": "Sprout",
+          "ja": "若芽",
+          "ko": "새싹"
+        },
+        "鹅黄": {
+          "zh-Hans": "鹅黄",
+          "zh-Hant": "鵝黃",
+          "en": "Buttercup",
+          "ja": "たまご色",
+          "ko": "버터 옐로"
+        },
+        "驼色": {
+          "zh-Hans": "驼色",
+          "zh-Hant": "駝色",
+          "en": "Camel",
+          "ja": "キャメル",
+          "ko": "캐멀"
+        },
+        "落日橙": {
+          "zh-Hans": "落日橙",
+          "zh-Hant": "落日橙",
+          "en": "Sunset",
+          "ja": "夕焼け",
+          "ko": "선셋 오렌지"
+        },
+        "酒红": {
+          "zh-Hans": "酒红",
+          "zh-Hant": "酒紅",
+          "en": "Wine",
+          "ja": "ワイン",
+          "ko": "와인"
+        },
+        "芭蕾粉": {
+          "zh-Hans": "芭蕾粉",
+          "zh-Hant": "芭蕾粉",
+          "en": "Ballet Pink",
+          "ja": "バレエピンク",
+          "ko": "발레 핑크"
+        },
+        "烟紫": {
+          "zh-Hans": "烟紫",
+          "zh-Hant": "煙紫",
+          "en": "Mauve",
+          "ja": "モーブ",
+          "ko": "모브"
+        },
+        "浅金": {
+          "zh-Hans": "浅金",
+          "zh-Hant": "淺金",
+          "en": "Pale Gold",
+          "ja": "淡金",
+          "ko": "페일 골드"
+        },
+        "冷银": {
+          "zh-Hans": "冷银",
+          "zh-Hant": "冷銀",
+          "en": "Cool Silver",
+          "ja": "銀色",
+          "ko": "쿨 실버"
+        },
+        "玫瑰金": {
+          "zh-Hans": "玫瑰金",
+          "zh-Hant": "玫瑰金",
+          "en": "Rose Gold",
+          "ja": "ピンクゴールド",
+          "ko": "로즈 골드"
+        },
+        "珍珠": {
+          "zh-Hans": "珍珠",
+          "zh-Hant": "珍珠",
+          "en": "Pearl",
+          "ja": "真珠",
+          "ko": "진주"
+        },
+        "暖灰": {
+          "zh-Hans": "暖灰",
+          "zh-Hant": "暖灰",
+          "en": "Warm Gray",
+          "ja": "ウォームグレー",
+          "ko": "웜 그레이"
+        },
+        "红茶": {
+          "zh-Hans": "红茶",
+          "zh-Hant": "紅茶",
+          "en": "Rooibos",
+          "ja": "ルイボス",
+          "ko": "루이보스"
+        },
+        "灰梅": {
+          "zh-Hans": "灰梅",
+          "zh-Hant": "灰梅",
+          "en": "Dusty Plum",
+          "ja": "くすみ梅",
+          "ko": "플럼 그레이"
+        },
+        "靛青": {
+          "zh-Hans": "靛青",
+          "zh-Hant": "靛青",
+          "en": "Indigo",
+          "ja": "藍色",
+          "ko": "인디고"
+        },
+        "柔雾": {
+          "zh-Hans": "柔雾",
+          "zh-Hant": "柔霧",
+          "en": "Soft Haze",
+          "ja": "薄霧",
+          "ko": "옅은 안개"
+        },
+        "晨曦": {
+          "zh-Hans": "晨曦",
+          "zh-Hant": "晨曦",
+          "en": "Dawn",
+          "ja": "朝焼け",
+          "ko": "아침노을"
+        },
+        "夕霞": {
+          "zh-Hans": "夕霞",
+          "zh-Hant": "夕霞",
+          "en": "Dusk",
+          "ja": "夕霞",
+          "ko": "저녁놀"
+        },
+        "月夜": {
+          "zh-Hans": "月夜",
+          "zh-Hant": "月夜",
+          "en": "Moonlight",
+          "ja": "月夜",
+          "ko": "달밤"
+        },
+        "林荫": {
+          "zh-Hans": "林荫",
+          "zh-Hant": "林蔭",
+          "en": "Canopy",
+          "ja": "木陰",
+          "ko": "나무 그늘"
+        },
+        "梦境": {
+          "zh-Hans": "梦境",
+          "zh-Hant": "夢境",
+          "en": "Daydream",
+          "ja": "白昼夢",
+          "ko": "백일몽"
+        }
+      },
       "swatches": {
-        "#5E5758": {
-          "zh-Hans": "线稿专用 · 万能暖灰线稿（推荐主用）",
-          "zh-Hant": "線稿專用 · 萬能暖灰線稿（推薦主用）",
-          "en": "Line Art · Universal Warm Gray Line (Primary)",
-          "ja": "線画専用 · 万能ウォームグレー線画（主線推奨）",
-          "ko": "선화 전용 · 만능 웜그레이 선화 (메인 추천)"
-        },
-        "#8A6D68": {
-          "zh-Hans": "线稿专用 · 皮肤/五官局部线稿（更柔和）",
-          "zh-Hant": "線稿專用 · 皮膚/五官局部線稿（更柔和）",
-          "en": "Line Art · Soft Skin & Facial Line",
-          "ja": "線画専用 · 肌・目鼻パーツ用ソフト線画",
-          "ko": "선화 전용 · 피부/이목구비 소프트 선화"
-        },
-        "#413D42": {
-          "zh-Hans": "线稿专用 · 深色衣服/眼睫毛压重线稿",
-          "zh-Hant": "線稿專用 · 深色衣服/眼睫毛壓重線稿",
-          "en": "Line Art · Deep Accent Line (Dark Outfit / Lashes)",
-          "ja": "線画専用 · 濃色服・まつ毛アクセント線画",
-          "ko": "선화 전용 · 어두운 의상/속눈썹 강조 선화"
-        },
         "#FDF2EB": {
-          "zh-Hans": "皮肤与腮红 · 皮肤底色（白皙偏暖）",
-          "zh-Hant": "皮膚與腮紅 · 皮膚底色（白皙偏暖）",
-          "en": "Skin & Blush · Fair Warm Skin Base",
-          "ja": "肌とチーク · 肌ベース（色白ウォーム）",
-          "ko": "피부 & 블러셔 · 피부 베이스 (화사한 웜톤)"
+          "zh-Hans": "受光面底色",
+          "zh-Hant": "受光面底色",
+          "en": "Lit skin base",
+          "ja": "明るい肌の下地",
+          "ko": "밝은 피부 바탕"
         },
         "#EAC7BC": {
-          "zh-Hans": "皮肤与腮红 · 皮肤一分阴影（浅蜜桃灰）",
-          "zh-Hant": "皮膚與腮紅 · 皮膚一分陰影（淺蜜桃灰）",
-          "en": "Skin & Blush · 1st Skin Shadow (Soft Peach Gray)",
-          "ja": "肌とチーク · 肌1影（ライトピーチグレー）",
-          "ko": "피부 & 블러셔 · 피부 1차 그림자 (피치 그레이)"
+          "zh-Hans": "浅蜜桃过渡",
+          "zh-Hant": "淺蜜桃過渡",
+          "en": "Peach transition",
+          "ja": "淡いピーチの境目",
+          "ko": "연한 복숭앗빛 경계"
         },
         "#D9A59B": {
-          "zh-Hans": "皮肤与腮红 · 皮肤闭塞/脖子重影",
-          "zh-Hant": "皮膚與腮紅 · 皮膚閉塞/脖子重影",
-          "en": "Skin & Blush · Skin Occlusion / Neck Deep Shadow",
-          "ja": "肌とチーク · 肌2影・首元オクルージョン",
-          "ko": "피부 & 블러셔 · 피부 폐색/목 깊은 그림자"
+          "zh-Hans": "下颌与颈部",
+          "zh-Hant": "下頜與頸部",
+          "en": "Under jaw and neck",
+          "ja": "顎下・首元",
+          "ko": "턱 밑과 목"
         },
-        "#F7B2B0": {
-          "zh-Hans": "皮肤与腮红 · 软喷枪腮红（脸颊/耳尖/指节）",
-          "zh-Hant": "皮膚與腮紅 · 軟噴槍腮紅（臉頰/耳尖/指節）",
-          "en": "Skin & Blush · Soft Airbrush Blush (Cheeks / Ears / Knuckles)",
-          "ja": "肌とチーク · ソフトエアブラシチーク（頬・耳先・指先）",
-          "ko": "피부 & 블러셔 · 소프트 에어브러시 블러셔 (볼/귀끝/관절)"
+        "#FFF6F6": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
         },
-        "#E58A8E": {
-          "zh-Hans": "皮肤与腮红 · 腮红斜线/嘴唇内侧点缀",
-          "zh-Hant": "皮膚與腮紅 · 腮紅斜線/嘴唇內側點綴",
-          "en": "Skin & Blush · Blush Hatching / Inner Lip Accent",
-          "ja": "肌とチーク · チーク斜線・唇内側アクセント",
-          "ko": "피부 & 블러셔 · 블러셔 사선/입술 안쪽 포인트"
+        "#F5D7DF": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
         },
-        "#C7E4FA": {
-          "zh-Hans": "冰蓝/水蓝发色 · 底色",
-          "zh-Hant": "冰藍/水藍髮色 · 底色",
-          "en": "Ice Blue Hair · Base",
-          "ja": "アイスブルー髪 · ベース",
-          "ko": "아이스 블루 헤어 · 베이스"
+        "#D3A6B9": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
         },
-        "#9ABCE0": {
-          "zh-Hans": "冰蓝/水蓝发色 · 阴影",
-          "zh-Hant": "冰藍/水藍髮色 · 陰影",
-          "en": "Ice Blue Hair · Shadow",
-          "ja": "アイスブルー髪 · 影色",
-          "ko": "아이스 블루 헤어 · 그림자"
+        "#FFEFDD": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
         },
-        "#EBF5FF": {
-          "zh-Hans": "冰蓝/水蓝发色 · 发梢透色/反光",
-          "zh-Hant": "冰藍/水藍髮色 · 髮梢透色/反光",
-          "en": "Ice Blue Hair · Translucent Tip / Highlight",
-          "ja": "アイスブルー髪 · 毛先透け色・ハイライト",
-          "ko": "아이스 블루 헤어 · 머리끝 투과/반사광"
+        "#F6D5B3": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#DC9D87": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
+        },
+        "#FFE2D0": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
+        },
+        "#F1BCA5": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#C77E78": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
+        },
+        "#F3E6C7": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
+        },
+        "#DDBF99": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#B4816F": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
+        },
+        "#FFDFB6": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
+        },
+        "#E7B07D": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#B97560": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
+        },
+        "#EEC4AC": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
+        },
+        "#C99380": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#925A5E": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
+        },
+        "#E4B58E": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
+        },
+        "#BD815C": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#885047": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
+        },
+        "#C78B6F": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
+        },
+        "#985E4E": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#633C40": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
+        },
+        "#A97563": {
+          "zh-Hans": "额头与鼻梁",
+          "zh-Hant": "額頭與鼻樑",
+          "en": "Forehead and nose bridge",
+          "ja": "額・鼻筋",
+          "ko": "이마와 콧대"
+        },
+        "#72473F": {
+          "zh-Hans": "面颊底色",
+          "zh-Hant": "面頰底色",
+          "en": "Cheek base",
+          "ja": "頬のベース",
+          "ko": "볼 바탕"
+        },
+        "#442C35": {
+          "zh-Hans": "颈侧与发际线",
+          "zh-Hant": "頸側與髮際線",
+          "en": "Neck and hairline",
+          "ja": "首筋・生え際",
+          "ko": "목 옆과 헤어라인"
         },
         "#F2F4F8": {
-          "zh-Hans": "银白/浅灰发色 · 底色",
-          "zh-Hant": "銀白/淺灰髮色 · 底色",
-          "en": "Silver White Hair · Base",
-          "ja": "シルバーホワイト髪 · ベース",
-          "ko": "실버 화이트 헤어 · 베이스"
+          "zh-Hans": "银白受光面",
+          "zh-Hant": "銀白受光面",
+          "en": "Silver sheen",
+          "ja": "銀白の光沢",
+          "ko": "은빛 광택"
         },
         "#CCD3E0": {
-          "zh-Hans": "银白/浅灰发色 · 阴影",
-          "zh-Hant": "銀白/淺灰髮色 · 陰影",
-          "en": "Silver White Hair · Shadow",
-          "ja": "シルバーホワイト髪 · 影色",
-          "ko": "실버 화이트 헤어 · 그림자"
+          "zh-Hans": "浅灰过渡",
+          "zh-Hant": "淺灰過渡",
+          "en": "Cool gray transition",
+          "ja": "ライトグレーの境目",
+          "ko": "연회색 경계"
         },
         "#A7B2C6": {
-          "zh-Hans": "银白/浅灰发色 · 深部暗面",
-          "zh-Hant": "銀白/淺灰髮色 · 深部暗面",
-          "en": "Silver White Hair · Deep Core Shadow",
-          "ja": "シルバーホワイト髪 · 深部暗面",
-          "ko": "실버 화이트 헤어 · 깊은 암부"
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
         },
-        "#FAF0D7": {
-          "zh-Hans": "奶油金发色 · 底色",
-          "zh-Hant": "奶油金髮色 · 底色",
-          "en": "Cream Blonde Hair · Base",
-          "ja": "クリームブロンド髪 · ベース",
-          "ko": "크림 블론드 헤어 · 베이스"
+        "#DBD6CF": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
         },
-        "#DFC6A2": {
-          "zh-Hans": "奶油金发色 · 阴影",
-          "zh-Hant": "奶油金髮色 · 陰影",
-          "en": "Cream Blonde Hair · Shadow",
-          "ja": "クリームブロンド髪 · 影色",
-          "ko": "크림 블론드 헤어 · 그림자"
+        "#B1ADAC": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#787886": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#999DAB": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#60616F": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#35394D": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#7E8DA8": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#404968": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#262A42": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#977C78": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#63494A": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#382D3A": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#CAA28A": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#906457": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#583E48": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#F3D8BE": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#C8A48E": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#977278": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
         },
         "#FFF9EB": {
-          "zh-Hans": "奶油金发色 · 发梢透色",
-          "zh-Hant": "奶油金髮色 · 髮梢透色",
-          "en": "Cream Blonde Hair · Translucent Tip",
-          "ja": "クリームブロンド髪 · 毛先透け色",
-          "ko": "크림 블론드 헤어 · 머리끝 투과색"
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
         },
-        "#5D5F66": {
-          "zh-Hans": "服装与配饰 · “黑色”衣服替代色（中深灰）",
-          "zh-Hant": "服裝與配飾 · 「黑色」衣服替代色（中深灰）",
-          "en": "Outfit & Accents · De-blackened Dark Outfit Base (Charcoal Gray)",
-          "ja": "衣装と装飾 · 「黒服」代替ベース（チャコールグレー）",
-          "ko": "의상 & 액세서리 · '블랙' 의상 대체색 (미디엄 다크 그레이)"
+        "#FAF0D7": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
         },
-        "#46474F": {
-          "zh-Hans": "服装与配饰 · “黑色”衣服阴影",
-          "zh-Hant": "服裝與配飾 · 「黑色」衣服陰影",
-          "en": "Outfit & Accents · Dark Outfit Shadow",
-          "ja": "衣装と装飾 · 「黒服」シャドウ",
-          "ko": "의상 & 액세서리 · '블랙' 의상 그림자"
+        "#DFC6A2": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#FFEDBA": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#EABD79": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#B37B5F": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#FFD1AF": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#DF9371": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#A05653": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#E89E9F": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#B95B68": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#743D55": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#FFE1E3": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#F4B9C1": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#CA849A": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#F6D6E5": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#D4A2BD": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#A56B95": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#F0E7FD": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#CFC1EE": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#958DC6": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#C5B8ED": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#8876BE": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#504B89": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#EBF5FF": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#C7E4FA": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#9ABCE0": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#AACFF4": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#6C98D1": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#475D97": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#ADF0EE": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#68BDC0": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#408399": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#E0FBEC": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#A8E2CF": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#6AB2B1": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#E6EAC3": {
+          "zh-Hans": "发梢与反光",
+          "zh-Hant": "髮梢與反光",
+          "en": "Tips and sheen",
+          "ja": "毛先・ツヤ",
+          "ko": "머리끝과 윤기"
+        },
+        "#B6C694": {
+          "zh-Hans": "发束底色",
+          "zh-Hant": "髮束底色",
+          "en": "Strand base",
+          "ja": "毛束のベース",
+          "ko": "머리카락 바탕"
+        },
+        "#798F7C": {
+          "zh-Hans": "发根与内层",
+          "zh-Hant": "髮根與內層",
+          "en": "Roots and inner layers",
+          "ja": "根元・内側",
+          "ko": "뿌리와 안쪽"
+        },
+        "#D8AF90": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#875955": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#432F3C": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#FFE399": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#D89246": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#814035": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#FFF5B5": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#E2BE58": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#866637": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#E2F6A9": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#99BB54": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#486748": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#AEF1C2": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#4BA47D": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#28575B": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#BCF8ED": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#50C7C0": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#29667C": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#C4F2FF": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#62B6EA": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#365DA3": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#B2CEFF": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#5975D1": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#30346F": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#CCC9F8": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#7976C1": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#413C80": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#E4C2FC": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#A276D6": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#552D80": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#FFD0EF": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#CC6CBA": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#723870": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#FFC9D9": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#F085A6": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#953E69": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#FFADA5": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#D54D68": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#771D43": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#FFD5AC": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#ED8B5C": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#953F38": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#E4F3FA": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#A0B9CA": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#516585": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#A7A1BE": {
+          "zh-Hans": "虹膜下缘反光",
+          "zh-Hant": "虹膜下緣反光",
+          "en": "Lower iris reflection",
+          "ja": "瞳の下の反射光",
+          "ko": "홍채 아래 반사광"
+        },
+        "#575773": {
+          "zh-Hans": "虹膜底色",
+          "zh-Hant": "虹膜底色",
+          "en": "Iris base",
+          "ja": "虹彩のベース",
+          "ko": "홍채 바탕"
+        },
+        "#28233A": {
+          "zh-Hans": "瞳孔与上缘",
+          "zh-Hant": "瞳孔與上緣",
+          "en": "Pupil and upper rim",
+          "ja": "瞳孔・上の縁",
+          "ko": "동공과 위 테두리"
+        },
+        "#FFDBD8": {
+          "zh-Hans": "晕染边缘",
+          "zh-Hant": "暈染邊緣",
+          "en": "Soft edges",
+          "ja": "ぼかしの縁",
+          "ko": "번지는 가장자리"
+        },
+        "#F7B2B0": {
+          "zh-Hans": "脸颊、耳尖与指节",
+          "zh-Hant": "臉頰、耳尖與指節",
+          "en": "Cheeks, ears and knuckles",
+          "ja": "頬・耳先・指の関節",
+          "ko": "볼, 귓바퀴와 손가락 마디"
+        },
+        "#E58A8E": {
+          "zh-Hans": "唇内侧与斜线",
+          "zh-Hant": "唇內側與斜線",
+          "en": "Inner lip and hatching",
+          "ja": "唇の内側・斜線",
+          "ko": "입술 안쪽과 빗금"
+        },
+        "#FFE1CA": {
+          "zh-Hans": "晕染边缘",
+          "zh-Hant": "暈染邊緣",
+          "en": "Soft edges",
+          "ja": "ぼかしの縁",
+          "ko": "번지는 가장자리"
+        },
+        "#F9AB86": {
+          "zh-Hans": "腮红与唇面",
+          "zh-Hant": "腮紅與唇面",
+          "en": "Blush and lip base",
+          "ja": "頬紅・唇のベース",
+          "ko": "볼과 입술 바탕"
+        },
+        "#D46E5B": {
+          "zh-Hans": "唇内侧与斜线",
+          "zh-Hant": "唇內側與斜線",
+          "en": "Inner lip and hatching",
+          "ja": "唇の内側・斜線",
+          "ko": "입술 안쪽과 빗금"
+        },
+        "#FFC4C0": {
+          "zh-Hans": "晕染边缘",
+          "zh-Hant": "暈染邊緣",
+          "en": "Soft edges",
+          "ja": "ぼかしの縁",
+          "ko": "번지는 가장자리"
+        },
+        "#F7857E": {
+          "zh-Hans": "腮红与唇面",
+          "zh-Hant": "腮紅與唇面",
+          "en": "Blush and lip base",
+          "ja": "頬紅・唇のベース",
+          "ko": "볼과 입술 바탕"
+        },
+        "#CC4858": {
+          "zh-Hans": "唇内侧与斜线",
+          "zh-Hant": "唇內側與斜線",
+          "en": "Inner lip and hatching",
+          "ja": "唇の内側・斜線",
+          "ko": "입술 안쪽과 빗금"
+        },
+        "#FBD0E5": {
+          "zh-Hans": "晕染边缘",
+          "zh-Hant": "暈染邊緣",
+          "en": "Soft edges",
+          "ja": "ぼかしの縁",
+          "ko": "번지는 가장자리"
+        },
+        "#EB91AE": {
+          "zh-Hans": "腮红与唇面",
+          "zh-Hant": "腮紅與唇面",
+          "en": "Blush and lip base",
+          "ja": "頬紅・唇のベース",
+          "ko": "볼과 입술 바탕"
+        },
+        "#BE547F": {
+          "zh-Hans": "唇内侧与斜线",
+          "zh-Hant": "唇內側與斜線",
+          "en": "Inner lip and hatching",
+          "ja": "唇の内側・斜線",
+          "ko": "입술 안쪽과 빗금"
+        },
+        "#F5C5CE": {
+          "zh-Hans": "晕染边缘",
+          "zh-Hant": "暈染邊緣",
+          "en": "Soft edges",
+          "ja": "ぼかしの縁",
+          "ko": "번지는 가장자리"
+        },
+        "#CC7C92": {
+          "zh-Hans": "腮红与唇面",
+          "zh-Hant": "腮紅與唇面",
+          "en": "Blush and lip base",
+          "ja": "頬紅・唇のベース",
+          "ko": "볼과 입술 바탕"
+        },
+        "#9F3D67": {
+          "zh-Hans": "唇内侧与斜线",
+          "zh-Hant": "唇內側與斜線",
+          "en": "Inner lip and hatching",
+          "ja": "唇の内側・斜線",
+          "ko": "입술 안쪽과 빗금"
+        },
+        "#E7AB9C": {
+          "zh-Hans": "晕染边缘",
+          "zh-Hant": "暈染邊緣",
+          "en": "Soft edges",
+          "ja": "ぼかしの縁",
+          "ko": "번지는 가장자리"
+        },
+        "#C16B5D": {
+          "zh-Hans": "腮红与唇面",
+          "zh-Hant": "腮紅與唇面",
+          "en": "Blush and lip base",
+          "ja": "頬紅・唇のベース",
+          "ko": "볼과 입술 바탕"
+        },
+        "#863F47": {
+          "zh-Hans": "唇内侧与斜线",
+          "zh-Hant": "唇內側與斜線",
+          "en": "Inner lip and hatching",
+          "ja": "唇の内側・斜線",
+          "ko": "입술 안쪽과 빗금"
+        },
+        "#FFFDF7": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
         },
         "#F7F5F2": {
-          "zh-Hans": "服装与配饰 · 白色衬衫底色（偏暖米白）",
-          "zh-Hant": "服裝與配飾 · 白色襯衫底色（偏暖米白）",
-          "en": "Outfit & Accents · White Shirt Base (Warm Off-White)",
-          "ja": "衣装と装飾 · 白シャツベース（ウォームオフホワイト）",
-          "ko": "의상 & 액세서리 · 화이트 셔츠 베이스 (웜 아이보리)"
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
         },
         "#D5D8E0": {
-          "zh-Hans": "服装与配饰 · 白色衬衫阴影（冷灰）",
-          "zh-Hant": "服裝與配飾 · 白色襯衫陰影（冷灰）",
-          "en": "Outfit & Accents · White Shirt Shadow (Cool Gray)",
-          "ja": "衣装と装飾 · 白シャツ影（クールグレー）",
-          "ko": "의상 & 액세서리 · 화이트 셔츠 그림자 (쿨 그레이)"
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#9495A0": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#5D5F66": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#46474F": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#8B97BE": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#4B5883": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#303651": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#B6DBF5": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#779DC4": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#4E6894": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#DCF3FD": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#A5DDEB": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#6CA5C1": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#A1CCCA": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#447E7B": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#2A515C": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#D0EBC7": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#97C9A8": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#60958F": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#F2F1C1": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#C5CE80": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#8C985F": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#FFF7CD": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#FBE38D": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#DBA159": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#F8E4CD": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#D9B894": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#A07B6A": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#FFCFAC": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#F79D70": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#C56654": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#E78B96": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#B64860": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#7C304B": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#FFE4ED": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
+        },
+        "#F3BFD4": {
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#CC87A7": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#DCD0EB": {
+          "zh-Hans": "衣褶凸面",
+          "zh-Hant": "衣褶凸面",
+          "en": "Raised folds",
+          "ja": "ひだの山",
+          "ko": "주름의 볼록한 부분"
         },
         "#9887AD": {
-          "zh-Hans": "服装与配饰 · 点缀色（灰紫）",
-          "zh-Hant": "服裝與配飾 · 點綴色（灰紫）",
-          "en": "Outfit & Accents · Dusty Violet Accent",
-          "ja": "衣装と装飾 · アクセントカラー（グレイッシュパープル）",
-          "ko": "의상 & 액세서리 · 포인트 컬러 (뮤트 바이올렛)"
+          "zh-Hans": "布料底色",
+          "zh-Hant": "布料底色",
+          "en": "Fabric base",
+          "ja": "布地のベース",
+          "ko": "원단 바탕"
+        },
+        "#6B577E": {
+          "zh-Hans": "折痕与接缝",
+          "zh-Hant": "摺痕與接縫",
+          "en": "Creases and seams",
+          "ja": "折り目・縫い目",
+          "ko": "주름과 솔기"
+        },
+        "#FFF5C6": {
+          "zh-Hans": "镜面反光",
+          "zh-Hant": "鏡面反光",
+          "en": "Specular highlight",
+          "ja": "鏡面反射",
+          "ko": "정반사광"
         },
         "#D6BE8A": {
-          "zh-Hans": "服装与配饰 · 金属/配饰（哑光浅金）",
-          "zh-Hant": "服裝與配飾 · 金屬/配飾（啞光淺金）",
-          "en": "Outfit & Accents · Matte Light Gold Trim",
-          "ja": "衣装と装飾 · 金属・アクセサリー（マットライトゴールド）",
-          "ko": "의상 & 액세서리 · 금속/장식 (매트 라이트 골드)"
+          "zh-Hans": "材质底色",
+          "zh-Hant": "材質底色",
+          "en": "Material base",
+          "ja": "素材のベース",
+          "ko": "소재 바탕"
         },
-        "#D8D2DF": {
-          "zh-Hans": "氛围与统一层 · 万能正片叠底阴影色（透明度 35%–50%）",
-          "zh-Hant": "氛圍與統一層 · 萬能色彩增值陰影色（透明度 35%–50%）",
-          "en": "Atmosphere · Universal Multiply Shadow (35%–50% Opacity)",
-          "ja": "空気感・統合レイヤー · 万能乗算シャドウ（不透明度 35%–50%）",
-          "ko": "분위기 & 통합 레이어 · 만능 곱하기(Multiply) 그림자 (불투명도 35%–50%)"
+        "#916749": {
+          "zh-Hans": "背光与镶边",
+          "zh-Hant": "背光與鑲邊",
+          "en": "Shaded rim",
+          "ja": "陰の縁",
+          "ko": "그늘진 테두리"
+        },
+        "#F5F9FE": {
+          "zh-Hans": "镜面反光",
+          "zh-Hant": "鏡面反光",
+          "en": "Specular highlight",
+          "ja": "鏡面反射",
+          "ko": "정반사광"
+        },
+        "#B8C5D7": {
+          "zh-Hans": "材质底色",
+          "zh-Hant": "材質底色",
+          "en": "Material base",
+          "ja": "素材のベース",
+          "ko": "소재 바탕"
+        },
+        "#68748E": {
+          "zh-Hans": "背光与镶边",
+          "zh-Hant": "背光與鑲邊",
+          "en": "Shaded rim",
+          "ja": "陰の縁",
+          "ko": "그늘진 테두리"
+        },
+        "#FFF1DB": {
+          "zh-Hans": "镜面反光",
+          "zh-Hant": "鏡面反光",
+          "en": "Specular highlight",
+          "ja": "鏡面反射",
+          "ko": "정반사광"
+        },
+        "#E7AA96": {
+          "zh-Hans": "材质底色",
+          "zh-Hant": "材質底色",
+          "en": "Material base",
+          "ja": "素材のベース",
+          "ko": "소재 바탕"
+        },
+        "#9F605B": {
+          "zh-Hans": "背光与镶边",
+          "zh-Hant": "背光與鑲邊",
+          "en": "Shaded rim",
+          "ja": "陰の縁",
+          "ko": "그늘진 테두리"
+        },
+        "#FFFDFB": {
+          "zh-Hans": "镜面反光",
+          "zh-Hant": "鏡面反光",
+          "en": "Specular highlight",
+          "ja": "鏡面反射",
+          "ko": "정반사광"
+        },
+        "#EADDE4": {
+          "zh-Hans": "材质底色",
+          "zh-Hant": "材質底色",
+          "en": "Material base",
+          "ja": "素材のベース",
+          "ko": "소재 바탕"
+        },
+        "#B1A1C4": {
+          "zh-Hans": "背光与镶边",
+          "zh-Hant": "背光與鑲邊",
+          "en": "Shaded rim",
+          "ja": "陰の縁",
+          "ko": "그늘진 테두리"
+        },
+        "#8A6D68": {
+          "zh-Hans": "五官细线",
+          "zh-Hant": "五官細線",
+          "en": "Facial details",
+          "ja": "顔の細部",
+          "ko": "이목구비 묘사"
+        },
+        "#5E5758": {
+          "zh-Hans": "主轮廓",
+          "zh-Hant": "主輪廓",
+          "en": "Main contour",
+          "ja": "主線",
+          "ko": "주 윤곽선"
+        },
+        "#413D42": {
+          "zh-Hans": "眼睫与暗边",
+          "zh-Hant": "眼睫與暗邊",
+          "en": "Lashes and dark edges",
+          "ja": "まつ毛・濃い輪郭",
+          "ko": "속눈썹과 어두운 윤곽"
+        },
+        "#B67570": {
+          "zh-Hans": "细节线",
+          "zh-Hant": "細節線",
+          "en": "Fine details",
+          "ja": "細部の線",
+          "ko": "섬세한 선"
+        },
+        "#854A50": {
+          "zh-Hans": "主轮廓",
+          "zh-Hant": "主輪廓",
+          "en": "Main contour",
+          "ja": "主線",
+          "ko": "주 윤곽선"
+        },
+        "#532F40": {
+          "zh-Hans": "加重边缘",
+          "zh-Hant": "加重邊緣",
+          "en": "Edge accents",
+          "ja": "輪郭の強調",
+          "ko": "강조선"
+        },
+        "#8E7898": {
+          "zh-Hans": "细节线",
+          "zh-Hant": "細節線",
+          "en": "Fine details",
+          "ja": "細部の線",
+          "ko": "섬세한 선"
+        },
+        "#624D6D": {
+          "zh-Hans": "主轮廓",
+          "zh-Hant": "主輪廓",
+          "en": "Main contour",
+          "ja": "主線",
+          "ko": "주 윤곽선"
+        },
+        "#3D2B49": {
+          "zh-Hans": "加重边缘",
+          "zh-Hant": "加重邊緣",
+          "en": "Edge accents",
+          "ja": "輪郭の強調",
+          "ko": "강조선"
+        },
+        "#667D97": {
+          "zh-Hans": "细节线",
+          "zh-Hant": "細節線",
+          "en": "Fine details",
+          "ja": "細部の線",
+          "ko": "섬세한 선"
+        },
+        "#435472": {
+          "zh-Hans": "主轮廓",
+          "zh-Hant": "主輪廓",
+          "en": "Main contour",
+          "ja": "主線",
+          "ko": "주 윤곽선"
+        },
+        "#2A304B": {
+          "zh-Hans": "加重边缘",
+          "zh-Hant": "加重邊緣",
+          "en": "Edge accents",
+          "ja": "輪郭の強調",
+          "ko": "강조선"
         },
         "#FAF8F5": {
-          "zh-Hans": "氛围与统一层 · 背景柔光/纸张底色",
-          "zh-Hant": "氛圍與統一層 · 背景柔光/紙張底色",
-          "en": "Atmosphere · Soft Ambient Glow / Warm Paper Base",
-          "ja": "空気感・統合レイヤー · 背景ソフトグロウ・紙地ベース",
-          "ko": "분위기 & 통합 레이어 · 배경 소프트 글로우 / 종이 바탕색"
+          "zh-Hans": "纸张底色",
+          "zh-Hant": "紙張底色",
+          "en": "Paper base",
+          "ja": "紙の地色",
+          "ko": "종이 바탕"
+        },
+        "#D8D2DF": {
+          "zh-Hans": "正片叠底 35%–50%",
+          "zh-Hant": "色彩增值 35%–50%",
+          "en": "Multiply 35–50%",
+          "ja": "乗算 35–50%",
+          "ko": "곱하기 35–50%"
+        },
+        "#A69BB7": {
+          "zh-Hans": "投影色",
+          "zh-Hant": "投影色",
+          "en": "Cast shadow",
+          "ja": "落ち影",
+          "ko": "드리운 그림자"
+        },
+        "#FFF8E3": {
+          "zh-Hans": "背景柔光",
+          "zh-Hant": "背景柔光",
+          "en": "Background glow",
+          "ja": "背景の光",
+          "ko": "배경의 빛"
+        },
+        "#F4D9BC": {
+          "zh-Hans": "环境色",
+          "zh-Hant": "環境色",
+          "en": "Ambient tint",
+          "ja": "環境色",
+          "ko": "주변색"
+        },
+        "#CF9E93": {
+          "zh-Hans": "投影色",
+          "zh-Hant": "投影色",
+          "en": "Cast shadow",
+          "ja": "落ち影",
+          "ko": "드리운 그림자"
+        },
+        "#FFF0E4": {
+          "zh-Hans": "背景柔光",
+          "zh-Hant": "背景柔光",
+          "en": "Background glow",
+          "ja": "背景の光",
+          "ko": "배경의 빛"
+        },
+        "#F3C5CB": {
+          "zh-Hans": "环境色",
+          "zh-Hant": "環境色",
+          "en": "Ambient tint",
+          "ja": "環境色",
+          "ko": "주변색"
+        },
+        "#D38CAF": {
+          "zh-Hans": "投影色",
+          "zh-Hant": "投影色",
+          "en": "Cast shadow",
+          "ja": "落ち影",
+          "ko": "드리운 그림자"
+        },
+        "#EBF3FE": {
+          "zh-Hans": "背景柔光",
+          "zh-Hant": "背景柔光",
+          "en": "Background glow",
+          "ja": "背景の光",
+          "ko": "배경의 빛"
+        },
+        "#C3D1E7": {
+          "zh-Hans": "环境色",
+          "zh-Hant": "環境色",
+          "en": "Ambient tint",
+          "ja": "環境色",
+          "ko": "주변색"
+        },
+        "#8593B7": {
+          "zh-Hans": "投影色",
+          "zh-Hant": "投影色",
+          "en": "Cast shadow",
+          "ja": "落ち影",
+          "ko": "드리운 그림자"
+        },
+        "#ECFAF1": {
+          "zh-Hans": "背景柔光",
+          "zh-Hant": "背景柔光",
+          "en": "Background glow",
+          "ja": "背景の光",
+          "ko": "배경의 빛"
+        },
+        "#C6E0D3": {
+          "zh-Hans": "环境色",
+          "zh-Hant": "環境色",
+          "en": "Ambient tint",
+          "ja": "環境色",
+          "ko": "주변색"
+        },
+        "#86ABA7": {
+          "zh-Hans": "投影色",
+          "zh-Hant": "投影色",
+          "en": "Cast shadow",
+          "ja": "落ち影",
+          "ko": "드리운 그림자"
+        },
+        "#F9F2FF": {
+          "zh-Hans": "背景柔光",
+          "zh-Hant": "背景柔光",
+          "en": "Background glow",
+          "ja": "背景の光",
+          "ko": "배경의 빛"
+        },
+        "#E2C9F3": {
+          "zh-Hans": "环境色",
+          "zh-Hant": "環境色",
+          "en": "Ambient tint",
+          "ja": "環境色",
+          "ko": "주변색"
+        },
+        "#AC94D3": {
+          "zh-Hans": "投影色",
+          "zh-Hant": "投影色",
+          "en": "Cast shadow",
+          "ja": "落ち影",
+          "ko": "드리운 그림자"
         }
       }
     }

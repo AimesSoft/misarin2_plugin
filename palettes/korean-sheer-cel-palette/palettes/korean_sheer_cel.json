@@ -2,129 +2,1684 @@
   "name": "韩系清透风（轻赛璐璐）通用色板",
   "colors": [
     {
-      "hex": "#5E5758",
-      "group": "线稿专用",
-      "name": "万能暖灰线稿（推荐主用）"
-    },
-    {
-      "hex": "#8A6D68",
-      "group": "线稿专用",
-      "name": "皮肤/五官局部线稿（更柔和）"
-    },
-    {
-      "hex": "#413D42",
-      "group": "线稿专用",
-      "name": "深色衣服/眼睫毛压重线稿"
-    },
-    {
       "hex": "#FDF2EB",
-      "group": "皮肤与腮红",
-      "name": "皮肤底色（白皙偏暖）"
+      "category": "肤色",
+      "group": "暖瓷",
+      "tone": "light",
+      "name": "受光面底色"
     },
     {
       "hex": "#EAC7BC",
-      "group": "皮肤与腮红",
-      "name": "皮肤一分阴影（浅蜜桃灰）"
+      "category": "肤色",
+      "group": "暖瓷",
+      "tone": "midtone",
+      "name": "浅蜜桃过渡"
     },
     {
       "hex": "#D9A59B",
-      "group": "皮肤与腮红",
-      "name": "皮肤闭塞/脖子重影"
+      "category": "肤色",
+      "group": "暖瓷",
+      "tone": "shadow",
+      "name": "下颌与颈部"
     },
     {
-      "hex": "#F7B2B0",
-      "group": "皮肤与腮红",
-      "name": "软喷枪腮红（脸颊/耳尖/指节）"
+      "hex": "#FFF6F6",
+      "category": "肤色",
+      "group": "冷樱",
+      "tone": "light",
+      "name": "额头与鼻梁"
     },
     {
-      "hex": "#E58A8E",
-      "group": "皮肤与腮红",
-      "name": "腮红斜线/嘴唇内侧点缀"
+      "hex": "#F5D7DF",
+      "category": "肤色",
+      "group": "冷樱",
+      "tone": "midtone",
+      "name": "面颊底色"
     },
     {
-      "hex": "#C7E4FA",
-      "group": "冰蓝/水蓝发色",
-      "name": "底色"
+      "hex": "#D3A6B9",
+      "category": "肤色",
+      "group": "冷樱",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
     },
     {
-      "hex": "#9ABCE0",
-      "group": "冰蓝/水蓝发色",
-      "name": "阴影"
+      "hex": "#FFEFDD",
+      "category": "肤色",
+      "group": "杏仁",
+      "tone": "light",
+      "name": "额头与鼻梁"
     },
     {
-      "hex": "#EBF5FF",
-      "group": "冰蓝/水蓝发色",
-      "name": "发梢透色/反光"
+      "hex": "#F6D5B3",
+      "category": "肤色",
+      "group": "杏仁",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#DC9D87",
+      "category": "肤色",
+      "group": "杏仁",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
+    },
+    {
+      "hex": "#FFE2D0",
+      "category": "肤色",
+      "group": "蜜桃",
+      "tone": "light",
+      "name": "额头与鼻梁"
+    },
+    {
+      "hex": "#F1BCA5",
+      "category": "肤色",
+      "group": "蜜桃",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#C77E78",
+      "category": "肤色",
+      "group": "蜜桃",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
+    },
+    {
+      "hex": "#F3E6C7",
+      "category": "肤色",
+      "group": "橄榄",
+      "tone": "light",
+      "name": "额头与鼻梁"
+    },
+    {
+      "hex": "#DDBF99",
+      "category": "肤色",
+      "group": "橄榄",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#B4816F",
+      "category": "肤色",
+      "group": "橄榄",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
+    },
+    {
+      "hex": "#FFDFB6",
+      "category": "肤色",
+      "group": "小麦",
+      "tone": "light",
+      "name": "额头与鼻梁"
+    },
+    {
+      "hex": "#E7B07D",
+      "category": "肤色",
+      "group": "小麦",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#B97560",
+      "category": "肤色",
+      "group": "小麦",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
+    },
+    {
+      "hex": "#EEC4AC",
+      "category": "肤色",
+      "group": "玫瑰棕",
+      "tone": "light",
+      "name": "额头与鼻梁"
+    },
+    {
+      "hex": "#C99380",
+      "category": "肤色",
+      "group": "玫瑰棕",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#925A5E",
+      "category": "肤色",
+      "group": "玫瑰棕",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
+    },
+    {
+      "hex": "#E4B58E",
+      "category": "肤色",
+      "group": "蜂蜜",
+      "tone": "light",
+      "name": "额头与鼻梁"
+    },
+    {
+      "hex": "#BD815C",
+      "category": "肤色",
+      "group": "蜂蜜",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#885047",
+      "category": "肤色",
+      "group": "蜂蜜",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
+    },
+    {
+      "hex": "#C78B6F",
+      "category": "肤色",
+      "group": "可可",
+      "tone": "light",
+      "name": "额头与鼻梁"
+    },
+    {
+      "hex": "#985E4E",
+      "category": "肤色",
+      "group": "可可",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#633C40",
+      "category": "肤色",
+      "group": "可可",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
+    },
+    {
+      "hex": "#A97563",
+      "category": "肤色",
+      "group": "黑咖",
+      "tone": "light",
+      "name": "额头与鼻梁"
+    },
+    {
+      "hex": "#72473F",
+      "category": "肤色",
+      "group": "黑咖",
+      "tone": "midtone",
+      "name": "面颊底色"
+    },
+    {
+      "hex": "#442C35",
+      "category": "肤色",
+      "group": "黑咖",
+      "tone": "shadow",
+      "name": "颈侧与发际线"
     },
     {
       "hex": "#F2F4F8",
-      "group": "银白/浅灰发色",
-      "name": "底色"
+      "category": "头发",
+      "group": "银白",
+      "tone": "light",
+      "name": "银白受光面"
     },
     {
       "hex": "#CCD3E0",
-      "group": "银白/浅灰发色",
-      "name": "阴影"
+      "category": "头发",
+      "group": "银白",
+      "tone": "midtone",
+      "name": "浅灰过渡"
     },
     {
       "hex": "#A7B2C6",
-      "group": "银白/浅灰发色",
-      "name": "深部暗面"
+      "category": "头发",
+      "group": "银白",
+      "tone": "shadow",
+      "name": "发根与内层"
     },
     {
-      "hex": "#FAF0D7",
-      "group": "奶油金发色",
-      "name": "底色"
+      "hex": "#DBD6CF",
+      "category": "头发",
+      "group": "亚麻灰",
+      "tone": "light",
+      "name": "发梢与反光"
     },
     {
-      "hex": "#DFC6A2",
-      "group": "奶油金发色",
-      "name": "阴影"
+      "hex": "#B1ADAC",
+      "category": "头发",
+      "group": "亚麻灰",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#787886",
+      "category": "头发",
+      "group": "亚麻灰",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#999DAB",
+      "category": "头发",
+      "group": "墨灰",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#60616F",
+      "category": "头发",
+      "group": "墨灰",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#35394D",
+      "category": "头发",
+      "group": "墨灰",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#7E8DA8",
+      "category": "头发",
+      "group": "蓝黑",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#404968",
+      "category": "头发",
+      "group": "蓝黑",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#262A42",
+      "category": "头发",
+      "group": "蓝黑",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#977C78",
+      "category": "头发",
+      "group": "黑茶",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#63494A",
+      "category": "头发",
+      "group": "黑茶",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#382D3A",
+      "category": "头发",
+      "group": "黑茶",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#CAA28A",
+      "category": "头发",
+      "group": "栗棕",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#906457",
+      "category": "头发",
+      "group": "栗棕",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#583E48",
+      "category": "头发",
+      "group": "栗棕",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#F3D8BE",
+      "category": "头发",
+      "group": "奶茶",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#C8A48E",
+      "category": "头发",
+      "group": "奶茶",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#977278",
+      "category": "头发",
+      "group": "奶茶",
+      "tone": "shadow",
+      "name": "发根与内层"
     },
     {
       "hex": "#FFF9EB",
-      "group": "奶油金发色",
-      "name": "发梢透色"
+      "category": "头发",
+      "group": "奶油金",
+      "tone": "light",
+      "name": "发梢与反光"
     },
     {
-      "hex": "#5D5F66",
-      "group": "服装与配饰",
-      "name": "“黑色”衣服替代色（中深灰）"
+      "hex": "#FAF0D7",
+      "category": "头发",
+      "group": "奶油金",
+      "tone": "midtone",
+      "name": "发束底色"
     },
     {
-      "hex": "#46474F",
-      "group": "服装与配饰",
-      "name": "“黑色”衣服阴影"
+      "hex": "#DFC6A2",
+      "category": "头发",
+      "group": "奶油金",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#FFEDBA",
+      "category": "头发",
+      "group": "蜜金",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#EABD79",
+      "category": "头发",
+      "group": "蜜金",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#B37B5F",
+      "category": "头发",
+      "group": "蜜金",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#FFD1AF",
+      "category": "头发",
+      "group": "赤铜",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#DF9371",
+      "category": "头发",
+      "group": "赤铜",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#A05653",
+      "category": "头发",
+      "group": "赤铜",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#E89E9F",
+      "category": "头发",
+      "group": "莓红",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#B95B68",
+      "category": "头发",
+      "group": "莓红",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#743D55",
+      "category": "头发",
+      "group": "莓红",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#FFE1E3",
+      "category": "头发",
+      "group": "樱粉",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#F4B9C1",
+      "category": "头发",
+      "group": "樱粉",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#CA849A",
+      "category": "头发",
+      "group": "樱粉",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#F6D6E5",
+      "category": "头发",
+      "group": "干玫瑰",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#D4A2BD",
+      "category": "头发",
+      "group": "干玫瑰",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#A56B95",
+      "category": "头发",
+      "group": "干玫瑰",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#F0E7FD",
+      "category": "头发",
+      "group": "藤紫",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#CFC1EE",
+      "category": "头发",
+      "group": "藤紫",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#958DC6",
+      "category": "头发",
+      "group": "藤紫",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#C5B8ED",
+      "category": "头发",
+      "group": "暮紫",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#8876BE",
+      "category": "头发",
+      "group": "暮紫",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#504B89",
+      "category": "头发",
+      "group": "暮紫",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#EBF5FF",
+      "category": "头发",
+      "group": "冰蓝",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#C7E4FA",
+      "category": "头发",
+      "group": "冰蓝",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#9ABCE0",
+      "category": "头发",
+      "group": "冰蓝",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#AACFF4",
+      "category": "头发",
+      "group": "海蓝",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#6C98D1",
+      "category": "头发",
+      "group": "海蓝",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#475D97",
+      "category": "头发",
+      "group": "海蓝",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#ADF0EE",
+      "category": "头发",
+      "group": "湖青",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#68BDC0",
+      "category": "头发",
+      "group": "湖青",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#408399",
+      "category": "头发",
+      "group": "湖青",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#E0FBEC",
+      "category": "头发",
+      "group": "薄荷",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#A8E2CF",
+      "category": "头发",
+      "group": "薄荷",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#6AB2B1",
+      "category": "头发",
+      "group": "薄荷",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#E6EAC3",
+      "category": "头发",
+      "group": "鼠尾草",
+      "tone": "light",
+      "name": "发梢与反光"
+    },
+    {
+      "hex": "#B6C694",
+      "category": "头发",
+      "group": "鼠尾草",
+      "tone": "midtone",
+      "name": "发束底色"
+    },
+    {
+      "hex": "#798F7C",
+      "category": "头发",
+      "group": "鼠尾草",
+      "tone": "shadow",
+      "name": "发根与内层"
+    },
+    {
+      "hex": "#D8AF90",
+      "category": "眼珠",
+      "group": "榛果",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#875955",
+      "category": "眼珠",
+      "group": "榛果",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#432F3C",
+      "category": "眼珠",
+      "group": "榛果",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#FFE399",
+      "category": "眼珠",
+      "group": "琥珀",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#D89246",
+      "category": "眼珠",
+      "group": "琥珀",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#814035",
+      "category": "眼珠",
+      "group": "琥珀",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#FFF5B5",
+      "category": "眼珠",
+      "group": "黄晶",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#E2BE58",
+      "category": "眼珠",
+      "group": "黄晶",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#866637",
+      "category": "眼珠",
+      "group": "黄晶",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#E2F6A9",
+      "category": "眼珠",
+      "group": "青柠",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#99BB54",
+      "category": "眼珠",
+      "group": "青柠",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#486748",
+      "category": "眼珠",
+      "group": "青柠",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#AEF1C2",
+      "category": "眼珠",
+      "group": "翡翠",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#4BA47D",
+      "category": "眼珠",
+      "group": "翡翠",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#28575B",
+      "category": "眼珠",
+      "group": "翡翠",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#BCF8ED",
+      "category": "眼珠",
+      "group": "碧玺",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#50C7C0",
+      "category": "眼珠",
+      "group": "碧玺",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#29667C",
+      "category": "眼珠",
+      "group": "碧玺",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#C4F2FF",
+      "category": "眼珠",
+      "group": "天青",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#62B6EA",
+      "category": "眼珠",
+      "group": "天青",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#365DA3",
+      "category": "眼珠",
+      "group": "天青",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#B2CEFF",
+      "category": "眼珠",
+      "group": "蓝宝石",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#5975D1",
+      "category": "眼珠",
+      "group": "蓝宝石",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#30346F",
+      "category": "眼珠",
+      "group": "蓝宝石",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#CCC9F8",
+      "category": "眼珠",
+      "group": "鸢尾",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#7976C1",
+      "category": "眼珠",
+      "group": "鸢尾",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#413C80",
+      "category": "眼珠",
+      "group": "鸢尾",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#E4C2FC",
+      "category": "眼珠",
+      "group": "紫晶",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#A276D6",
+      "category": "眼珠",
+      "group": "紫晶",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#552D80",
+      "category": "眼珠",
+      "group": "紫晶",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#FFD0EF",
+      "category": "眼珠",
+      "group": "兰粉",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#CC6CBA",
+      "category": "眼珠",
+      "group": "兰粉",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#723870",
+      "category": "眼珠",
+      "group": "兰粉",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#FFC9D9",
+      "category": "眼珠",
+      "group": "粉晶",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#F085A6",
+      "category": "眼珠",
+      "group": "粉晶",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#953E69",
+      "category": "眼珠",
+      "group": "粉晶",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#FFADA5",
+      "category": "眼珠",
+      "group": "红宝石",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#D54D68",
+      "category": "眼珠",
+      "group": "红宝石",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#771D43",
+      "category": "眼珠",
+      "group": "红宝石",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#FFD5AC",
+      "category": "眼珠",
+      "group": "橘珊瑚",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#ED8B5C",
+      "category": "眼珠",
+      "group": "橘珊瑚",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#953F38",
+      "category": "眼珠",
+      "group": "橘珊瑚",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#E4F3FA",
+      "category": "眼珠",
+      "group": "月光石",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#A0B9CA",
+      "category": "眼珠",
+      "group": "月光石",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#516585",
+      "category": "眼珠",
+      "group": "月光石",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#A7A1BE",
+      "category": "眼珠",
+      "group": "黑曜石",
+      "tone": "light",
+      "name": "虹膜下缘反光"
+    },
+    {
+      "hex": "#575773",
+      "category": "眼珠",
+      "group": "黑曜石",
+      "tone": "midtone",
+      "name": "虹膜底色"
+    },
+    {
+      "hex": "#28233A",
+      "category": "眼珠",
+      "group": "黑曜石",
+      "tone": "shadow",
+      "name": "瞳孔与上缘"
+    },
+    {
+      "hex": "#FFDBD8",
+      "category": "腮红与唇色",
+      "group": "蜜桃粉",
+      "tone": "light",
+      "name": "晕染边缘"
+    },
+    {
+      "hex": "#F7B2B0",
+      "category": "腮红与唇色",
+      "group": "蜜桃粉",
+      "tone": "midtone",
+      "name": "脸颊、耳尖与指节"
+    },
+    {
+      "hex": "#E58A8E",
+      "category": "腮红与唇色",
+      "group": "蜜桃粉",
+      "tone": "shadow",
+      "name": "唇内侧与斜线"
+    },
+    {
+      "hex": "#FFE1CA",
+      "category": "腮红与唇色",
+      "group": "杏橘",
+      "tone": "light",
+      "name": "晕染边缘"
+    },
+    {
+      "hex": "#F9AB86",
+      "category": "腮红与唇色",
+      "group": "杏橘",
+      "tone": "midtone",
+      "name": "腮红与唇面"
+    },
+    {
+      "hex": "#D46E5B",
+      "category": "腮红与唇色",
+      "group": "杏橘",
+      "tone": "shadow",
+      "name": "唇内侧与斜线"
+    },
+    {
+      "hex": "#FFC4C0",
+      "category": "腮红与唇色",
+      "group": "西柚",
+      "tone": "light",
+      "name": "晕染边缘"
+    },
+    {
+      "hex": "#F7857E",
+      "category": "腮红与唇色",
+      "group": "西柚",
+      "tone": "midtone",
+      "name": "腮红与唇面"
+    },
+    {
+      "hex": "#CC4858",
+      "category": "腮红与唇色",
+      "group": "西柚",
+      "tone": "shadow",
+      "name": "唇内侧与斜线"
+    },
+    {
+      "hex": "#FBD0E5",
+      "category": "腮红与唇色",
+      "group": "蔷薇",
+      "tone": "light",
+      "name": "晕染边缘"
+    },
+    {
+      "hex": "#EB91AE",
+      "category": "腮红与唇色",
+      "group": "蔷薇",
+      "tone": "midtone",
+      "name": "腮红与唇面"
+    },
+    {
+      "hex": "#BE547F",
+      "category": "腮红与唇色",
+      "group": "蔷薇",
+      "tone": "shadow",
+      "name": "唇内侧与斜线"
+    },
+    {
+      "hex": "#F5C5CE",
+      "category": "腮红与唇色",
+      "group": "覆盆子",
+      "tone": "light",
+      "name": "晕染边缘"
+    },
+    {
+      "hex": "#CC7C92",
+      "category": "腮红与唇色",
+      "group": "覆盆子",
+      "tone": "midtone",
+      "name": "腮红与唇面"
+    },
+    {
+      "hex": "#9F3D67",
+      "category": "腮红与唇色",
+      "group": "覆盆子",
+      "tone": "shadow",
+      "name": "唇内侧与斜线"
+    },
+    {
+      "hex": "#E7AB9C",
+      "category": "腮红与唇色",
+      "group": "陶土",
+      "tone": "light",
+      "name": "晕染边缘"
+    },
+    {
+      "hex": "#C16B5D",
+      "category": "腮红与唇色",
+      "group": "陶土",
+      "tone": "midtone",
+      "name": "腮红与唇面"
+    },
+    {
+      "hex": "#863F47",
+      "category": "腮红与唇色",
+      "group": "陶土",
+      "tone": "shadow",
+      "name": "唇内侧与斜线"
+    },
+    {
+      "hex": "#FFFDF7",
+      "category": "服装",
+      "group": "象牙白",
+      "tone": "light",
+      "name": "衣褶凸面"
     },
     {
       "hex": "#F7F5F2",
-      "group": "服装与配饰",
-      "name": "白色衬衫底色（偏暖米白）"
+      "category": "服装",
+      "group": "象牙白",
+      "tone": "midtone",
+      "name": "布料底色"
     },
     {
       "hex": "#D5D8E0",
-      "group": "服装与配饰",
-      "name": "白色衬衫阴影（冷灰）"
+      "category": "服装",
+      "group": "象牙白",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#9495A0",
+      "category": "服装",
+      "group": "炭灰",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#5D5F66",
+      "category": "服装",
+      "group": "炭灰",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#46474F",
+      "category": "服装",
+      "group": "炭灰",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#8B97BE",
+      "category": "服装",
+      "group": "藏青",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#4B5883",
+      "category": "服装",
+      "group": "藏青",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#303651",
+      "category": "服装",
+      "group": "藏青",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#B6DBF5",
+      "category": "服装",
+      "group": "丹宁",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#779DC4",
+      "category": "服装",
+      "group": "丹宁",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#4E6894",
+      "category": "服装",
+      "group": "丹宁",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#DCF3FD",
+      "category": "服装",
+      "group": "水蓝",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#A5DDEB",
+      "category": "服装",
+      "group": "水蓝",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#6CA5C1",
+      "category": "服装",
+      "group": "水蓝",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#A1CCCA",
+      "category": "服装",
+      "group": "孔雀绿",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#447E7B",
+      "category": "服装",
+      "group": "孔雀绿",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#2A515C",
+      "category": "服装",
+      "group": "孔雀绿",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#D0EBC7",
+      "category": "服装",
+      "group": "青瓷",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#97C9A8",
+      "category": "服装",
+      "group": "青瓷",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#60958F",
+      "category": "服装",
+      "group": "青瓷",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#F2F1C1",
+      "category": "服装",
+      "group": "嫩芽",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#C5CE80",
+      "category": "服装",
+      "group": "嫩芽",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#8C985F",
+      "category": "服装",
+      "group": "嫩芽",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#FFF7CD",
+      "category": "服装",
+      "group": "鹅黄",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#FBE38D",
+      "category": "服装",
+      "group": "鹅黄",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#DBA159",
+      "category": "服装",
+      "group": "鹅黄",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#F8E4CD",
+      "category": "服装",
+      "group": "驼色",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#D9B894",
+      "category": "服装",
+      "group": "驼色",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#A07B6A",
+      "category": "服装",
+      "group": "驼色",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#FFCFAC",
+      "category": "服装",
+      "group": "落日橙",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#F79D70",
+      "category": "服装",
+      "group": "落日橙",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#C56654",
+      "category": "服装",
+      "group": "落日橙",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#E78B96",
+      "category": "服装",
+      "group": "酒红",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#B64860",
+      "category": "服装",
+      "group": "酒红",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#7C304B",
+      "category": "服装",
+      "group": "酒红",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#FFE4ED",
+      "category": "服装",
+      "group": "芭蕾粉",
+      "tone": "light",
+      "name": "衣褶凸面"
+    },
+    {
+      "hex": "#F3BFD4",
+      "category": "服装",
+      "group": "芭蕾粉",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#CC87A7",
+      "category": "服装",
+      "group": "芭蕾粉",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#DCD0EB",
+      "category": "服装",
+      "group": "烟紫",
+      "tone": "light",
+      "name": "衣褶凸面"
     },
     {
       "hex": "#9887AD",
-      "group": "服装与配饰",
-      "name": "点缀色（灰紫）"
+      "category": "服装",
+      "group": "烟紫",
+      "tone": "midtone",
+      "name": "布料底色"
+    },
+    {
+      "hex": "#6B577E",
+      "category": "服装",
+      "group": "烟紫",
+      "tone": "shadow",
+      "name": "折痕与接缝"
+    },
+    {
+      "hex": "#FFF5C6",
+      "category": "配饰",
+      "group": "浅金",
+      "tone": "light",
+      "name": "镜面反光"
     },
     {
       "hex": "#D6BE8A",
-      "group": "服装与配饰",
-      "name": "金属/配饰（哑光浅金）"
+      "category": "配饰",
+      "group": "浅金",
+      "tone": "midtone",
+      "name": "材质底色"
     },
     {
-      "hex": "#D8D2DF",
-      "group": "氛围与统一层",
-      "name": "万能正片叠底阴影色（透明度 35%–50%）"
+      "hex": "#916749",
+      "category": "配饰",
+      "group": "浅金",
+      "tone": "shadow",
+      "name": "背光与镶边"
+    },
+    {
+      "hex": "#F5F9FE",
+      "category": "配饰",
+      "group": "冷银",
+      "tone": "light",
+      "name": "镜面反光"
+    },
+    {
+      "hex": "#B8C5D7",
+      "category": "配饰",
+      "group": "冷银",
+      "tone": "midtone",
+      "name": "材质底色"
+    },
+    {
+      "hex": "#68748E",
+      "category": "配饰",
+      "group": "冷银",
+      "tone": "shadow",
+      "name": "背光与镶边"
+    },
+    {
+      "hex": "#FFF1DB",
+      "category": "配饰",
+      "group": "玫瑰金",
+      "tone": "light",
+      "name": "镜面反光"
+    },
+    {
+      "hex": "#E7AA96",
+      "category": "配饰",
+      "group": "玫瑰金",
+      "tone": "midtone",
+      "name": "材质底色"
+    },
+    {
+      "hex": "#9F605B",
+      "category": "配饰",
+      "group": "玫瑰金",
+      "tone": "shadow",
+      "name": "背光与镶边"
+    },
+    {
+      "hex": "#FFFDFB",
+      "category": "配饰",
+      "group": "珍珠",
+      "tone": "light",
+      "name": "镜面反光"
+    },
+    {
+      "hex": "#EADDE4",
+      "category": "配饰",
+      "group": "珍珠",
+      "tone": "midtone",
+      "name": "材质底色"
+    },
+    {
+      "hex": "#B1A1C4",
+      "category": "配饰",
+      "group": "珍珠",
+      "tone": "shadow",
+      "name": "背光与镶边"
+    },
+    {
+      "hex": "#8A6D68",
+      "category": "线稿",
+      "group": "暖灰",
+      "tone": "light",
+      "name": "五官细线"
+    },
+    {
+      "hex": "#5E5758",
+      "category": "线稿",
+      "group": "暖灰",
+      "tone": "midtone",
+      "name": "主轮廓"
+    },
+    {
+      "hex": "#413D42",
+      "category": "线稿",
+      "group": "暖灰",
+      "tone": "shadow",
+      "name": "眼睫与暗边"
+    },
+    {
+      "hex": "#B67570",
+      "category": "线稿",
+      "group": "红茶",
+      "tone": "light",
+      "name": "细节线"
+    },
+    {
+      "hex": "#854A50",
+      "category": "线稿",
+      "group": "红茶",
+      "tone": "midtone",
+      "name": "主轮廓"
+    },
+    {
+      "hex": "#532F40",
+      "category": "线稿",
+      "group": "红茶",
+      "tone": "shadow",
+      "name": "加重边缘"
+    },
+    {
+      "hex": "#8E7898",
+      "category": "线稿",
+      "group": "灰梅",
+      "tone": "light",
+      "name": "细节线"
+    },
+    {
+      "hex": "#624D6D",
+      "category": "线稿",
+      "group": "灰梅",
+      "tone": "midtone",
+      "name": "主轮廓"
+    },
+    {
+      "hex": "#3D2B49",
+      "category": "线稿",
+      "group": "灰梅",
+      "tone": "shadow",
+      "name": "加重边缘"
+    },
+    {
+      "hex": "#667D97",
+      "category": "线稿",
+      "group": "靛青",
+      "tone": "light",
+      "name": "细节线"
+    },
+    {
+      "hex": "#435472",
+      "category": "线稿",
+      "group": "靛青",
+      "tone": "midtone",
+      "name": "主轮廓"
+    },
+    {
+      "hex": "#2A304B",
+      "category": "线稿",
+      "group": "靛青",
+      "tone": "shadow",
+      "name": "加重边缘"
     },
     {
       "hex": "#FAF8F5",
-      "group": "氛围与统一层",
-      "name": "背景柔光/纸张底色"
+      "category": "氛围",
+      "group": "柔雾",
+      "tone": "light",
+      "name": "纸张底色"
+    },
+    {
+      "hex": "#D8D2DF",
+      "category": "氛围",
+      "group": "柔雾",
+      "tone": "midtone",
+      "name": "正片叠底 35%–50%"
+    },
+    {
+      "hex": "#A69BB7",
+      "category": "氛围",
+      "group": "柔雾",
+      "tone": "shadow",
+      "name": "投影色"
+    },
+    {
+      "hex": "#FFF8E3",
+      "category": "氛围",
+      "group": "晨曦",
+      "tone": "light",
+      "name": "背景柔光"
+    },
+    {
+      "hex": "#F4D9BC",
+      "category": "氛围",
+      "group": "晨曦",
+      "tone": "midtone",
+      "name": "环境色"
+    },
+    {
+      "hex": "#CF9E93",
+      "category": "氛围",
+      "group": "晨曦",
+      "tone": "shadow",
+      "name": "投影色"
+    },
+    {
+      "hex": "#FFF0E4",
+      "category": "氛围",
+      "group": "夕霞",
+      "tone": "light",
+      "name": "背景柔光"
+    },
+    {
+      "hex": "#F3C5CB",
+      "category": "氛围",
+      "group": "夕霞",
+      "tone": "midtone",
+      "name": "环境色"
+    },
+    {
+      "hex": "#D38CAF",
+      "category": "氛围",
+      "group": "夕霞",
+      "tone": "shadow",
+      "name": "投影色"
+    },
+    {
+      "hex": "#EBF3FE",
+      "category": "氛围",
+      "group": "月夜",
+      "tone": "light",
+      "name": "背景柔光"
+    },
+    {
+      "hex": "#C3D1E7",
+      "category": "氛围",
+      "group": "月夜",
+      "tone": "midtone",
+      "name": "环境色"
+    },
+    {
+      "hex": "#8593B7",
+      "category": "氛围",
+      "group": "月夜",
+      "tone": "shadow",
+      "name": "投影色"
+    },
+    {
+      "hex": "#ECFAF1",
+      "category": "氛围",
+      "group": "林荫",
+      "tone": "light",
+      "name": "背景柔光"
+    },
+    {
+      "hex": "#C6E0D3",
+      "category": "氛围",
+      "group": "林荫",
+      "tone": "midtone",
+      "name": "环境色"
+    },
+    {
+      "hex": "#86ABA7",
+      "category": "氛围",
+      "group": "林荫",
+      "tone": "shadow",
+      "name": "投影色"
+    },
+    {
+      "hex": "#F9F2FF",
+      "category": "氛围",
+      "group": "梦境",
+      "tone": "light",
+      "name": "背景柔光"
+    },
+    {
+      "hex": "#E2C9F3",
+      "category": "氛围",
+      "group": "梦境",
+      "tone": "midtone",
+      "name": "环境色"
+    },
+    {
+      "hex": "#AC94D3",
+      "category": "氛围",
+      "group": "梦境",
+      "tone": "shadow",
+      "name": "投影色"
     }
   ]
 }

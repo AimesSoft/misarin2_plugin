@@ -28,7 +28,7 @@ MisaRin2 的官方插件、笔刷包与调色板仓库及分发索引。客户�
 
 | 调色板 | ID | 格式 | 颜色数 | 许可 | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| [韩系清透风（轻赛璐璐）通用色板](palettes/korean-sheer-cel-palette) | `korean-sheer-cel-palette` | `json` | 25 | `CC-0-1.0` | 去纯黑化 25 色韩系清透轻赛璐璐通用色板，含暖灰线稿、通透肤色与喷枪腮红、冰蓝/银白/奶油金三套经典发色、黑白服装替代色与正片叠底氛围统一色 |
+| [韩系清透风（轻赛璐璐）通用色板](palettes/korean-sheer-cel-palette) | `korean-sheer-cel-palette` | `json` | 240 | `CC-0-1.0` | 8 类用途、80 套亮部／中间色／暗部三色组合，含 10 套肤色、20 套发色、16 套瞳色及腮红与唇色、服装、配饰、线稿和氛围用色 |
 
 ## 目录结构
 
@@ -55,7 +55,7 @@ misarin2_plugin/
 │   └── <id>/
 │       ├── pack.json            # 调色板清单（必填 id / name / version，无需 main.js）
 │       ├── icon.png             # 色板图标（可选；submit_palette.py 可自动程序化生成）
-│       ├── palette_lang.json    # 五语色名本地化映射表（可选）
+│       ├── palette_lang.json    # 五语用途、色组与色名本地化映射表（可选）
 │       ├── media/               # 详情页色卡预览图（可选，不打入 .msr）
 │       ├── README.md            # 调色板详细说明（客户端详情窗口直接拉取并渲染）
 │       └── palettes/            # 调色板文件（.json / .gpl / .ase / .aseprite）
@@ -132,6 +132,23 @@ python3 tools/submit_brush.py \
 ```
 
 随后运行 `python3 tools/pack.py` 打包并更新索引即可。
+
+## 分组调色板
+
+JSON 调色板在 `colors` 中用 `category` 标注用途，用 `group` 区分同一用途的不同配色。将同一套颜色连续排列，`tone` 依次填 `light`（亮部）、`midtone`（中间色）、`shadow`（暗部）。`name` 可填写每块颜色的具体画法。
+
+```json
+{
+  "name": "人物配色",
+  "colors": [
+    { "hex": "#EBF5FF", "category": "头发", "group": "冰蓝", "tone": "light", "name": "发梢与反光" },
+    { "hex": "#C7E4FA", "category": "头发", "group": "冰蓝", "tone": "midtone", "name": "发束底色" },
+    { "hex": "#9ABCE0", "category": "头发", "group": "冰蓝", "tone": "shadow", "name": "发根与内层" }
+  ]
+}
+```
+
+多语言插件可在 `pack.json` 设置 `"palette_i18n": "palette_lang.json"`。在 [翻译表示例](palettes/korean-sheer-cel-palette/palette_lang.json) 的 `palettes.default` 下，`categories` 和 `groups` 分别以原始用途名和色组名为键，`swatches` 以 HEX 色值为键。亮部、中间色和暗部的标签由客户端翻译。
 
 ## 打包与校验
 
