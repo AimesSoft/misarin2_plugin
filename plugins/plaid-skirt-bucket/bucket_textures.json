@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "presets": [
+    {
+      "id": "royal_stewart",
+      "name": "红黑苏格兰格",
+      "i18n_names": {
+        "zh-Hans": "红黑苏格兰格",
+        "zh-Hant": "紅黑蘇格蘭格",
+        "en": "Royal Stewart Tartan",
+        "ja": "ロイヤル・スチュワート",
+        "ko": "로열 스튜어트 타탄"
+      },
+      "structure_id": "royal_stewart",
+      "base_color": "#9A1F2B",
+      "primary_color": "#1C2029",
+      "secondary_color": "#1F3B36",
+      "accent_color": "#F0D58C",
+      "default_tile_size": 112.0,
+      "default_angle_deg": 0.0,
+      "default_twill": true,
+      "bands": [
+        { "center": 0.24, "width": 0.22, "role": "primary", "opacity": 0.92, "axis": "both" },
+        { "center": 0.72, "width": 0.14, "role": "secondary", "opacity": 0.86, "axis": "both" },
+        { "center": 0.00, "width": 0.06, "role": "secondary", "opacity": 0.80, "axis": "both" },
+        { "center": 0.24, "width": 0.022, "role": "accent", "opacity": 0.96, "axis": "both" },
+        { "center": 0.56, "width": 0.018, "role": "accent", "opacity": 0.92, "axis": "both" },
+        { "center": 0.88, "width": 0.018, "role": "accent", "opacity": 0.92, "axis": "both" }
+      ]
+    },
+    {
+      "id": "navy_academy",
+      "name": "海军蓝白学院格",
+      "i18n_names": {
+        "zh-Hans": "海军蓝白学院格",
+        "zh-Hant": "海軍藍白學院格",
+        "en": "Navy Academy Plaid",
+        "ja": "ネイビー学院チェック",
+        "ko": "네이비 아카데미 체크"
+      },
+      "structure_id": "academy_double_line",
+      "base_color": "#1E3254",
+      "primary_color": "#101B30",
+      "secondary_color": "#4A6C9B",
+      "accent_color": "#F4F7FC",
+      "default_tile_size": 104.0,
+      "default_angle_deg": 0.0,
+      "default_twill": true,
+      "bands": [
+        { "center": 0.28, "width": 0.26, "role": "primary", "opacity": 0.92, "axis": "both" },
+        { "center": 0.76, "width": 0.12, "role": "secondary", "opacity": 0.78, "axis": "both" },
+        { "center": 0.73, "width": 0.016, "role": "accent", "opacity": 0.96, "axis": "both" },
+        { "center": 0.79, "width": 0.016, "role": "accent", "opacity": 0.96, "axis": "both" },
+        { "center": 0.04, "width": 0.014, "role": "accent", "opacity": 0.84, "axis": "both" }
+      ]
+    },
+    {
+      "id": "ash_rose_jk",
+      "name": "灰粉日系格",
+      "i18n_names": {
+        "zh-Hans": "灰粉日系格",
+        "zh-Hant": "灰粉日系格",
+        "en": "Ash Rose JK Plaid",
+        "ja": "アッシュローズ JK チェック",
+        "ko": "애쉬 로즈 JK 체크"
+      },
+      "structure_id": "jk_soft_triple",
+      "base_color": "#5C5E6B",
+      "primary_color": "#333540",
+      "secondary_color": "#D98FA3",
+      "accent_color": "#F8EEF1",
+      "default_tile_size": 96.0,
+      "default_angle_deg": 0.0,
+      "default_twill": true,
+      "bands": [
+        { "center": 0.22, "width": 0.24, "role": "primary", "opacity": 0.88, "axis": "both" },
+        { "center": 0.66, "width": 0.09, "role": "secondary", "opacity": 0.82, "axis": "both" },
+        { "center": 0.80, "width": 0.09, "role": "secondary", "opacity": 0.82, "axis": "both" },
+        { "center": 0.73, "width": 0.020, "role": "accent", "opacity": 0.95, "axis": "both" },
+        { "center": 0.22, "width": 0.026, "role": "secondary", "opacity": 0.72, "axis": "both" },
+        { "center": 0.22, "width": 0.012, "role": "accent", "opacity": 0.90, "axis": "both" }
+      ]
+    },
+    {
+      "id": "forest_preppy",
+      "name": "墨绿学院格",
+      "i18n_names": {
+        "zh-Hans": "墨绿学院格",
+        "zh-Hant": "墨綠學院格",
+        "en": "Forest Preppy Tartan",
+        "ja": "フォレスト学院チェック",
+        "ko": "포레스트 프레피 체크"
+      },
+      "structure_id": "black_watch_preppy",
+      "base_color": "#1F4A3B",
+      "primary_color": "#16263B",
+      "secondary_color": "#112921",
+      "accent_color": "#E6C86E",
+      "default_tile_size": 108.0,
+      "default_angle_deg": 0.0,
+      "default_twill": true,
+      "bands": [
+        { "center": 0.20, "width": 0.16, "role": "primary", "opacity": 0.92, "axis": "both" },
+        { "center": 0.42, "width": 0.16, "role": "primary", "opacity": 0.92, "axis": "both" },
+        { "center": 0.31, "width": 0.055, "role": "secondary", "opacity": 0.90, "axis": "both" },
+        { "center": 0.76, "width": 0.18, "role": "secondary", "opacity": 0.86, "axis": "both" },
+        { "center": 0.76, "width": 0.022, "role": "accent", "opacity": 0.95, "axis": "both" },
+        { "center": 0.00, "width": 0.014, "role": "accent", "opacity": 0.82, "axis": "both" }
+      ]
+    },
+    {
+      "id": "milk_tea_plaid",
+      "name": "奶咖大地格",
+      "i18n_names": {
+        "zh-Hans": "奶咖大地格",
+        "zh-Hant": "奶咖大地格",
+        "en": "Milk Tea Autumn Plaid",
+        "ja": "ミルクティーチェック",
+        "ko": "밀크티 어텀 체크"
+      },
+      "structure_id": "autumn_windowpane",
+      "base_color": "#D9C5AE",
+      "primary_color": "#8F6342",
+      "secondary_color": "#4A3326",
+      "accent_color": "#FBF5EC",
+      "default_tile_size": 100.0,
+      "default_angle_deg": 0.0,
+      "default_twill": true,
+      "bands": [
+        { "center": 0.25, "width": 0.22, "role": "primary", "opacity": 0.72, "axis": "both" },
+        { "center": 0.25, "width": 0.042, "role": "secondary", "opacity": 0.84, "axis": "both" },
+        { "center": 0.72, "width": 0.032, "role": "secondary", "opacity": 0.86, "axis": "both" },
+        { "center": 0.80, "width": 0.032, "role": "secondary", "opacity": 0.86, "axis": "both" },
+        { "center": 0.76, "width": 0.022, "role": "accent", "opacity": 0.96, "axis": "both" },
+        { "center": 0.00, "width": 0.020, "role": "accent", "opacity": 0.88, "axis": "both" }
+      ]
+    },
+    {
+      "id": "classic_gingham",
+      "name": "清爽维希格",
+      "i18n_names": {
+        "zh-Hans": "清爽维希格",
+        "zh-Hant": "清爽維希格",
+        "en": "Classic Blue Gingham",
+        "ja": "クラシック・ギンガム",
+        "ko": "클래식 블루 깅엄"
+      },
+      "structure_id": "gingham",
+      "base_color": "#F7F8FA",
+      "primary_color": "#5B7FA6",
+      "secondary_color": "#334E6D",
+      "accent_color": "#D4DFEC",
+      "default_tile_size": 64.0,
+      "default_angle_deg": 0.0,
+      "default_twill": false,
+      "bands": [
+        { "center": 0.25, "width": 0.50, "role": "primary", "opacity": 0.86, "axis": "both" },
+        { "center": 0.25, "width": 0.032, "role": "secondary", "opacity": 0.28, "axis": "both" },
+        { "center": 0.75, "width": 0.024, "role": "accent", "opacity": 0.55, "axis": "both" }
+      ]
+    },
+    {
+      "id": "sakura_summer",
+      "name": "樱花粉夏服格",
+      "i18n_names": {
+        "zh-Hans": "樱花粉夏服格",
+        "zh-Hant": "櫻花粉夏服格",
+        "en": "Sakura Summer Plaid",
+        "ja": "桜ピンク夏服チェック",
+        "ko": "사쿠라 핑크 서머 체크"
+      },
+      "structure_id": "summer_ribbon",
+      "base_color": "#F7DCE4",
+      "primary_color": "#E39BB2",
+      "secondary_color": "#FFF8FA",
+      "accent_color": "#C46A87",
+      "default_tile_size": 88.0,
+      "default_angle_deg": 0.0,
+      "default_twill": true,
+      "bands": [
+        { "center": 0.26, "width": 0.20, "role": "primary", "opacity": 0.78, "axis": "both" },
+        { "center": 0.74, "width": 0.14, "role": "secondary", "opacity": 0.90, "axis": "both" },
+        { "center": 0.52, "width": 0.06, "role": "secondary", "opacity": 0.82, "axis": "both" },
+        { "center": 0.26, "width": 0.018, "role": "accent", "opacity": 0.88, "axis": "both" },
+        { "center": 0.71, "width": 0.014, "role": "accent", "opacity": 0.82, "axis": "both" },
+        { "center": 0.77, "width": 0.014, "role": "accent", "opacity": 0.82, "axis": "both" }
+      ]
+    },
+    {
+      "id": "gothic_violet",
+      "name": "紫黑哥特学院格",
+      "i18n_names": {
+        "zh-Hans": "紫黑哥特学院格",
+        "zh-Hant": "紫黑哥德學院格",
+        "en": "Gothic Violet Academy",
+        "ja": "ゴシックバイオレットチェック",
+        "ko": "고딕 바이올렛 아카데미"
+      },
+      "structure_id": "gothic_cathedral",
+      "base_color": "#36214D",
+      "primary_color": "#14101C",
+      "secondary_color": "#67488F",
+      "accent_color": "#D5D2E3",
+      "default_tile_size": 108.0,
+      "default_angle_deg": 0.0,
+      "default_twill": true,
+      "bands": [
+        { "center": 0.24, "width": 0.26, "role": "primary", "opacity": 0.94, "axis": "both" },
+        { "center": 0.70, "width": 0.12, "role": "secondary", "opacity": 0.82, "axis": "both" },
+        { "center": 0.00, "width": 0.07, "role": "primary", "opacity": 0.88, "axis": "both" },
+        { "center": 0.24, "width": 0.016, "role": "accent", "opacity": 0.94, "axis": "both" },
+        { "center": 0.65, "width": 0.014, "role": "accent", "opacity": 0.86, "axis": "both" },
+        { "center": 0.75, "width": 0.014, "role": "accent", "opacity": 0.86, "axis": "both" },
+        { "center": 0.48, "width": 0.018, "role": "secondary", "opacity": 0.78, "axis": "weft" }
+      ]
+    }
+  ]
+}

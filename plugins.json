@@ -741,6 +741,94 @@
     },
     {
       "schema_version": 1,
+      "id": "plaid-skirt-bucket",
+      "kind": "plugin",
+      "name": "格子裙油漆桶纹理",
+      "title": "格子裙油漆桶纹理",
+      "description": "为油漆桶工具提供 8 套经典 JK 学院格子裙程序化织物格纹预设（红黑苏格兰、海军学院、灰粉日系、墨绿黑表、奶咖大地、维希格、樱粉夏服、哥特紫黑），支持自定义条带结构、配色方案、网格尺寸、旋转角度与斜纹织感。",
+      "version": "1.0.0",
+      "author": "MisaRin",
+      "category": "tools",
+      "minHostVersion": "0.8.0",
+      "icon": "icon.png",
+      "readme": "README.md",
+      "repository": "https://github.com/AimesSoft/misarin2_plugin/tree/main/plugins/plaid-skirt-bucket",
+      "main": "main.js",
+      "entry": "main.js",
+      "bucket_textures": "bucket_textures.json",
+      "default_enabled": true,
+      "permissions": [
+        "misarin.select_tool",
+        "misarin.set_bucket_texture",
+        "misarin.set_bucket_plaid_preset",
+        "misarin.open_bucket_plaid_editor"
+      ],
+      "menus": [
+        {
+          "id": "use_plaid_bucket",
+          "label": "格子裙油漆桶",
+          "menu": "tools"
+        },
+        {
+          "id": "open_plaid_editor",
+          "label": "格子裙格纹编辑器…",
+          "menu": "tools"
+        }
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "格子裙油漆桶纹理",
+          "description": "为油漆桶工具提供 8 套经典 JK 学院格子裙程序化织物格纹预设（红黑苏格兰、海军学院、灰粉日系、墨绿黑表、奶咖大地、维希格、樱粉夏服、哥特紫黑），支持自定义条带结构、配色方案、网格尺寸、旋转角度与斜纹织感。",
+          "readme": "README.md",
+          "menus": {
+            "use_plaid_bucket": "格子裙油漆桶",
+            "open_plaid_editor": "格子裙格纹编辑器…"
+          }
+        },
+        "zh-Hant": {
+          "title": "格子裙油漆桶紋理",
+          "description": "為油漆桶工具提供 8 套經典 JK 學院格子裙程序化織物格紋預設（紅黑蘇格蘭、海軍學院、灰粉日系、墨綠黑表、奶咖大地、維希格、櫻粉夏服、哥德紫黑），支援自訂條帶結構、配色方案、網格尺寸、旋轉角度與斜紋織感。",
+          "readme": "README.md",
+          "menus": {
+            "use_plaid_bucket": "格子裙油漆桶",
+            "open_plaid_editor": "格子裙格紋編輯器…"
+          }
+        },
+        "en": {
+          "title": "Plaid Skirt Bucket Textures",
+          "description": "Adds 8 curated procedural JK academy tartan and plaid fabric presets for the Bucket Fill tool (Royal Stewart, Navy Academy, Ash Rose, Forest Preppy, Milk Tea, Classic Gingham, Sakura Summer, Gothic Violet) with customizable bands, colors, tile size, rotation, and twill weave.",
+          "readme": "README.md",
+          "menus": {
+            "use_plaid_bucket": "Plaid Skirt Bucket",
+            "open_plaid_editor": "Plaid Pattern Editor…"
+          }
+        },
+        "ja": {
+          "title": "チェック柄スカート塗りつぶしテクスチャ",
+          "description": "塗りつぶしツール向けに 8 種類の定番スクールチェック柄プリセット（ロイヤル・スチュワート、ネイビー学院、アッシュローズ、フォレスト、ミルクティー、ギンガム、桜サマー、ゴシックバイオレット）を追加。ストライプ構成・配色・サイズ・角度・綾織り質感を自由に編集できます。",
+          "readme": "README.md",
+          "menus": {
+            "use_plaid_bucket": "チェック柄塗りつぶし",
+            "open_plaid_editor": "チェック柄エディター…"
+          }
+        },
+        "ko": {
+          "title": "체크 스커트 페인트통 텍스처",
+          "description": "페인트통 도구에 8종의 클래식 JK 아카데미 타탄·체크 패브릭 프리셋(로열 스튜어트, 네이비 아카데미, 애쉬 로즈, 포레스트 프레피, 밀크티, 클래식 깅엄, 사쿠라 서머, 고딕 바이올렛)을 추가하며, 줄무늬 구조·배색·타일 크기·회전 각도·트윌 직조 질감을 자유롭게 편집할 수 있습니다.",
+          "readme": "README.md",
+          "menus": {
+            "use_plaid_bucket": "체크 스커트 페인트통",
+            "open_plaid_editor": "체크 패턴 편집기…"
+          }
+        }
+      },
+      "package": "dist/plaid-skirt-bucket-1.0.0.msr",
+      "path": "plugins/plaid-skirt-bucket",
+      "sha256": "b27c2f8035940b0cade4395a4bba7e3b113c68a78afa85af9a282c8453db58c0",
+      "size": 136913
+    },
+    {
+      "schema_version": 1,
       "id": "classic-collection-brushes",
       "name": "经典传统媒介笔刷包",
       "title": "经典传统媒介笔刷包",

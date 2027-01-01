@@ -42,7 +42,10 @@ RESERVED_NON_PALETTE_JSON_NAMES = {
     "plugins_entry.json",
     "brush_lang.json",
     "palette_lang.json",
+    "bucket_textures.json",
 }
+VALID_PLAID_BAND_ROLES = {"primary", "secondary", "accent"}
+VALID_PLAID_BAND_AXES = {"both", "warp", "weft"}
 
 # Keep in sync with client MAX_PACKAGE_BYTES (32 MiB), icon limit (512 KiB), and detail media limit.
 MAX_PACKAGE_BYTES = 32 * 1024 * 1024
@@ -610,6 +613,78 @@ def write_deterministic_msr(
     return sha256, len(raw_bytes)
 
 
+def validate_bucket_textures_file(
+    label: str,
+    folder: pathlib.Path,
+    pack: Dict[str, Any],
+) -> Optional[str]:
+    """Validate optional bucket_textures JSON manifest (e.g. bucket_textures.json)."""
+    raw = pack.get("bucket_textures")
+    if raw is None:
+        return None
+    rel = validate_safe_rel_path(label, "bucket_textures", raw)
+    target = folder / rel
+    if not target.is_file():
+        raise SystemExit(f"{label}: bucket_textures file not found: {rel}")
+
+    try:
+        data = json.loads(target.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise SystemExit(f"{label}: invalid JSON in bucket_textures ({rel}): {exc}") from exc
+
+    if not isinstance(data, dict):
+        raise SystemExit(f"{label}: bucket_textures ({rel}) root must be a JSON object")
+    presets = data.get("presets")
+    if not isinstance(presets, list) or not presets:
+        raise SystemExit(
+            f"{label}: bucket_textures ({rel}) must contain a non-empty 'presets' list"
+        )
+    seen_preset_ids = set()
+    for idx, preset in enumerate(presets):
+        if not isinstance(preset, dict):
+            raise SystemExit(
+                f"{label}: bucket_textures ({rel}) presets[{idx}] must be an object"
+            )
+        pid = preset.get("id")
+        if not isinstance(pid, str) or not pid.strip():
+            raise SystemExit(
+                f"{label}: bucket_textures ({rel}) presets[{idx}] missing non-empty 'id'"
+            )
+        pid = pid.strip()
+        if pid in seen_preset_ids:
+            raise SystemExit(
+                f"{label}: bucket_textures ({rel}) duplicate preset id '{pid}'"
+            )
+        seen_preset_ids.add(pid)
+        pname = preset.get("name")
+        if not isinstance(pname, str) or not pname.strip():
+            raise SystemExit(
+                f"{label}: bucket_textures ({rel}) preset '{pid}' missing non-empty 'name'"
+            )
+        bands = preset.get("bands")
+        if bands is not None:
+            if not isinstance(bands, list):
+                raise SystemExit(
+                    f"{label}: bucket_textures ({rel}) preset '{pid}'.bands must be a list"
+                )
+            for b_idx, band in enumerate(bands):
+                if not isinstance(band, dict):
+                    raise SystemExit(
+                        f"{label}: bucket_textures ({rel}) preset '{pid}'.bands[{b_idx}] must be an object"
+                    )
+                role = str(band.get("role", "primary")).strip().lower()
+                if role not in VALID_PLAID_BAND_ROLES:
+                    raise SystemExit(
+                        f"{label}: bucket_textures ({rel}) preset '{pid}'.bands[{b_idx}] invalid role '{role}'"
+                    )
+                axis = str(band.get("axis", "both")).strip().lower()
+                if axis not in VALID_PLAID_BAND_AXES:
+                    raise SystemExit(
+                        f"{label}: bucket_textures ({rel}) preset '{pid}'.bands[{b_idx}] invalid axis '{axis}'"
+                    )
+    return rel
+
+
 def pack_plugin_folder(
     root: pathlib.Path, dist: pathlib.Path, folder: pathlib.Path
 ) -> Dict[str, Any]:
@@ -632,6 +707,7 @@ def pack_plugin_folder(
         if not icon_path.is_file():
             raise SystemExit(f"{folder.name}: icon not found: {pack['icon']}")
         validate_icon_size(folder.name, icon_path)
+    validate_bucket_textures_file(folder.name, folder, pack)
 
     folder_rel = folder.relative_to(root).as_posix()
     detail_extra = normalize_detail_metadata(folder.name, folder, folder_rel, pack)
